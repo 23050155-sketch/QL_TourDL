@@ -1,13 +1,13 @@
-
 from sqlalchemy.dialects.mysql import BIGINT
 
 from sqlalchemy import (
     Column,
-    DateTime,
+    TIMESTAMP,
     ForeignKey,
     Integer,
     String,
     Enum,
+    UniqueConstraint,
     func,
 )
 
@@ -20,61 +20,78 @@ class TourGuide(Base):
     id = Column(
         BIGINT(unsigned=True),
         primary_key=True,
-        autoincrement=True
+        autoincrement=True,
     )
 
-    full_name = Column(String(150), nullable=False)
+    full_name = Column(
+        String(150),
+        nullable=False,
+    )
 
-    phone = Column(String(20), nullable=True)
+    phone = Column(
+        String(20),
+        nullable=True,
+    )
 
     email = Column(
         String(190),
         unique=True,
-        nullable=True
+        nullable=True,
     )
 
     experience_years = Column(
         Integer,
         nullable=True,
-        server_default="0"
+        server_default="0",
     )
 
     status = Column(
         Enum("active", "inactive"),
         nullable=False,
-        server_default="active"
+        server_default="active",
     )
 
     created_at = Column(
-        DateTime,
+        TIMESTAMP,
         nullable=True,
-        server_default=func.now()
+        server_default=func.now(),
     )
 
 
 class GuideAssignment(Base):
     __tablename__ = "guide_assignments"
 
+    __table_args__ = (
+        UniqueConstraint(
+            "schedule_id",
+            "guide_id",
+            name="uq_schedule_guide",
+        ),
+    )
+
     id = Column(
         BIGINT(unsigned=True),
         primary_key=True,
-        autoincrement=True
+        autoincrement=True,
     )
 
     schedule_id = Column(
         BIGINT(unsigned=True),
-        ForeignKey("tour_schedules.id"),
-        nullable=False
+        ForeignKey(
+            "tour_schedules.id",
+            ondelete="CASCADE",
+        ),
+        nullable=False,
     )
 
     guide_id = Column(
         BIGINT(unsigned=True),
         ForeignKey("tour_guides.id"),
-        nullable=False
+        nullable=False,
     )
 
     assigned_at = Column(
-        DateTime,
+        TIMESTAMP,
         nullable=True,
-        server_default=func.now()
+        server_default=func.now(),
     )

@@ -3,7 +3,7 @@ from sqlalchemy.dialects.mysql import BIGINT
 
 from sqlalchemy import (
     Column,
-    DateTime,
+    TIMESTAMP,
     ForeignKey,
     Integer,
     Text,
@@ -54,7 +54,7 @@ class Review(Base):
     )
 
     created_at = Column(
-        DateTime,
+        TIMESTAMP,
+        server_default=func.now(),
         nullable=True,
-        server_default=func.now()
     )

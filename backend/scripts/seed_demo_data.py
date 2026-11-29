@@ -24,6 +24,22 @@ from app.models.review import Review
 # 1. CONFIGURATION
 # ==================================================
 
+VIETNAM_TZ = timezone(timedelta(hours=7))
+
+
+def vietnam_midnight_to_utc(value):
+    """Chuyen 00:00 gio Viet Nam sang UTC naive."""
+
+    local_datetime = datetime.combine(
+        value,
+        datetime.min.time(),
+        tzinfo=VIETNAM_TZ,
+    )
+
+    return local_datetime.astimezone(
+        timezone.utc
+    ).replace(tzinfo=None)
+
 ALLOWED_DATABASES = {
     "quan_ly_tour_du_lich",
     "quan_ly_tour_du_lich_test",
@@ -460,10 +476,9 @@ def seed_guide_assignments(
         assignment = GuideAssignment(
             schedule_id=schedule.id,
             guide_id=guide.id,
-            assigned_at=datetime.combine(
+            assigned_at=vietnam_midnight_to_utc(
                 schedule.departure_date
-                - timedelta(days=7),
-                datetime.min.time(),
+                - timedelta(days=7)
             ),
         )
 
@@ -517,10 +532,9 @@ def seed_bookings(
             schedule = past_schedules[completed_index]
             completed_index += 1
 
-            created_at = datetime.combine(
+            created_at = vietnam_midnight_to_utc(
                 schedule.departure_date
-                - timedelta(days=14),
-                datetime.min.time(),
+                - timedelta(days=14)
             )
         else:
             schedule = future_schedules[
@@ -687,10 +701,9 @@ def seed_reviews(db, bookings, past_schedules):
             tour_id=schedule.tour_id,
             rating=[5, 4, 5, 4, 3, 5, 4, 5][index],
             comment=comments[index],
-            created_at=datetime.combine(
+            created_at=vietnam_midnight_to_utc(
                 schedule.return_date
-                + timedelta(days=1),
-                datetime.min.time(),
+                + timedelta(days=1)
             ),
         )
 

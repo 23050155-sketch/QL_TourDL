@@ -4,6 +4,7 @@ from sqlalchemy.dialects.mysql import BIGINT
 from sqlalchemy import (
     Column,
     DateTime,
+    TIMESTAMP,
     Enum,
     ForeignKey,
     Numeric,
@@ -57,7 +58,7 @@ class Payment(Base):
     )
 
     created_at = Column(
-        DateTime,
+        TIMESTAMP,
         server_default=func.now(),
         nullable=True,
     )

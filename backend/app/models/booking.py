@@ -3,7 +3,7 @@ from sqlalchemy.dialects.mysql import BIGINT
 
 from sqlalchemy import (
     Column,
-    DateTime,
+    TIMESTAMP,
     Enum,
     ForeignKey,
     Integer,
@@ -51,7 +51,7 @@ class Booking(Base):
         default="pending",
     )
 
-    created_at = Column(DateTime, server_default=func.now())
+    created_at = Column(TIMESTAMP, server_default=func.now())
 
     passengers = relationship(
         "BookingPassenger",
@@ -68,7 +68,7 @@ class BookingPassenger(Base):
 
     booking_id = Column(
         BIGINT(unsigned=True),
-        ForeignKey("bookings.id"),
+        ForeignKey("bookings.id", ondelete="CASCADE"),
         nullable=False,
     )
 
