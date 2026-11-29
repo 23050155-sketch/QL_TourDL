@@ -70,4 +70,3 @@ class TourDestination(Base):
         nullable=False,
         default=1,
     )
-    
