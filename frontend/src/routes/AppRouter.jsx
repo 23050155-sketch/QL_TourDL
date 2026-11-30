@@ -1,12 +1,15 @@
 import {
   BrowserRouter,
   Routes,
-  Route
+  Route,
 } from "react-router-dom";
 
 import CustomerLayout from "@/layouts/CustomerLayout";
 import AuthLayout from "@/layouts/AuthLayout";
 import AdminLayout from "@/layouts/AdminLayout";
+
+import ProtectedRoute from "@/routes/ProtectedRoute";
+import GuestRoute from "@/routes/GuestRoute";
 
 import Home from "@/pages/customer/home/Home";
 import Tours from "@/pages/customer/tours/Tours";
@@ -15,7 +18,9 @@ import Login from "@/pages/auth/Login";
 import Register from "@/pages/auth/Register";
 
 import Dashboard from "@/pages/admin/dashboard/Dashboard";
+
 import NotFound from "@/pages/errors/NotFound";
+import Forbidden from "@/pages/errors/Forbidden";
 
 function ComingSoon({ title }) {
   return (
@@ -35,79 +40,74 @@ function AppRouter() {
   return (
     <BrowserRouter>
       <Routes>
-        {/* Customer */}
+
+        {/* Public Customer Routes */}
         <Route element={<CustomerLayout />}>
           <Route index element={<Home />} />
-
-          <Route
-            path="tours"
-            element={<Tours />}
-          />
+          <Route path="tours" element={<Tours />} />
         </Route>
 
-        {/* Authentication */}
-        <Route element={<AuthLayout />}>
-          <Route
-            path="login"
-            element={<Login />}
-          />
-
-          <Route
-            path="register"
-            element={<Register />}
-          />
+        {/* Guest Routes */}
+        <Route element={<GuestRoute />}>
+          <Route element={<AuthLayout />}>
+            <Route path="login" element={<Login />} />
+            <Route path="register" element={<Register />} />
+          </Route>
         </Route>
 
-        {/* Administration */}
+        {/* Protected Administration Routes */}
         <Route
-          path="admin"
-          element={<AdminLayout />}
+          element={<ProtectedRoute allowedRoles={["admin"]} />}
         >
-          <Route index element={<Dashboard />} />
+          <Route path="admin" element={<AdminLayout />}>
+            <Route index element={<Dashboard />} />
 
-          <Route
-            path="tours"
-            element={<ComingSoon title="Quản lý tour" />}
-          />
+            <Route
+              path="tours"
+              element={<ComingSoon title="Quản lý tour" />}
+            />
 
-          <Route
-            path="destinations"
-            element={<ComingSoon title="Quản lý điểm đến" />}
-          />
+            <Route
+              path="destinations"
+              element={<ComingSoon title="Quản lý điểm đến" />}
+            />
 
-          <Route
-            path="schedules"
-            element={<ComingSoon title="Lịch khởi hành" />}
-          />
+            <Route
+              path="schedules"
+              element={<ComingSoon title="Lịch khởi hành" />}
+            />
 
-          <Route
-            path="guides"
-            element={<ComingSoon title="Hướng dẫn viên" />}
-          />
+            <Route
+              path="guides"
+              element={<ComingSoon title="Hướng dẫn viên" />}
+            />
 
-          <Route
-            path="bookings"
-            element={<ComingSoon title="Quản lý đặt tour" />}
-          />
+            <Route
+              path="bookings"
+              element={<ComingSoon title="Quản lý đặt tour" />}
+            />
 
-          <Route
-            path="payments"
-            element={<ComingSoon title="Quản lý thanh toán" />}
-          />
+            <Route
+              path="payments"
+              element={<ComingSoon title="Quản lý thanh toán" />}
+            />
 
-          <Route
-            path="reviews"
-            element={<ComingSoon title="Quản lý đánh giá" />}
-          />
+            <Route
+              path="reviews"
+              element={<ComingSoon title="Quản lý đánh giá" />}
+            />
 
-          <Route
-            path="customers"
-            element={<ComingSoon title="Quản lý khách hàng" />}
-          />
+            <Route
+              path="customers"
+              element={<ComingSoon title="Quản lý khách hàng" />}
+            />
+          </Route>
         </Route>
 
-        {/* Not Found */}
+        {/* Error Routes */}
+        <Route path="403" element={<Forbidden />} />
         <Route path="*" element={<NotFound />} />
+
       </Routes>
     </BrowserRouter>
   );

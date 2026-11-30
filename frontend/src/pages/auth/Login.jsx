@@ -1,36 +1,54 @@
-
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import authService from "@/services/authService";
+import { toast } from "sonner";
+
+import useAuth from "@/hooks/useAuth";
 
 function Login() {
   const navigate = useNavigate();
+  const { login } = useAuth();
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
-  // Xác thực tài khoản và lưu JWT khi đăng nhập thành công
   const handleSubmit = async (e) => {
     e.preventDefault();
+
     setError("");
     setLoading(true);
 
     try {
-      const response = await authService.login({
-        email,
-        password
+      const user = await login({
+        email: email.trim(),
+        password,
       });
 
-      sessionStorage.setItem(
-        "access_token",
-        response.data.access_token
-      );
+      toast.success("Đăng nhập thành công");
 
-      navigate("/");
-    } catch {
-      setError("Email hoặc mật khẩu không chính xác.");
+      navigate(
+        user.role === "admin" ? "/admin" : "/",
+        { replace: true }
+      );
+    } catch (err) {
+      const status = err.response?.status;
+      const detail = err.response?.data?.detail;
+
+      let message = "Không thể đăng nhập. Vui lòng thử lại.";
+
+      if (status === 401) {
+        message = "Thông tin đăng nhập không hợp lệ.";
+      } else if (status === 429) {
+        message = "Quá nhiều lần đăng nhập. Vui lòng thử lại sau.";
+      } else if (typeof detail === "string") {
+        message = detail;
+      } else if (!err.response) {
+        message = "Không thể hoàn tất xác thực. Vui lòng kiểm tra kết nối.";
+      }
+
+      setError(message);
+      toast.error(message);
     } finally {
       setLoading(false);
     }
@@ -46,6 +64,8 @@ function Login() {
           placeholder="Email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
+          autoComplete="email"
+          maxLength={190}
           required
         />
 
@@ -54,6 +74,8 @@ function Login() {
           placeholder="Mật khẩu"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
+          autoComplete="current-password"
+          maxLength={128}
           required
         />
 

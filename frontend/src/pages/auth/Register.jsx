@@ -1,6 +1,7 @@
-
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { toast } from "sonner";
+
 import authService from "@/services/authService";
 
 function Register() {
@@ -10,41 +11,48 @@ function Register() {
     full_name: "",
     email: "",
     password: "",
-    phone: ""
+    phone: "",
   });
 
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
-  // Cập nhật dữ liệu khi người dùng nhập vào biểu mẫu
   const handleChange = (e) => {
-    setForm({
-      ...form,
-      [e.target.name]: e.target.value
-    });
+    const { name, value } = e.target;
+
+    setForm((previous) => ({
+      ...previous,
+      [name]: value,
+    }));
   };
 
-  // Gửi thông tin đăng ký đến FastAPI
   const handleSubmit = async (e) => {
     e.preventDefault();
+
     setError("");
     setLoading(true);
 
     try {
       await authService.register({
-        ...form,
-        phone: form.phone || null
+        full_name: form.full_name.trim(),
+        email: form.email.trim(),
+        password: form.password,
+        phone: form.phone.trim() || null,
       });
 
-      navigate("/login");
+      toast.success("Đăng ký tài khoản thành công");
+
+      navigate("/login", { replace: true });
     } catch (err) {
       const detail = err.response?.data?.detail;
 
-      setError(
+      const message =
         typeof detail === "string"
           ? detail
-          : "Đăng ký thất bại. Vui lòng kiểm tra thông tin."
-      );
+          : "Đăng ký thất bại. Vui lòng kiểm tra thông tin.";
+
+      setError(message);
+      toast.error(message);
     } finally {
       setLoading(false);
     }
@@ -60,7 +68,9 @@ function Register() {
           placeholder="Họ và tên"
           value={form.full_name}
           onChange={handleChange}
+          autoComplete="name"
           minLength={2}
+          maxLength={150}
           required
         />
 
@@ -70,6 +80,8 @@ function Register() {
           placeholder="Email"
           value={form.email}
           onChange={handleChange}
+          autoComplete="email"
+          maxLength={190}
           required
         />
 
@@ -79,7 +91,9 @@ function Register() {
           placeholder="Mật khẩu (ít nhất 8 ký tự)"
           value={form.password}
           onChange={handleChange}
+          autoComplete="new-password"
           minLength={8}
+          maxLength={128}
           required
         />
 
@@ -89,6 +103,8 @@ function Register() {
           placeholder="Số điện thoại (không bắt buộc)"
           value={form.phone}
           onChange={handleChange}
+          autoComplete="tel"
+          maxLength={20}
         />
 
         {error && <p role="alert">{error}</p>}

@@ -1,5 +1,6 @@
 import axios from "axios";
 import ENV from "@/config/env";
+import tokenStorage from "@/utils/tokenStorage";
 
 const api = axios.create({
   baseURL: ENV.API_BASE_URL,
@@ -10,10 +11,9 @@ const api = axios.create({
   },
 });
 
-// Request Interceptor
 api.interceptors.request.use(
   (config) => {
-    const token = sessionStorage.getItem("access_token");
+    const token = tokenStorage.get();
 
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
@@ -25,7 +25,6 @@ api.interceptors.request.use(
   (error) => Promise.reject(error)
 );
 
-// Response Interceptor
 api.interceptors.response.use(
   (response) => response,
 
@@ -36,14 +35,13 @@ api.interceptors.response.use(
       const sentAuthorization =
         error.config?.headers?.Authorization;
 
-      const currentToken =
-        sessionStorage.getItem("access_token");
+      const currentToken = tokenStorage.get();
 
       if (
         currentToken &&
         sentAuthorization === `Bearer ${currentToken}`
       ) {
-        sessionStorage.removeItem("access_token");
+        tokenStorage.clear();
       }
     }
 

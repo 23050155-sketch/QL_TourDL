@@ -11,37 +11,76 @@ import {
   CreditCard,
   Star,
   UserRound,
-  House
+  House,
 } from "lucide-react";
 
 const menuItems = [
-  { label: "Tổng quan", path: "/admin", icon: LayoutDashboard },
-  { label: "Quản lý tour", path: "/admin/tours", icon: Map },
-  { label: "Quản lý điểm đến", path: "/admin/destinations", icon: MapPin },
-  { label: "Lịch khởi hành", path: "/admin/schedules", icon: CalendarDays },
-  { label: "Hướng dẫn viên", path: "/admin/guides", icon: Users },
-  { label: "Quản lý đặt tour", path: "/admin/bookings", icon: ClipboardList },
-  { label: "Thanh toán", path: "/admin/payments", icon: CreditCard },
-  { label: "Đánh giá", path: "/admin/reviews", icon: Star },
-  { label: "Khách hàng", path: "/admin/customers", icon: UserRound }
+  {
+    label: "Tổng quan",
+    path: "/admin",
+    icon: LayoutDashboard,
+  },
+  {
+    label: "Quản lý tour",
+    path: "/admin/tours",
+    icon: Map,
+  },
+  {
+    label: "Quản lý điểm đến",
+    path: "/admin/destinations",
+    icon: MapPin,
+  },
+  {
+    label: "Lịch khởi hành",
+    path: "/admin/schedules",
+    icon: CalendarDays,
+  },
+  {
+    label: "Hướng dẫn viên",
+    path: "/admin/guides",
+    icon: Users,
+  },
+  {
+    label: "Quản lý đặt tour",
+    path: "/admin/bookings",
+    icon: ClipboardList,
+  },
+  {
+    label: "Thanh toán",
+    path: "/admin/payments",
+    icon: CreditCard,
+  },
+  {
+    label: "Đánh giá",
+    path: "/admin/reviews",
+    icon: Star,
+  },
+  {
+    label: "Khách hàng",
+    path: "/admin/customers",
+    icon: UserRound,
+  },
 ];
 
 function AdminSidebar({ onNavigate }) {
   return (
     <aside className="flex h-full w-64 flex-col bg-slate-900 text-white">
+
       <div className="flex items-center gap-3 border-b border-slate-700 p-6">
         <Plane size={28} className="text-sky-400" />
 
         <div>
-          <h2 className="text-xl font-bold">VietTour</h2>
+          <h2 className="text-xl font-bold">
+            VietTour Admin
+          </h2>
 
           <p className="text-xs text-slate-400">
-            Administration
+            Hệ thống quản trị
           </p>
         </div>
       </div>
 
-      <nav className="flex-1 space-y-1 overflow-y-auto p-3">
+      <nav className="min-h-0 flex-1 space-y-1 overflow-y-auto p-3">
         {menuItems.map(({ label, path, icon: Icon }) => (
           <NavLink
             key={path}
@@ -72,6 +111,7 @@ function AdminSidebar({ onNavigate }) {
           Về trang chủ
         </NavLink>
       </div>
+
     </aside>
   );
 }
