@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import api from "@/services/api";
+import authService from "@/services/authService";
 
 function Login() {
   const navigate = useNavigate();
@@ -18,7 +18,7 @@ function Login() {
     setLoading(true);
 
     try {
-      const response = await api.post("/auth/login", {
+      const response = await authService.login({
         email,
         password
       });

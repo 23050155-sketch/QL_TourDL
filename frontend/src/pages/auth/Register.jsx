@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import api from "@/services/api";
+import authService from "@/services/authService";
 
 function Register() {
   const navigate = useNavigate();
@@ -31,7 +31,7 @@ function Register() {
     setLoading(true);
 
     try {
-      await api.post("/auth/register", {
+      await authService.register({
         ...form,
         phone: form.phone || null
       });

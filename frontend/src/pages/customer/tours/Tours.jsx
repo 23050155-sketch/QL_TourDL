@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from "react";
-import api from "@/services/api";
+import tourService from "@/services/tourService";
 
 function Tours() {
   const [tours, setTours] = useState([]);
@@ -10,7 +10,7 @@ function Tours() {
   useEffect(() => {
     async function fetchTours() {
       try {
-        const response = await api.get("/tours/");
+        const response = await tourService.getTours();
         setTours(response.data);
       } catch (err) {
         console.error(err);

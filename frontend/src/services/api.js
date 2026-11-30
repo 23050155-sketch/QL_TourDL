@@ -1,20 +1,54 @@
 import axios from "axios";
+import ENV from "@/config/env";
 
-// Cấu hình kết nối API đến Backend FastAPI
 const api = axios.create({
-  baseURL: "http://127.0.0.1:8001/api",
-  timeout: 10000
+  baseURL: ENV.API_BASE_URL,
+  timeout: ENV.API_TIMEOUT,
+
+  headers: {
+    Accept: "application/json",
+  },
 });
 
-// Tự động gửi JWT cho các API cần xác thực
-api.interceptors.request.use((config) => {
-  const token = sessionStorage.getItem("access_token");
+// Request Interceptor
+api.interceptors.request.use(
+  (config) => {
+    const token = sessionStorage.getItem("access_token");
 
-  if (token) {
-    config.headers.Authorization = `Bearer ${token}`;
+    if (token) {
+      config.headers.Authorization = `Bearer ${token}`;
+    }
+
+    return config;
+  },
+
+  (error) => Promise.reject(error)
+);
+
+// Response Interceptor
+api.interceptors.response.use(
+  (response) => response,
+
+  (error) => {
+    const status = error.response?.status;
+
+    if (status === 401) {
+      const sentAuthorization =
+        error.config?.headers?.Authorization;
+
+      const currentToken =
+        sessionStorage.getItem("access_token");
+
+      if (
+        currentToken &&
+        sentAuthorization === `Bearer ${currentToken}`
+      ) {
+        sessionStorage.removeItem("access_token");
+      }
+    }
+
+    return Promise.reject(error);
   }
-
-  return config;
-});
+);
 
 export default api;
