@@ -1,11 +1,12 @@
 import { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useLocation } from "react-router-dom";
 import { toast } from "sonner";
 
 import useAuth from "@/hooks/useAuth";
 
 function Login() {
   const navigate = useNavigate();
+  const location = useLocation();
   const { login } = useAuth();
 
   const [email, setEmail] = useState("");
@@ -27,8 +28,19 @@ function Login() {
 
       toast.success("Đăng nhập thành công");
 
+      const from = location.state?.from;
+      const pathname = typeof from === "string"
+        ? from
+        : from?.pathname;
+
+      const safeReturn =
+        typeof pathname === "string" &&
+        /^\/(?:booking\/create\/\d+|my-bookings(?:\/\d+)?|my-payments|payments\/create\/\d+|profile(?:\/change-password)?|my-reviews|reviews\/(?:create|edit)\/\d+)$/.test(pathname);
+
       navigate(
-        user.role === "admin" ? "/admin" : "/",
+        user.role === "admin"
+          ? "/admin"
+          : safeReturn ? pathname : "/",
         { replace: true }
       );
     } catch (err) {

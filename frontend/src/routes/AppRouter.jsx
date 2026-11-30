@@ -1,4 +1,13 @@
-﻿import {
+import BookingCreate from "@/pages/customer/bookings/BookingCreate";
+import MyBookings from "@/pages/customer/bookings/MyBookings";
+import BookingDetail from "@/pages/customer/bookings/BookingDetail";
+import PaymentCreate from "@/pages/customer/payments/PaymentCreate";
+import MyPayments from "@/pages/customer/payments/MyPayments";
+import Profile from "@/pages/customer/profile/Profile";
+import ChangePassword from "@/pages/customer/profile/ChangePassword";
+import MyReviews from "@/pages/customer/reviews/MyReviews";
+import ReviewForm from "@/pages/customer/reviews/ReviewForm";
+import {
   BrowserRouter,
   Routes,
   Route,
@@ -13,6 +22,7 @@ import GuestRoute from "@/routes/GuestRoute";
 
 import Home from "@/pages/customer/home/Home";
 import Tours from "@/pages/customer/tours/Tours";
+import TourDetail from "@/pages/customer/tours/TourDetail";
 
 import Login from "@/pages/auth/Login";
 import Register from "@/pages/auth/Register";
@@ -40,9 +50,24 @@ function AppRouter() {
         <Route element={<CustomerLayout />}>
           <Route index element={<Home />} />
           <Route path="tours" element={<Tours />} />
+          <Route path="tours/:tourId" element={<TourDetail />} />
         </Route>
 
-        {/* Guest Routes */}
+                <Route element={<ProtectedRoute allowedRoles={["customer"]} />}>
+          <Route element={<CustomerLayout />}>
+            <Route path="booking/create/:scheduleId" element={<BookingCreate />} />
+            <Route path="my-bookings" element={<MyBookings />} />
+            <Route path="my-bookings/:bookingId" element={<BookingDetail />} />
+            <Route path="payments/create/:bookingId" element={<PaymentCreate />} />
+            <Route path="my-payments" element={<MyPayments />} />
+            <Route path="profile" element={<Profile />} />
+            <Route path="profile/change-password" element={<ChangePassword />} />
+            <Route path="my-reviews" element={<MyReviews />} />
+            <Route path="reviews/create/:bookingId" element={<ReviewForm />} />
+            <Route path="reviews/edit/:reviewId" element={<ReviewForm />} />
+          </Route>
+        </Route>
+{/* Guest Routes */}
         <Route element={<GuestRoute />}>
           <Route element={<AuthLayout />}>
             <Route path="login" element={<Login />} />
