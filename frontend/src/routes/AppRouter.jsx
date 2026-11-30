@@ -1,4 +1,4 @@
-import {
+﻿import {
   BrowserRouter,
   Routes,
   Route,
@@ -18,23 +18,18 @@ import Login from "@/pages/auth/Login";
 import Register from "@/pages/auth/Register";
 
 import Dashboard from "@/pages/admin/dashboard/Dashboard";
+import TourManagement from "@/pages/admin/tours/TourManagement";
+import DestinationManagement from "@/pages/admin/destinations/DestinationManagement";
+import ScheduleManagement from "@/pages/admin/schedules/ScheduleManagement";
+import GuideManagement from "@/pages/admin/guides/GuideManagement";
 
+import BookingManagement from "@/pages/admin/bookings/BookingManagement";
+import PaymentManagement from "@/pages/admin/payments/PaymentManagement";
+import ReviewManagement from "@/pages/admin/reviews/ReviewManagement";
+import CustomerManagement from "@/pages/admin/customers/CustomerManagement";
 import NotFound from "@/pages/errors/NotFound";
 import Forbidden from "@/pages/errors/Forbidden";
 
-function ComingSoon({ title }) {
-  return (
-    <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-      <h1 className="text-2xl font-bold text-slate-800">
-        {title}
-      </h1>
-
-      <p className="mt-3 text-slate-500">
-        Module đang được phát triển.
-      </p>
-    </section>
-  );
-}
 
 function AppRouter() {
   return (
@@ -64,42 +59,42 @@ function AppRouter() {
 
             <Route
               path="tours"
-              element={<ComingSoon title="Quản lý tour" />}
+              element={<TourManagement />}
             />
 
             <Route
               path="destinations"
-              element={<ComingSoon title="Quản lý điểm đến" />}
+              element={<DestinationManagement />}
             />
 
             <Route
               path="schedules"
-              element={<ComingSoon title="Lịch khởi hành" />}
+              element={<ScheduleManagement />}
             />
 
             <Route
               path="guides"
-              element={<ComingSoon title="Hướng dẫn viên" />}
+              element={<GuideManagement />}
             />
 
             <Route
               path="bookings"
-              element={<ComingSoon title="Quản lý đặt tour" />}
+              element={<BookingManagement />}
             />
 
             <Route
               path="payments"
-              element={<ComingSoon title="Quản lý thanh toán" />}
+              element={<PaymentManagement />}
             />
 
             <Route
               path="reviews"
-              element={<ComingSoon title="Quản lý đánh giá" />}
+              element={<ReviewManagement />}
             />
 
             <Route
               path="customers"
-              element={<ComingSoon title="Quản lý khách hàng" />}
+              element={<CustomerManagement />}
             />
           </Route>
         </Route>

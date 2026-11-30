@@ -1,0 +1,264 @@
+﻿import { useState } from "react";
+import { toast } from "sonner";
+import FormModal from "@/components/admin/FormModal";
+import { getErrorMessage } from "@/utils/formatters";
+
+const inputClass =
+  "w-full rounded-lg border border-slate-300 bg-white p-2";
+
+const buttonClass =
+  "rounded-lg bg-blue-600 px-3 py-2 text-sm text-white disabled:opacity-50";
+
+export default function RelationManager({
+  title,
+  load,
+  loadOptions,
+  add,
+  remove,
+  update,
+  itemKey,
+  optionLabel,
+  ordered = false,
+  allowAdd = true,
+}) {
+  const [open, setOpen] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [items, setItems] = useState([]);
+  const [options, setOptions] = useState([]);
+  const [selected, setSelected] = useState("");
+  const [order, setOrder] = useState(1);
+  const [draftOrders, setDraftOrders] = useState({});
+
+  async function refresh() {
+    const [relations, available] = await Promise.all([
+      load(),
+      loadOptions(),
+    ]);
+
+    setItems(relations.data);
+    setOptions(available.data);
+    setDraftOrders({});
+    setSelected("");
+
+    if (ordered) {
+      setOrder(
+        Math.max(0, ...relations.data.map(row => row.visit_order)) + 1
+      );
+    }
+  }
+
+  async function execute(task) {
+    if (busy) return;
+
+    setBusy(true);
+    setError("");
+
+    try {
+      await task();
+    } catch (error) {
+      setError(getErrorMessage(error));
+      toast.error(getErrorMessage(error));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  function show() {
+    setOpen(true);
+    setItems([]);
+    setOptions([]);
+    execute(refresh);
+  }
+
+  function mutate(task) {
+    execute(async () => {
+      await task();
+      toast.success("Thao tác thành công");
+      await refresh();
+    });
+  }
+
+  const availableOptions = options.filter(
+    option =>
+      !items.some(row => row[itemKey] === option.id) &&
+      (!option.status || option.status === "active")
+  );
+
+  return (
+    <>
+      <button
+        type="button"
+        className={buttonClass}
+        onClick={show}
+      >
+        {title}
+      </button>
+
+      <FormModal
+        open={open}
+        title={title}
+        busy={busy}
+        onClose={() => setOpen(false)}
+      >
+        <div className="space-y-4">
+          {error && (
+            <p role="alert" className="rounded-lg bg-red-50 p-3 text-red-700">
+              {error}
+            </p>
+          )}
+
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => execute(refresh)}
+            className={buttonClass}
+          >
+            Làm mới
+          </button>
+
+          {allowAdd && (
+            <form
+              className="space-y-3 rounded-lg bg-slate-50 p-3"
+              onSubmit={event => {
+                event.preventDefault();
+
+                if (!selected) return;
+
+                mutate(() =>
+                  add(Number(selected), Number(order))
+                );
+              }}
+            >
+              <label className="block">
+                Chọn đối tượng
+                <select
+                  required
+                  value={selected}
+                  disabled={busy}
+                  onChange={event => setSelected(event.target.value)}
+                  className={inputClass}
+                >
+                  <option value="">-- Chọn --</option>
+
+                  {availableOptions.map(option => (
+                    <option key={option.id} value={option.id}>
+                      {optionLabel(option)}
+                    </option>
+                  ))}
+                </select>
+              </label>
+
+              {ordered && (
+                <label className="block">
+                  Thứ tự tham quan
+                  <input
+                    type="number"
+                    min={1}
+                    step={1}
+                    required
+                    value={order}
+                    disabled={busy}
+                    onChange={event => setOrder(event.target.value)}
+                    className={inputClass}
+                  />
+                </label>
+              )}
+
+              <button
+                type="submit"
+                disabled={busy || !selected}
+                className={buttonClass}
+              >
+                Thêm liên kết
+              </button>
+            </form>
+          )}
+
+          <h3 className="font-semibold">
+            Danh sách liên kết ({items.length})
+          </h3>
+
+          {busy && <p>Đang xử lý dữ liệu...</p>}
+
+          {!busy && !error && items.length === 0 && (
+            <p className="text-slate-500">
+              Chưa có liên kết.
+            </p>
+          )}
+
+          {[...items]
+            .sort((a, b) =>
+              ordered ? a.visit_order - b.visit_order : 0
+            )
+            .map(row => {
+              const id = row[itemKey];
+              const option = options.find(item => item.id === id);
+              const currentOrder = draftOrders[id] ?? row.visit_order;
+
+              return (
+                <div
+                  key={id}
+                  className="space-y-2 rounded-lg border border-slate-200 p-3"
+                >
+                  <p className="font-medium">
+                    {option ? optionLabel(option) : `#${id}`}
+                  </p>
+
+                  {ordered && (
+                    <form
+                      className="flex flex-wrap items-center gap-2"
+                      onSubmit={event => {
+                        event.preventDefault();
+                        mutate(() => update(row, Number(currentOrder)));
+                      }}
+                    >
+                      <label className="flex items-center gap-2">
+                        Thứ tự
+                        <input
+                          type="number"
+                          min={1}
+                          step={1}
+                          required
+                          disabled={busy}
+                          value={currentOrder}
+                          className="w-20 rounded border p-2"
+                          onChange={event =>
+                            setDraftOrders(previous => ({
+                              ...previous,
+                              [id]: event.target.value,
+                            }))
+                          }
+                        />
+                      </label>
+
+                      <button
+                        type="submit"
+                        disabled={busy}
+                        className={buttonClass}
+                      >
+                        Lưu thứ tự
+                      </button>
+                    </form>
+                  )}
+
+                  <button
+                    type="button"
+                    disabled={busy}
+                    className="rounded-lg bg-red-100 px-3 py-2 text-red-700"
+                    onClick={() => {
+                      if (window.confirm("Xác nhận gỡ liên kết này?")) {
+                        mutate(() => remove(row));
+                      }
+                    }}
+                  >
+                    Gỡ liên kết
+                  </button>
+                </div>
+              );
+            })}
+        </div>
+      </FormModal>
+    </>
+  );
+}
