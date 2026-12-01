@@ -88,7 +88,7 @@ function ReviewEditor({ data }) {
         <textarea
           rows={6}
           maxLength={2000}
-          value={comment}
+          value={comment} name="comment"
           disabled={busy}
           onChange={(e) => setComment(e.target.value)}
           placeholder="Chia sẻ trải nghiệm của bạn..."

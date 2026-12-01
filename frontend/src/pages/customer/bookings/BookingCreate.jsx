@@ -160,7 +160,7 @@ export default function BookingCreate() {
                 Số lượng hành khách
                 <select
                   disabled={busy}
-                  value={passengers.length}
+                  value={passengers.length} name="number_of_people"
                   onChange={e => changePeople(e.target.value)}
                   className="rounded-lg border border-solid border-slate-300 p-3"
                 >

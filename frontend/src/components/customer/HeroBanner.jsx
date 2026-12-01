@@ -26,7 +26,7 @@ export default function HeroBanner() {
           <input
             type="search"
             aria-label="Tìm kiếm tour"
-            value={keyword}
+            value={keyword} name="search"
             maxLength={255}
             onChange={(event) => setKeyword(event.target.value)}
             placeholder="Bạn muốn đi đâu?"

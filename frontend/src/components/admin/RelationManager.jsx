@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { toast } from "sonner";
 import FormModal from "@/components/admin/FormModal";
 import { getErrorMessage } from "@/utils/formatters";
@@ -134,7 +134,7 @@ export default function RelationManager({
                 Chọn đối tượng
                 <select
                   required
-                  value={selected}
+                  value={selected} name="relation_id"
                   disabled={busy}
                   onChange={event => setSelected(event.target.value)}
                   className={inputClass}
@@ -157,7 +157,7 @@ export default function RelationManager({
                     min={1}
                     step={1}
                     required
-                    value={order}
+                    value={order} name="visit_order"
                     disabled={busy}
                     onChange={event => setOrder(event.target.value)}
                     className={inputClass}
@@ -221,7 +221,7 @@ export default function RelationManager({
                           step={1}
                           required
                           disabled={busy}
-                          value={currentOrder}
+                          value={currentOrder} name={`visit_order_${id}`}
                           className="w-20 rounded border p-2"
                           onChange={event =>
                             setDraftOrders(previous => ({

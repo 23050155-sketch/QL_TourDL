@@ -34,20 +34,20 @@ function AdminHeader({ onToggleSidebar }) {
   };
 
   return (
-    <header className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 bg-white px-4 py-4 md:px-6">
+    <header className="flex min-w-0 flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-white px-3 py-3 sm:px-4 xl:px-6">
 
-      <div className="flex min-w-0 items-center gap-3">
+      <div className="flex min-w-0 flex-1 items-center gap-2 sm:gap-3">
         <button
           type="button"
           onClick={onToggleSidebar}
           aria-label="Mở hoặc đóng menu"
-          className="rounded-lg p-2 hover:bg-slate-100 lg:hidden"
+          className="shrink-0 rounded-lg p-2 hover:bg-slate-100 lg:hidden"
         >
           <Menu size={24} />
         </button>
 
         <div>
-          <h2 className="text-lg font-semibold text-slate-800">
+          <h2 className="text-base font-semibold text-slate-800 sm:text-lg">
             Trang quản trị
           </h2>
 
@@ -57,7 +57,7 @@ function AdminHeader({ onToggleSidebar }) {
         </div>
       </div>
 
-      <div className="flex min-w-0 flex-wrap items-center gap-3">
+      <div className="flex min-w-0 flex-wrap items-center gap-2 sm:gap-3">
         <Link
           to="/"
           className="flex items-center gap-2 text-slate-600 hover:text-blue-600"
@@ -72,7 +72,7 @@ function AdminHeader({ onToggleSidebar }) {
           </div>
 
           <div className="hidden min-w-0 sm:block">
-            <p className="max-w-40 truncate text-sm font-semibold">
+            <p className="max-w-28 truncate text-sm font-semibold xl:max-w-40">
               {user?.full_name || "Quản trị viên"}
             </p>
 
@@ -90,7 +90,7 @@ function AdminHeader({ onToggleSidebar }) {
           className="flex items-center gap-2 rounded-lg bg-red-50 px-3 py-2 text-red-600 hover:bg-red-100 disabled:opacity-50"
         >
           <LogOut size={18} />
-          <span className="hidden md:inline">Đăng xuất</span>
+          <span className="hidden xl:inline">Đăng xuất</span>
         </button>
       </div>
 

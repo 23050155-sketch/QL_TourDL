@@ -102,7 +102,7 @@ function ProfileForm({ user, restoreSession }) {
               Họ và tên
               <input
                 className={inputClass}
-                value={fullName}
+                value={fullName} name="full_name" autoComplete="name"
                 onChange={(e) => setFullName(e.target.value)}
                 autoComplete="name"
                 minLength={2}
@@ -116,7 +116,7 @@ function ProfileForm({ user, restoreSession }) {
               Email
               <input
                 className={`${inputClass} bg-slate-100`}
-                value={user.email}
+                value={user.email} name="email" autoComplete="email"
                 readOnly
               />
             </label>
@@ -126,7 +126,7 @@ function ProfileForm({ user, restoreSession }) {
               <input
                 type="tel"
                 className={inputClass}
-                value={phone}
+                value={phone} name="phone" autoComplete="tel"
                 onChange={(e) => setPhone(e.target.value)}
                 autoComplete="tel"
                 maxLength={20}
@@ -138,7 +138,7 @@ function ProfileForm({ user, restoreSession }) {
               Trạng thái tài khoản
               <input
                 className={`${inputClass} bg-slate-100`}
-                value={
+                name="account_status" value={
                   user.status === "active"
                     ? "Đang hoạt động"
                     : user.status

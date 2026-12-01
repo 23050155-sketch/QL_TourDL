@@ -1,4 +1,4 @@
-﻿import { useState, useCallback } from "react";
+import { useState, useCallback } from "react";
 import { toast } from "sonner";
 
 import PageHeader from "@/components/admin/PageHeader";
@@ -180,7 +180,7 @@ export default function ManagementPage({
           {!!statuses.length && (
             <select
               aria-label="Lọc trạng thái"
-              value={status}
+              value={status} name="status"
               onChange={event => {
                 setStatus(event.target.value);
                 setPage(1);
@@ -240,7 +240,7 @@ export default function ManagementPage({
                 <label className="block">
                   {selected.action.inputLabel}
                   <input
-                    value={value}
+                    value={value} name="action_value"
                     onChange={event => setValue(event.target.value)}
                     maxLength={150}
                     disabled={busy}

@@ -74,7 +74,7 @@ function Login() {
         <input
           type="email"
           placeholder="Email"
-          value={email}
+          value={email} name="email" autoComplete="username" aria-label="Email"
           onChange={(e) => setEmail(e.target.value)}
           autoComplete="email"
           maxLength={190}
@@ -84,7 +84,7 @@ function Login() {
         <input
           type="password"
           placeholder="Mật khẩu"
-          value={password}
+          value={password} name="password" autoComplete="current-password" aria-label="Mat khau"
           onChange={(e) => setPassword(e.target.value)}
           autoComplete="current-password"
           maxLength={128}

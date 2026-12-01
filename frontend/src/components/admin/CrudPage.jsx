@@ -242,7 +242,7 @@ export default function CrudPage({
             {!!statuses.length && (
               <select
                 aria-label="Lọc trạng thái"
-                value={status}
+                value={status} name="status"
                 onChange={event => {
                   setStatus(event.target.value);
                   pagination.resetPage();

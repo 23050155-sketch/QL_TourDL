@@ -9,6 +9,7 @@
 
 /* 2. Tích hợp Tailwind CSS v4 */
 @import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
 @import "tailwindcss/utilities.css" layer(utilities);
 
 /* 3. CSS nền tảng */
@@ -42,7 +43,7 @@
 
   body {
     margin: 0;
-    min-width: 320px;
+    min-width: 0;
     min-height: 100vh;
   }
 
@@ -65,5 +66,39 @@
   :focus-visible {
     outline: 2px solid #0284c7;
     outline-offset: 2px;
+  }
+}
+
+/* RESPONSIVE FOUNDATION */
+@layer base {
+  h1, h2, h3, h4 {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
+  button, input, select, textarea {
+    max-width: 100%;
+    font: inherit;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  p, label {
+    overflow-wrap: anywhere;
   }
 }

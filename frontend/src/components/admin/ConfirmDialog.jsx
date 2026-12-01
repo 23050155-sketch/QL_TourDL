@@ -7,7 +7,7 @@ export default function ConfirmDialog({
   return (
     <FormModal open={open} title={title} onClose={onCancel} busy={busy}>
       <p className="mt-0 text-slate-600">{message}</p>
-      <div className="mt-6 flex justify-end gap-3">
+      <div className="mt-6 flex flex-wrap justify-end gap-2 sm:gap-3">
         <button type="button" disabled={busy} onClick={onCancel}
           className="cursor-pointer rounded-lg border-0 bg-slate-200 px-4 py-2">
           Hủy

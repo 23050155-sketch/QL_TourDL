@@ -16,7 +16,7 @@ function AdminLayout() {
   }
 
   return (
-    <div className="flex min-h-screen bg-slate-100">
+    <div className="flex min-h-dvh min-w-0 bg-slate-100">
       {sidebarOpen && (
         <button
           type="button"
@@ -36,12 +36,12 @@ function AdminLayout() {
         <AdminSidebar onNavigate={closeSidebar} />
       </div>
 
-      <div className="flex min-h-screen min-w-0 flex-1 flex-col lg:ml-64">
+      <div className="flex min-h-dvh min-w-0 flex-1 flex-col lg:ml-64">
         <AdminHeader
           onToggleSidebar={toggleSidebar}
         />
 
-        <main className="flex-1 p-4 md:p-6">
+        <main className="min-w-0 flex-1 p-3 sm:p-4 md:p-6">
           <Outlet />
         </main>
       </div>

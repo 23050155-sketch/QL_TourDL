@@ -32,12 +32,12 @@ export default function TourFilters({ filters, provinces, onApply, onReset }) {
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <label className="flex flex-col gap-2 text-sm font-medium">
           Từ khóa
-          <input type="search" maxLength={255} className={inputClass} value={draft.search} onChange={(e) => update("search", e.target.value)} placeholder="Tên tour..." />
+          <input type="search" maxLength={255} className={inputClass} value={draft.search} name="search" onChange={(e) => update("search", e.target.value)} placeholder="Tên tour..." />
         </label>
 
         <label className="flex flex-col gap-2 text-sm font-medium">
           Tỉnh / Thành phố
-          <select className={inputClass} value={draft.province} onChange={(e) => update("province", e.target.value)}>
+          <select className={inputClass} value={draft.province} name="province" onChange={(e) => update("province", e.target.value)}>
             <option value="">Tất cả điểm đến</option>
             {[...new Set([...provinces, draft.province].filter(Boolean))].sort().map((province) => (
               <option key={province} value={province}>{province}</option>
@@ -47,22 +47,22 @@ export default function TourFilters({ filters, provinces, onApply, onReset }) {
 
         <label className="flex flex-col gap-2 text-sm font-medium">
           Thời lượng
-          <input type="number" min="1" max="365" className={inputClass} value={draft.duration_days} onChange={(e) => update("duration_days", e.target.value)} placeholder="Số ngày" />
+          <input type="number" min="1" max="365" className={inputClass} value={draft.duration_days} name="duration_days" onChange={(e) => update("duration_days", e.target.value)} placeholder="Số ngày" />
         </label>
 
         <label className="flex flex-col gap-2 text-sm font-medium">
           Giá tối thiểu (đ)
-          <input type="number" min="0" max="9999999999.99" step="0.01" className={inputClass} value={draft.min_price} onChange={(e) => update("min_price", e.target.value)} />
+          <input type="number" min="0" max="9999999999.99" step="0.01" className={inputClass} value={draft.min_price} name="min_price" onChange={(e) => update("min_price", e.target.value)} />
         </label>
 
         <label className="flex flex-col gap-2 text-sm font-medium">
           Giá tối đa (đ)
-          <input type="number" min="0" max="9999999999.99" step="0.01" className={inputClass} value={draft.max_price} onChange={(e) => update("max_price", e.target.value)} />
+          <input type="number" min="0" max="9999999999.99" step="0.01" className={inputClass} value={draft.max_price} name="max_price" onChange={(e) => update("max_price", e.target.value)} />
         </label>
 
         <label className="flex flex-col gap-2 text-sm font-medium">
           Sắp xếp
-          <select className={inputClass} value={draft.sort_by} onChange={(e) => update("sort_by", e.target.value)}>
+          <select className={inputClass} value={draft.sort_by} name="sort_by" onChange={(e) => update("sort_by", e.target.value)}>
             <option value="newest">Mới nhất</option>
             <option value="oldest">Cũ nhất</option>
             <option value="price_asc">Giá tăng dần</option>

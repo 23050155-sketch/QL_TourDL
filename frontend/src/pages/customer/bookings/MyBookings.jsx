@@ -39,7 +39,7 @@ export default function MyBookings() {
       <div className="my-6 flex flex-wrap items-center justify-between gap-4">
         <select
           aria-label="Lọc trạng thái"
-          value={status}
+          value={status} name="status"
           onChange={e => setStatus(e.target.value)}
           className="rounded-lg border border-solid border-slate-300 bg-white p-3"
         >

@@ -8,7 +8,7 @@ export default function Pagination({ page, totalPages, totalItems, onPageChange 
       <span className="text-sm text-slate-500">
         Tổng cộng {totalItems} bản ghi
       </span>
-      <div className="flex items-center gap-3">
+      <div className="flex flex-wrap items-center gap-2 sm:gap-3">
         <button type="button" className={buttonClass} disabled={page <= 1}
           onClick={() => onPageChange(page - 1)}>
           <ChevronLeft size={16} /> Trước

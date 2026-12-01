@@ -156,7 +156,7 @@ export default function Dashboard() {
             <article className={panelClass}>
               <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                 <h2 className="m-0 text-lg font-semibold">Doanh thu theo tháng</h2>
-                <select aria-label="Năm thống kê" value={year}
+                <select aria-label="Năm thống kê" value={year} name="year"
                   onChange={(event) => setYear(Number(event.target.value))}
                   className="rounded-lg border border-solid border-slate-300 bg-white px-3 py-2">
                   {Array.from({ length: 5 }, (_, index) => new Date().getFullYear() - index)

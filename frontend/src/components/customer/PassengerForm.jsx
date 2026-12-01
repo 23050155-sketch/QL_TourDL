@@ -35,7 +35,7 @@ export default function PassengerForm({
                 required
                 minLength={2}
                 maxLength={150}
-                value={passenger.full_name}
+                value={passenger.full_name} name={`passengers[${index}].full_name`}
                 onChange={e =>
                   update(index, "full_name", e.target.value)
                 }
@@ -49,7 +49,7 @@ export default function PassengerForm({
               <input
                 type="date"
                 max={new Date().toLocaleDateString("en-CA")}
-                value={passenger.date_of_birth}
+                value={passenger.date_of_birth} name={`passengers[${index}].date_of_birth`}
                 onChange={e =>
                   update(index, "date_of_birth", e.target.value)
                 }
@@ -62,7 +62,7 @@ export default function PassengerForm({
               <input
                 type="tel"
                 maxLength={20}
-                value={passenger.phone}
+                value={passenger.phone} name={`passengers[${index}].phone`}
                 onChange={e =>
                   update(index, "phone", e.target.value)
                 }

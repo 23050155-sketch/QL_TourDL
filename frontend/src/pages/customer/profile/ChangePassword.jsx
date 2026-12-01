@@ -91,7 +91,7 @@ export default function ChangePassword() {
             <input
               type={show ? "text" : "password"}
               className={inputClass}
-              value={current}
+              value={current} name="current_password" autoComplete="current-password"
               onChange={(e) => setCurrent(e.target.value)}
               autoComplete="current-password"
               maxLength={128}
@@ -105,7 +105,7 @@ export default function ChangePassword() {
             <input
               type={show ? "text" : "password"}
               className={inputClass}
-              value={password}
+              value={password} name="new_password" autoComplete="new-password"
               onChange={(e) => setPassword(e.target.value)}
               autoComplete="new-password"
               minLength={8}
@@ -120,7 +120,7 @@ export default function ChangePassword() {
             <input
               type={show ? "text" : "password"}
               className={inputClass}
-              value={confirm}
+              value={confirm} name="confirm_password" autoComplete="new-password"
               onChange={(e) => setConfirm(e.target.value)}
               autoComplete="new-password"
               minLength={8}
@@ -133,7 +133,7 @@ export default function ChangePassword() {
           <label className="flex items-center gap-2">
             <input
               type="checkbox"
-              checked={show}
+              checked={show} name="show_password"
               onChange={(e) => setShow(e.target.checked)}
             />
             Hiển thị mật khẩu

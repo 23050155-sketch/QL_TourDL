@@ -64,9 +64,9 @@ const menuItems = [
 
 function AdminSidebar({ onNavigate }) {
   return (
-    <aside className="flex h-full w-64 flex-col bg-slate-900 text-white">
+    <aside className="flex h-full w-64 max-w-[85vw] flex-col bg-slate-900 text-white">
 
-      <div className="flex items-center gap-3 border-b border-slate-700 p-6">
+      <div className="flex shrink-0 items-center gap-3 border-b border-slate-700 p-4 sm:p-6">
         <Plane size={28} className="text-sky-400" />
 
         <div>
@@ -101,7 +101,7 @@ function AdminSidebar({ onNavigate }) {
         ))}
       </nav>
 
-      <div className="border-t border-slate-700 p-3">
+      <div className="shrink-0 border-t border-slate-700 p-3">
         <NavLink
           to="/"
           onClick={onNavigate}
