@@ -22,7 +22,7 @@ export default function BookingDetail() {
   const { bookingId } = useParams();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
-  const [guides, setGuides] = useState(null);
+
   const submitting = useRef(false);
 
   const load = useCallback(async () => {
@@ -31,6 +31,20 @@ export default function BookingDetail() {
   }, [bookingId]);
 
   const result = useAsyncData(load);
+
+  const canViewGuides = result.data?.status === "paid";
+
+  const loadAssignedGuides = useCallback(async () => {
+    if (!canViewGuides) return [];
+
+    const response = await bookingService.getBookingGuides(
+      bookingId
+    );
+
+    return response.data;
+  }, [bookingId, canViewGuides]);
+
+  const guideResult = useAsyncData(loadAssignedGuides);
 
   async function cancelBooking() {
     if (submitting.current) return;
@@ -46,26 +60,8 @@ export default function BookingDetail() {
     try {
       await bookingService.cancelBooking(bookingId);
       toast.success("Đã hủy đơn đặt tour.");
-      setGuides(null);
+
       result.reload();
-    } catch (err) {
-      setError(getErrorMessage(err));
-    } finally {
-      submitting.current = false;
-      setBusy(false);
-    }
-  }
-
-  async function loadGuides() {
-    if (submitting.current) return;
-
-    submitting.current = true;
-    setBusy(true);
-    setError("");
-
-    try {
-      const response = await bookingService.getBookingGuides(bookingId);
-      setGuides(response.data);
     } catch (err) {
       setError(getErrorMessage(err));
     } finally {
@@ -131,25 +127,87 @@ export default function BookingDetail() {
             ))}
           </section>
 
-          {booking.status === "paid" && (
+          {canViewGuides && (
             <section className={panel}>
-              <h2>Hướng dẫn viên</h2>
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h2 className="m-0">
+                  Hướng dẫn viên phụ trách
+                </h2>
 
-              <button disabled={busy} onClick={loadGuides}>
-                Xem thông tin hướng dẫn viên
-              </button>
+                <button
+                  type="button"
+                  disabled={guideResult.loading}
+                  onClick={guideResult.reload}
+                  className="rounded-lg border-0 bg-sky-600 px-4 py-2 text-sm font-medium text-white hover:bg-sky-700 disabled:opacity-50"
+                >
+                  Làm mới thông tin
+                </button>
+              </div>
 
-              {guides && (
-                guides.length === 0
-                  ? <p>Chưa có hướng dẫn viên được phân công.</p>
-                  : guides.map(guide => (
-                    <div key={guide.id} className="my-3 rounded-lg bg-slate-50 p-4">
-                      <strong>{guide.full_name}</strong>
-                      <p>{guide.phone}</p>
-                      <p>{guide.email}</p>
-                    </div>
-                  ))
+              {guideResult.loading ? (
+                <p role="status" className="mt-4 text-slate-500">
+                  Đang tải thông tin hướng dẫn viên...
+                </p>
+              ) : guideResult.error ? (
+                <p
+                  role="alert"
+                  className="mt-4 rounded-lg bg-red-50 p-3 text-red-700"
+                >
+                  {getErrorMessage(guideResult.error)}
+                </p>
+              ) : !guideResult.data?.length ? (
+                <p className="mt-4 rounded-lg bg-amber-50 p-4 text-amber-800">
+                  Chưa có hướng dẫn viên được phân công hoặc đang hoạt động.
+                </p>
+              ) : (
+                <div className="mt-4 grid gap-4">
+                  {guideResult.data.map((guide) => (
+                    <article
+                      key={guide.id}
+                      className="rounded-xl bg-slate-50 p-5 ring-1 ring-slate-200"
+                    >
+                      <div className="flex items-center gap-4">
+                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-sky-100 text-xl font-bold text-sky-700">
+                          {guide.full_name?.charAt(0) || "H"}
+                        </div>
+
+                        <div className="min-w-0">
+                          <strong className="text-lg text-slate-900">
+                            {guide.full_name}
+                          </strong>
+
+                          <p className="m-0 text-sm text-sky-700">
+                            Hướng dẫn viên du lịch
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="mt-4 grid gap-2 text-sm">
+                        <div>
+                          <strong>Số điện thoại: </strong>
+                          {guide.phone || "Chưa cung cấp"}
+                        </div>
+
+                        <div className="break-all">
+                          <strong>Email: </strong>
+                          {guide.email || "Chưa cung cấp"}
+                        </div>
+
+                        {guide.experience_years != null && (
+                          <div>
+                            <strong>Kinh nghiệm: </strong>
+                            {guide.experience_years} năm
+                          </div>
+                        )}
+                      </div>
+                    </article>
+                  ))}
+                </div>
               )}
+
+              <p className="mb-0 mt-4 text-sm text-slate-500">
+                Thông tin liên hệ hướng dẫn viên phục vụ chuyến đi của bạn.
+              </p>
             </section>
           )}
         </div>
