@@ -79,6 +79,39 @@ export default function RelationManager({
     });
   }
 
+
+  function validateVisitOrder(value, excludeId = null) {
+    if (!ordered) return true;
+
+    const number = Number(value);
+
+    let message = "";
+
+    if (
+      !Number.isInteger(number) ||
+      number < 1 ||
+      number > 2147483647
+    ) {
+      message = "Th\u1ee9 t\u1ef1 tham quan ph\u1ea3i l\u00e0 s\u1ed1 nguy\u00ean d\u01b0\u01a1ng h\u1ee3p l\u1ec7.";
+    } else if (
+      items.some(
+        row =>
+          row[itemKey] !== excludeId &&
+          Number(row.visit_order) === number
+      )
+    ) {
+      message = `Th\u1ee9 t\u1ef1 tham quan ${number} \u0111\u00e3 \u0111\u01b0\u1ee3c s\u1eed d\u1ee5ng trong tour n\u00e0y.`;
+    }
+
+    if (message) {
+      setError(message);
+      toast.error(message);
+      return false;
+    }
+
+    return true;
+  }
+
   const availableOptions = options.filter(
     option =>
       !items.some(row => row[itemKey] === option.id) &&
@@ -124,6 +157,7 @@ export default function RelationManager({
                 event.preventDefault();
 
                 if (!selected) return;
+                if (!validateVisitOrder(order)) return;
 
                 mutate(() =>
                   add(Number(selected), Number(order))
@@ -210,6 +244,8 @@ export default function RelationManager({
                       className="flex flex-wrap items-center gap-2"
                       onSubmit={event => {
                         event.preventDefault();
+                        if (!validateVisitOrder(currentOrder, id)) return;
+
                         mutate(() => update(row, Number(currentOrder)));
                       }}
                     >

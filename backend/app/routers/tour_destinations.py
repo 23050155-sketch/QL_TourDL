@@ -1,6 +1,7 @@
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from app.database import get_db
@@ -20,8 +21,54 @@ router = APIRouter(
 )
 
 
+
+def ensure_visit_order_available(
+    db: Session,
+    tour_id: int,
+    visit_order: int,
+    exclude_destination_id: int | None = None,
+):
+    query = db.query(TourDestination).filter(
+        TourDestination.tour_id == tour_id,
+        TourDestination.visit_order == visit_order,
+    )
+
+    if exclude_destination_id is not None:
+        query = query.filter(
+            TourDestination.destination_id != exclude_destination_id
+        )
+
+    if query.first() is not None:
+        raise HTTPException(
+            status_code=409,
+            detail=(
+                f"Th\u1ee9 t\u1ef1 tham quan {visit_order} "
+                "\u0111\u00e3 \u0111\u01b0\u1ee3c s\u1eed d\u1ee5ng trong Tour n\u00e0y"
+            ),
+        )
+
+
+def commit_tour_destination(db: Session):
+    try:
+        db.commit()
+    except IntegrityError as exc:
+        db.rollback()
+
+        args = getattr(exc.orig, "args", ())
+        if args and args[0] == 1062:
+            raise HTTPException(
+                status_code=409,
+                detail=(
+                    "\u0110\u1ecba \u0111i\u1ec3m ho\u1eb7c th\u1ee9 t\u1ef1 tham quan "
+                    "\u0111\u00e3 t\u1ed3n t\u1ea1i trong Tour n\u00e0y"
+                ),
+            ) from exc
+
+        raise
+
+
 class VisitOrderUpdate(BaseModel):
-    visit_order: int = Field(ge=1)
+    visit_order: int = Field(strict=True, ge=1, le=2147483647)
 
 
 
@@ -161,6 +208,10 @@ def add_destination_to_tour(
             detail="Địa điểm đã thuộc Tour này",
         )
 
+    ensure_visit_order_available(
+        db, tour_id, data.visit_order
+    )
+
     relation = TourDestination(
         tour_id=tour_id,
         destination_id=data.destination_id,
@@ -168,7 +219,7 @@ def add_destination_to_tour(
     )
 
     db.add(relation)
-    db.commit()
+    commit_tour_destination(db)
     db.refresh(relation)
 
     return relation
@@ -197,9 +248,16 @@ def update_visit_order(
             detail="Địa điểm không thuộc Tour này",
         )
 
+    ensure_visit_order_available(
+        db,
+        tour_id,
+        data.visit_order,
+        exclude_destination_id=destination_id,
+    )
+
     relation.visit_order = data.visit_order
 
-    db.commit()
+    commit_tour_destination(db)
     db.refresh(relation)
 
     return relation

@@ -6,6 +6,7 @@ from sqlalchemy import (
     TIMESTAMP,
     ForeignKey,
     Integer,
+    UniqueConstraint,
     String,
     Text,
     func,
@@ -52,6 +53,14 @@ class Destination(Base):
 
 class TourDestination(Base):
     __tablename__ = "tour_destinations"
+
+    __table_args__ = (
+        UniqueConstraint(
+            "tour_id",
+            "visit_order",
+            name="uq_tour_destination_visit_order",
+        ),
+    )
 
     tour_id = Column(
         BIGINT(unsigned=True),
