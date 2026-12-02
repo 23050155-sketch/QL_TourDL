@@ -23,8 +23,8 @@ sử dụng ReactJS, Python FastAPI và MySQL.
 | Backend Version | 1.0.0 |
 | Kiến trúc | Client – Server |
 | API | RESTful API |
-| Database | MySQL |
-| Trạng thái | Đang phát triển Frontend |
+| Database | MySQL / MariaDB |
+| Trạng thái | Hoàn thiện và kiểm thử tích hợp |
 
 ## 3. Công nghệ sử dụng
 
@@ -50,7 +50,7 @@ sử dụng ReactJS, Python FastAPI và MySQL.
 
 ### Database
 
-- MySQL 9.3.0
+- MariaDB 10.4.32 (môi trường đã kiểm thử catalog)
 - InnoDB
 - UTF8MB4
 - phpMyAdmin
@@ -186,6 +186,8 @@ Danh sách các bảng:
 | 9 | booking_passengers |
 | 10 | payments |
 | 11 | reviews |
+| 12 | tour_itineraries |
+| 13 | tour_specialties |
 
 Database sử dụng:
 
@@ -200,7 +202,7 @@ Database sử dụng:
 File khởi tạo Database:
 
 ```text
-database/quan_ly_tour_du_lich.sql
+database/schema.sql
 ```
 
 File SQL chỉ chứa cấu trúc Database,
@@ -277,7 +279,7 @@ Các thành phần được tạo riêng trên mỗi máy:
 Trước khi chạy dự án, cần chuẩn bị:
 
 - Python 3.11.5.
-- MySQL Server 9.3.0.
+- MariaDB 10.4.32 hoặc MySQL tương thích.
 - Node.js LTS tương thích với Vite.
 - npm.
 - Git.
@@ -310,7 +312,7 @@ Khởi động MySQL Server.
 Import file:
 
 ```text
-database/quan_ly_tour_du_lich.sql
+database/schema.sql
 ```
 
 Không chạy lại các Migration
@@ -601,3 +603,120 @@ Dự án đang chuẩn bị môi trường làm việc nhóm
 và chuyển sang giai đoạn React Frontend Development.
 
 Hệ thống Quản lý Tour Du lịch Nội địa.
+
+
+## 21. Cài đặt VietTour Catalog
+
+### 21.1. Dữ liệu đóng gói
+
+| Thành phần | Số lượng |
+|---|---:|
+| Tour hoạt động | 60 |
+| Địa điểm | 158 |
+| Liên kết tour - địa điểm | 188 |
+| Hoạt động lịch trình | 1356 |
+| Đặc sản | 242 |
+| Lịch khởi hành | 360 |
+| Tài khoản demo tùy chọn | 11 |
+| Hướng dẫn viên demo tùy chọn | 10 |
+
+### 21.2. Khởi tạo Database
+
+Tạo Database mới bằng phpMyAdmin:
+
+~~~sql
+CREATE DATABASE quan_ly_tour_du_lich_portable
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_general_ci;
+~~~
+
+Chọn Database mới và import database/schema.sql.
+
+Không import vào Database đang có dữ liệu.
+Không chạy lại các migration đã có trong schema.
+
+### 21.3. Cấu hình Backend
+
+Thực hiện mục 11.1 và 11.3 của README.
+Đặt DB_NAME trong backend/.env thành
+quan_ly_tour_du_lich_portable.
+
+Mỗi thành viên sử dụng JWT Secret Key riêng.
+
+### 21.4. Khởi tạo catalog
+
+Chạy trong thư mục backend:
+
+~~~powershell
+$env:DB_NAME = "quan_ly_tour_du_lich_portable"
+.\venv\Scripts\python.exe -m scripts.seed_viettour_catalog --database quan_ly_tour_du_lich_portable --dry-run
+~~~
+
+Nếu dry-run thành công, chạy:
+
+~~~powershell
+.\venv\Scripts\python.exe -m scripts.seed_viettour_catalog --database quan_ly_tour_du_lich_portable --apply
+~~~
+
+### 21.5. Tạo tài khoản demo (tùy chọn)
+
+~~~powershell
+.\venv\Scripts\python.exe -m scripts.seed_demo_accounts --database quan_ly_tour_du_lich_portable --apply
+~~~
+
+Nhập tên Database để xác nhận.
+Nhập mật khẩu admin và customer khác nhau.
+
+- Admin: admin@example.com
+- Customer: customer01@example.com đến customer09@example.com
+- Customer inactive: customer10@example.com
+
+Không lưu mật khẩu trong Git hoặc README.
+
+### 21.6. Khởi động hệ thống
+
+Backend:
+
+~~~powershell
+.\venv\Scripts\python.exe -m uvicorn app.main:app --port 8001
+~~~
+
+Frontend: mở terminal mới tại thư mục frontend.
+
+~~~powershell
+npm ci
+npm run dev
+~~~
+
+Cấu hình frontend/.env:
+
+~~~dotenv
+VITE_API_BASE_URL=http://127.0.0.1:8001/api
+~~~
+
+Đảm bảo CORS_ORIGINS cho phép Frontend.
+
+- Frontend: http://localhost:5173
+- Swagger: http://127.0.0.1:8001/docs
+
+### 21.7. Kết quả kiểm thử
+
+- Schema: 13 bảng.
+- API chi tiết tour: 60/60 PASS.
+- API lịch trình: 60/60 PASS.
+- API lịch khởi hành: 60/60 PASS.
+- Hoạt động lịch trình: 1356.
+- Lịch khởi hành: 360.
+- Frontend build: PASS.
+
+### 21.8. Lưu ý
+
+Catalog không chứa tài khoản cá nhân, mật khẩu,
+booking, hành khách hoặc dữ liệu thanh toán.
+
+Lịch khởi hành được tạo tương đối theo ngày cài đặt.
+Đây là dữ liệu demo phục vụ đồ án.
+
+Hình ảnh đang được hoàn thiện riêng.
+Không sử dụng SQL cũ cho quy trình cài đặt mới.
+Không chạy lại seeder trên catalog đã khởi tạo.
