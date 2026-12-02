@@ -44,6 +44,7 @@ const MyReviews = lazy(() => import("@/pages/customer/reviews/MyReviews"));
 const ReviewForm = lazy(() => import("@/pages/customer/reviews/ReviewForm"));
 const AdminLayout = lazy(() => import("@/layouts/AdminLayout"));
 const Home = lazy(() => import("@/pages/customer/home/Home"));
+const Support = lazy(() => import("@/pages/customer/support/Support"));
 const Tours = lazy(() => import("@/pages/customer/tours/Tours"));
 const TourDetail = lazy(() => import("@/pages/customer/tours/TourDetail"));
 const Login = lazy(() => import("@/pages/auth/Login"));
@@ -90,6 +91,7 @@ function AppRouter() {
         <Route element={<CustomerLayout />}>
           <Route index element={<Home />} />
           <Route path="tours" element={<Tours />} />
+          <Route path="support" element={<Support />} />
           <Route path="tours/:tourId" element={<TourDetail />} />
         </Route>
 
