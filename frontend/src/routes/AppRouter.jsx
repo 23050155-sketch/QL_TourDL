@@ -1,12 +1,4 @@
-import BookingCreate from "@/pages/customer/bookings/BookingCreate";
-import MyBookings from "@/pages/customer/bookings/MyBookings";
-import BookingDetail from "@/pages/customer/bookings/BookingDetail";
-import PaymentCreate from "@/pages/customer/payments/PaymentCreate";
-import MyPayments from "@/pages/customer/payments/MyPayments";
-import Profile from "@/pages/customer/profile/Profile";
-import ChangePassword from "@/pages/customer/profile/ChangePassword";
-import MyReviews from "@/pages/customer/reviews/MyReviews";
-import ReviewForm from "@/pages/customer/reviews/ReviewForm";
+import { lazy, Suspense } from "react";
 import {
   BrowserRouter,
   Routes,
@@ -15,35 +7,83 @@ import {
 
 import CustomerLayout from "@/layouts/CustomerLayout";
 import AuthLayout from "@/layouts/AuthLayout";
-import AdminLayout from "@/layouts/AdminLayout";
+
 
 import ProtectedRoute from "@/routes/ProtectedRoute";
 import GuestRoute from "@/routes/GuestRoute";
 
-import Home from "@/pages/customer/home/Home";
-import Tours from "@/pages/customer/tours/Tours";
-import TourDetail from "@/pages/customer/tours/TourDetail";
 
-import Login from "@/pages/auth/Login";
-import Register from "@/pages/auth/Register";
 
-import Dashboard from "@/pages/admin/dashboard/Dashboard";
-import TourManagement from "@/pages/admin/tours/TourManagement";
-import DestinationManagement from "@/pages/admin/destinations/DestinationManagement";
-import ScheduleManagement from "@/pages/admin/schedules/ScheduleManagement";
-import GuideManagement from "@/pages/admin/guides/GuideManagement";
 
-import BookingManagement from "@/pages/admin/bookings/BookingManagement";
-import PaymentManagement from "@/pages/admin/payments/PaymentManagement";
-import ReviewManagement from "@/pages/admin/reviews/ReviewManagement";
-import CustomerManagement from "@/pages/admin/customers/CustomerManagement";
-import NotFound from "@/pages/errors/NotFound";
-import Forbidden from "@/pages/errors/Forbidden";
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const BookingCreate = lazy(() => import("@/pages/customer/bookings/BookingCreate"));
+const MyBookings = lazy(() => import("@/pages/customer/bookings/MyBookings"));
+const BookingDetail = lazy(() => import("@/pages/customer/bookings/BookingDetail"));
+const PaymentCreate = lazy(() => import("@/pages/customer/payments/PaymentCreate"));
+const MyPayments = lazy(() => import("@/pages/customer/payments/MyPayments"));
+const Profile = lazy(() => import("@/pages/customer/profile/Profile"));
+const ChangePassword = lazy(() => import("@/pages/customer/profile/ChangePassword"));
+const MyReviews = lazy(() => import("@/pages/customer/reviews/MyReviews"));
+const ReviewForm = lazy(() => import("@/pages/customer/reviews/ReviewForm"));
+const AdminLayout = lazy(() => import("@/layouts/AdminLayout"));
+const Home = lazy(() => import("@/pages/customer/home/Home"));
+const Tours = lazy(() => import("@/pages/customer/tours/Tours"));
+const TourDetail = lazy(() => import("@/pages/customer/tours/TourDetail"));
+const Login = lazy(() => import("@/pages/auth/Login"));
+const Register = lazy(() => import("@/pages/auth/Register"));
+const Dashboard = lazy(() => import("@/pages/admin/dashboard/Dashboard"));
+const TourManagement = lazy(() => import("@/pages/admin/tours/TourManagement"));
+const DestinationManagement = lazy(() => import("@/pages/admin/destinations/DestinationManagement"));
+const ScheduleManagement = lazy(() => import("@/pages/admin/schedules/ScheduleManagement"));
+const GuideManagement = lazy(() => import("@/pages/admin/guides/GuideManagement"));
+const BookingManagement = lazy(() => import("@/pages/admin/bookings/BookingManagement"));
+const PaymentManagement = lazy(() => import("@/pages/admin/payments/PaymentManagement"));
+const ReviewManagement = lazy(() => import("@/pages/admin/reviews/ReviewManagement"));
+const CustomerManagement = lazy(() => import("@/pages/admin/customers/CustomerManagement"));
+const NotFound = lazy(() => import("@/pages/errors/NotFound"));
+const Forbidden = lazy(() => import("@/pages/errors/Forbidden"));
+
+function RouteLoading() {
+  return (
+    <div
+      className="flex min-h-[40vh] items-center justify-center"
+      role="status"
+      aria-live="polite"
+    >
+      <div className="flex flex-col items-center gap-3">
+        <div
+          className="h-9 w-9 animate-spin rounded-full border-4 border-blue-100 border-t-blue-600"
+          aria-hidden="true"
+        />
+        <p className="text-sm text-slate-500">
+          {"\u0110ang t\u1EA3i trang..."}
+        </p>
+      </div>
+    </div>
+  );
+}
 
 function AppRouter() {
   return (
     <BrowserRouter>
+      <Suspense fallback={<RouteLoading />}>
       <Routes>
 
         {/* Public Customer Routes */}
@@ -129,6 +169,7 @@ function AppRouter() {
         <Route path="*" element={<NotFound />} />
 
       </Routes>
+      </Suspense>
     </BrowserRouter>
   );
 }

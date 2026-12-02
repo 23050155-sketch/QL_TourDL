@@ -3,7 +3,7 @@ from datetime import date
 from decimal import Decimal
 
 from fastapi import APIRouter, Depends, Query
-from sqlalchemy import func, extract
+from sqlalchemy import func, extract, case
 from sqlalchemy.orm import Session
 
 from app.database import get_db
@@ -43,60 +43,41 @@ def get_dashboard_overview(
     db: Session = Depends(get_db),
     admin: User = Depends(require_admin),
 ):
-    # Tổng doanh thu
+    # Tong doanh thu
     total_revenue = (
-        db.query(
-            func.coalesce(func.sum(Payment.amount), 0)
-        )
+        db.query(func.coalesce(func.sum(Payment.amount), 0))
         .filter(Payment.status == "success")
         .scalar()
     )
 
-    # Tổng khách hàng
+    # Tong khach hang
     total_customers = (
-        db.query(User)
+        db.query(func.count(User.id))
         .filter(User.role == "customer")
-        .count()
-    )
-
-    # Thống kê Tour
-    total_tours = db.query(Tour).count()
-
-    active_tours = (
-        db.query(Tour)
-        .filter(Tour.status == "active")
-        .count()
-    )
-
-    # Thống kê đơn đặt Tour
-    total_bookings = db.query(Booking).count()
-
-    pending_bookings = (
-        db.query(Booking)
-        .filter(Booking.status == "pending")
-        .count()
-    )
-
-    completed_bookings = (
-        db.query(Booking)
-        .filter(Booking.status == "completed")
-        .count()
-    )
-
-    # Thống kê hướng dẫn viên và địa điểm
-    total_guides = db.query(TourGuide).count()
-
-    total_destinations = db.query(Destination).count()
-
-    # Thống kê đánh giá
-    total_reviews = db.query(Review).count()
-
-    average_rating = (
-        db.query(
-            func.coalesce(func.avg(Review.rating), 0)
-        )
         .scalar()
     )
+
+    # Tong hop thong ke Tour trong mot truy van
+    total_tours, active_tours = db.query(
+        func.count(Tour.id),
+        func.count(case((Tour.status == "active", 1)))
+    ).one()
+
+    # Tong hop thong ke Booking trong mot truy van
+    total_bookings, pending_bookings, completed_bookings = db.query(
+        func.count(Booking.id),
+        func.count(case((Booking.status == "pending", 1))),
+        func.count(case((Booking.status == "completed", 1)))
+    ).one()
+
+    total_guides = db.query(func.count(TourGuide.id)).scalar()
+    total_destinations = db.query(func.count(Destination.id)).scalar()
+
+    # Tong hop thong ke danh gia trong mot truy van
+    total_reviews, average_rating = db.query(
+        func.count(Review.id),
+        func.coalesce(func.avg(Review.rating), 0)
+    ).one()
 
     return {
         "total_revenue": total_revenue,
