@@ -22,6 +22,7 @@ from app.routers import bookings
 from app.routers import payments
 from app.routers import destinations
 from app.routers import tour_destinations
+from app.routers import tour_content
 from app.routers import guides
 from app.routers import guide_assignments
 from app.routers import reviews
@@ -156,6 +157,7 @@ app.include_router(bookings.router)
 app.include_router(payments.router)
 app.include_router(destinations.router)
 app.include_router(tour_destinations.router)
+app.include_router(tour_content.router)
 app.include_router(guides.router)
 app.include_router(guide_assignments.router)
 app.include_router(reviews.router)

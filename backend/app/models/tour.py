@@ -37,6 +37,13 @@ class Tour(Base):
 
     image_url = Column(String(500))
 
+    departure_location = Column(String(150), nullable=True)
+    pickup_point = Column(String(255), nullable=True)
+    return_location = Column(String(150), nullable=True)
+    transportation = Column(String(150), nullable=True)
+    route_summary = Column(String(500), nullable=True)
+    accommodation = Column(String(500), nullable=True)
+
     status = Column(
         Enum("active", "inactive"),
         nullable=False,

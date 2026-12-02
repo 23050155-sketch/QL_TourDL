@@ -5,6 +5,7 @@ from sqlalchemy import func, or_, select
 
 from app.database import get_db
 from app.models.tour import Tour
+from app.models.tour_content import TourItinerary
 from app.models.user import User
 from app.models.tour_schedule import TourSchedule
 from app.models.destination import Destination, TourDestination
@@ -360,7 +361,12 @@ def update_tour(
     db: Session = Depends(get_db),
     admin: User = Depends(require_admin)
 ):
-    tour = db.get(Tour, tour_id)
+    tour = (
+        db.query(Tour)
+        .filter(Tour.id == tour_id)
+        .with_for_update()
+        .first()
+    )
 
     if not tour:
         raise HTTPException(
@@ -368,7 +374,22 @@ def update_tour(
             detail="Không tìm thấy tour"
         )
 
-    for field, value in data.model_dump().items():
+    invalid_itinerary = (
+        db.query(TourItinerary.id)
+        .filter(
+            TourItinerary.tour_id == tour_id,
+            TourItinerary.day_number > data.duration_days
+        )
+        .first()
+    )
+
+    if invalid_itinerary is not None:
+        raise HTTPException(
+            status_code=409,
+            detail="Tour duration conflicts with existing itinerary"
+        )
+
+    for field, value in data.model_dump(exclude={'departure_location', 'pickup_point', 'return_location', 'transportation', 'route_summary', 'accommodation'} - data.model_fields_set).items():
         setattr(tour, field, value)
 
     db.commit()

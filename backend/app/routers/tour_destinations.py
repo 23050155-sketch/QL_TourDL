@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.models.destination import Destination, TourDestination
 from app.models.tour import Tour
+from app.models.tour_content import TourItinerary
 from app.models.user import User
 from app.routers.auth import require_admin
 from app.schemas.destination import (
@@ -273,6 +274,19 @@ def remove_destination_from_tour(
     db: Session = Depends(get_db),
     admin: User = Depends(require_admin),
 ):
+    tour = (
+        db.query(Tour)
+        .filter(Tour.id == tour_id)
+        .with_for_update()
+        .first()
+    )
+
+    if tour is None:
+        raise HTTPException(
+            status_code=404,
+            detail="Tour not found"
+        )
+
     relation = db.get(
         TourDestination,
         (tour_id, destination_id),
@@ -282,6 +296,21 @@ def remove_destination_from_tour(
         raise HTTPException(
             status_code=404,
             detail="Địa điểm không thuộc Tour này",
+        )
+
+    used_in_itinerary = (
+        db.query(TourItinerary.id)
+        .filter(
+            TourItinerary.tour_id == tour_id,
+            TourItinerary.destination_id == destination_id
+        )
+        .first()
+    )
+
+    if used_in_itinerary is not None:
+        raise HTTPException(
+            status_code=409,
+            detail="Destination is used in tour itinerary"
         )
 
     db.delete(relation)

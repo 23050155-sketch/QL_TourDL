@@ -7,6 +7,9 @@ import useAsyncData from "@/hooks/useAsyncData";
 import { formatCurrency, formatDate, getErrorMessage } from "@/utils/formatters";
 import ScheduleList from "@/components/customer/ScheduleList";
 import ReviewList from "@/components/customer/ReviewList";
+import TourRouteInfo from "@/components/customer/TourRouteInfo";
+import TourItinerary from "@/components/customer/TourItinerary";
+import TourSpecialties from "@/components/customer/TourSpecialties";
 
 const panel = "rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200 md:p-7";
 
@@ -112,12 +115,16 @@ function TourDetailContent({ tourId }) {
             )}
           </section>
 
+          <TourRouteInfo tour={tour} />
+
           <section className={panel}>
             <h2 className="mt-0 text-xl">Giới thiệu tour</h2>
             <p className="whitespace-pre-wrap wrap-break-word leading-relaxed text-slate-600">
               {tour.description || "Thông tin tour đang được cập nhật."}
             </p>
           </section>
+
+          <TourItinerary tourId={tour.id} />
 
           <section className={panel}>
             <h2 className="mt-0 text-xl">Điểm đến trong hành trình</h2>
@@ -146,6 +153,8 @@ function TourDetailContent({ tourId }) {
               </div>
             )}
           </section>
+
+          <TourSpecialties tourId={tour.id} />
 
           <section className={panel}>
             <h2 className="mt-0 text-xl">Lịch khởi hành</h2>

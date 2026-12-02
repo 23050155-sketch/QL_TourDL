@@ -63,7 +63,36 @@ class TourBase(BaseModel):
         max_length=MAX_IMAGE_URL_LENGTH
     )
 
+    departure_location: str | None = Field(default=None, max_length=150)
+    pickup_point: str | None = Field(default=None, max_length=255)
+    return_location: str | None = Field(default=None, max_length=150)
+    transportation: str | None = Field(default=None, max_length=150)
+    route_summary: str | None = Field(default=None, max_length=500)
+    accommodation: str | None = Field(default=None, max_length=500)
+
     model_config = ConfigDict(extra="forbid")
+
+    @field_validator(
+        "departure_location",
+        "pickup_point",
+        "return_location",
+        "transportation",
+        "route_summary",
+        "accommodation",
+        mode="before"
+    )
+    @classmethod
+    def normalize_route_information(cls, value):
+        if value is None:
+            return None
+
+        if not isinstance(value, str):
+            raise ValueError(
+                "Route information must be a string"
+            )
+
+        return normalize_single_line(value) or None
+
 
     # Chuẩn hóa tiêu đề Tour
     @field_validator("title", mode="before")
@@ -123,6 +152,13 @@ class TourResponse(BaseModel):
     image_url: str | None = None
     status: str
     created_at: datetime | None = None
+
+    departure_location: str | None = None
+    pickup_point: str | None = None
+    return_location: str | None = None
+    transportation: str | None = None
+    route_summary: str | None = None
+    accommodation: str | None = None
 
     model_config = ConfigDict(from_attributes=True)
 
