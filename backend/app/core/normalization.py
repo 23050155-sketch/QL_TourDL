@@ -188,6 +188,18 @@ _image_url_adapter = TypeAdapter(HttpUrl)
 
 def validate_image_url(value):
 
+
+    # VIETTOUR_LOCAL_IMAGE_SUPPORT
+    if isinstance(value, str):
+        local_path = value.strip()
+
+        if re.fullmatch(
+            r"/images/(?:tours|destinations|specialties)/"
+            r"[A-Za-z0-9_-]+\.(?:webp|jpg|jpeg|png)",
+            local_path,
+            flags=re.IGNORECASE
+        ):
+            return local_path
     if value is None:
         return value
 
