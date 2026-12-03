@@ -35,12 +35,13 @@ router = APIRouter(
 # 1. Xem danh sách đánh giá của Tour
 @router.get(
     "/tour/{tour_id}",
-    response_model=list[ReviewPublicResponse]
+    response_model=list[ReviewPublicResponse],
 )
 def get_tour_reviews(
     tour_id: int,
     db: Session = Depends(get_db),
 ):
+    # Kiểm tra Tour tồn tại và đang hoạt động
     tour = (
         db.query(Tour)
         .filter(
@@ -56,10 +57,27 @@ def get_tour_reviews(
             detail="Không tìm thấy Tour đang hoạt động",
         )
 
+    # Lấy đánh giá cùng tên người đánh giá
     return (
-        db.query(Review)
-        .filter(Review.tour_id == tour_id)
-        .order_by(Review.id.desc())
+        db.query(
+            Review.id,
+            Review.tour_id,
+            User.full_name.label("reviewer_name"),
+            Review.rating,
+            Review.comment,
+            Review.created_at,
+        )
+        .join(
+            User,
+            Review.user_id == User.id,
+        )
+        .filter(
+            Review.tour_id == tour_id
+        )
+        .order_by(
+            Review.created_at.desc(),
+            Review.id.desc(),
+        )
         .all()
     )
 

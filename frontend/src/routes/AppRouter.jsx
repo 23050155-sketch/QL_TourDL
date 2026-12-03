@@ -51,6 +51,7 @@ const Login = lazy(() => import("@/pages/auth/Login"));
 const Register = lazy(() => import("@/pages/auth/Register"));
 const Dashboard = lazy(() => import("@/pages/admin/dashboard/Dashboard"));
 const TourManagement = lazy(() => import("@/pages/admin/tours/TourManagement"));
+const TourContentManagement = lazy(() => import("@/pages/admin/tours/TourContentManagement"));
 const DestinationManagement = lazy(() => import("@/pages/admin/destinations/DestinationManagement"));
 const ScheduleManagement = lazy(() => import("@/pages/admin/schedules/ScheduleManagement"));
 const GuideManagement = lazy(() => import("@/pages/admin/guides/GuideManagement"));
@@ -127,6 +128,11 @@ function AppRouter() {
             <Route
               path="tours"
               element={<TourManagement />}
+            />
+
+            <Route
+              path="tours/:tourId/content"
+              element={<TourContentManagement />}
             />
 
             <Route

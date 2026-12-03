@@ -14,6 +14,7 @@ from app.models.review import Review
 from app.schemas.tour import (
     TourCreate,
     TourUpdate,
+    TourRouteUpdate,
     TourResponse,
     TourSearchItem,
     TourSearchResponse
@@ -76,6 +77,30 @@ def get_all_tours(
     admin: User = Depends(require_admin)
 ):
     return db.query(Tour).order_by(Tour.id.desc()).all()
+
+
+
+
+# ADMIN lấy thông tin chi tiết của một tour
+@router.get(
+    "/admin/{tour_id}",
+    response_model=TourResponse
+)
+def get_admin_tour_detail(
+    tour_id: int,
+    db: Session = Depends(get_db),
+    admin: User = Depends(require_admin)
+):
+    tour = db.get(Tour, tour_id)
+
+    if not tour:
+        raise HTTPException(
+            status_code=404,
+            detail="Không tìm thấy tour"
+        )
+
+    return tour
+
 
 
 
@@ -398,6 +423,51 @@ def update_tour(
     return tour
 
 
+# ADMIN cập nhật riêng thông tin hành trình của tour
+@router.patch(
+    "/{tour_id}/route",
+    response_model=TourResponse
+)
+def update_tour_route(
+    tour_id: int,
+    data: TourRouteUpdate,
+    db: Session = Depends(get_db),
+    admin: User = Depends(require_admin)
+):
+    # 1. Tìm kiếm và khóa bản ghi tour
+    tour = (
+        db.query(Tour)
+        .filter(Tour.id == tour_id)
+        .with_for_update()
+        .first()
+    )
+
+    # 2. Kiểm tra tour có tồn tại không
+    if not tour:
+        raise HTTPException(
+            status_code=404,
+            detail="Không tìm thấy tour"
+        )
+
+    # 3. Chỉ lấy các trường được gửi lên
+    update_data = data.model_dump(
+        exclude_unset=True
+    )
+
+    # 4. Cập nhật thông tin hành trình
+    for field, value in update_data.items():
+        setattr(tour, field, value)
+
+    # 5. Lưu thay đổi vào cơ sở dữ liệu
+    db.commit()
+
+    # 6. Làm mới dữ liệu
+    db.refresh(tour)
+
+    # 7. Trả về thông tin tour sau cập nhật
+    return tour
+
+
 # ADMIN ngừng kinh doanh tour bằng cách cập nhật trạng thái
 @router.delete("/{tour_id}")
 def delete_tour(
@@ -452,6 +522,44 @@ def get_tour_departures(
         .all()
     )
 
+    return enrich_schedules(db, schedules)
+
+
+
+
+# ADMIN lấy toàn bộ lịch khởi hành của một tour
+@router.get(
+    "/admin/{tour_id}/departures",
+    response_model=list[TourScheduleResponse]
+)
+def get_admin_tour_departures(
+    tour_id: int,
+    db: Session = Depends(get_db),
+    admin: User = Depends(require_admin)
+):
+    # 1. Kiểm tra tour có tồn tại không
+    tour = db.get(Tour, tour_id)
+
+    if not tour:
+        raise HTTPException(
+            status_code=404,
+            detail="Không tìm thấy tour"
+        )
+
+    # 2. Lấy toàn bộ lịch khởi hành của tour
+    schedules = (
+        db.query(TourSchedule)
+        .filter(
+            TourSchedule.tour_id == tour_id
+        )
+        .order_by(
+            TourSchedule.departure_date.asc(),
+            TourSchedule.id.asc()
+        )
+        .all()
+    )
+
+    # 3. Bổ sung thông tin số chỗ và khả năng đặt tour
     return enrich_schedules(db, schedules)
 
 
