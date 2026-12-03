@@ -38,9 +38,13 @@ const tourService = {
   deleteTour: (id) =>
     api.delete(`/tours/${id}`),
 
-  // Lấy danh sách lịch khởi hành
+  // PUBLIC: Lấy danh sách lịch khởi hành
   getTourDepartures: (id) =>
     api.get(`/tours/${id}/departures`),
+
+  // ADMIN: Lấy toàn bộ lịch khởi hành của tour
+  getAdminTourDepartures: (id) =>
+    api.get(`/tours/admin/${id}/departures`),
 };
 
 export default tourService;

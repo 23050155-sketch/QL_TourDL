@@ -23,6 +23,7 @@ import TourRouteInfoTab from "./tabs/TourRouteInfoTab";
 import TourItineraryTab from "./tabs/TourItineraryTab";
 import TourDestinationsTab from "./tabs/TourDestinationsTab";
 import TourSpecialtiesTab from "./tabs/TourSpecialtiesTab";
+import TourSchedulesTab from "./tabs/TourSchedulesTab";
 
 // Danh sách các tab quản lý nội dung tour
 const TABS = [
@@ -75,10 +76,6 @@ export default function TourContentManagement() {
 
   // Dùng để gọi lại API khi nhấn Thử lại
   const [reloadKey, setReloadKey] = useState(0);
-
-  const currentTab = TABS.find(
-    (tab) => tab.id === activeTab
-  );
 
   // Tải thông tin chi tiết tour dành cho Admin
   useEffect(() => {
@@ -324,23 +321,12 @@ export default function TourContentManagement() {
                   key={tour.id}
                   tour={tour}
                 />
-              ) : (
-                <>
-                  <h2 className="text-lg font-semibold text-slate-800">
-                    {currentTab.label}
-                  </h2>
-
-                  <div className="mt-5 rounded-lg border border-dashed border-slate-300 bg-slate-50 p-10 text-center">
-                    <p className="font-medium text-slate-700">
-                      {currentTab.label}
-                    </p>
-
-                    <p className="mt-2 text-sm text-slate-500">
-                      Chức năng đang được xây dựng.
-                    </p>
-                  </div>
-                </>
-              )}
+              ) : activeTab === "schedules" ? (
+                <TourSchedulesTab
+                  key={tour.id}
+                  tour={tour}
+                />
+              ) : null}
             </div>
           </div>
         </>

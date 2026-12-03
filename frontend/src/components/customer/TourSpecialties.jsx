@@ -9,7 +9,7 @@ import {
   Utensils,
 } from "lucide-react";
 
-import api from "@/services/api";
+import tourContentService from "@/services/tourContentService";
 import useAsyncData from "@/hooks/useAsyncData";
 
 const CATEGORY_CONFIG = {
@@ -181,11 +181,12 @@ function TourSpecialtiesContent({ tourId }) {
   const [selectedCategory, setSelectedCategory] =
     useState("all");
 
+  // Lấy danh sách đặc sản thông qua Service dùng chung
   const fetchSpecialties = useCallback(async () => {
-    const response = await api.get(
-      `/tours/${tourId}/specialties`
-    );
+    const response =
+      await tourContentService.getSpecialties(tourId);
 
+    // Kiểm tra cấu trúc dữ liệu trả về từ Backend
     if (!Array.isArray(response.data)) {
       throw new Error("Invalid specialties response.");
     }

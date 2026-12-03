@@ -525,3 +525,41 @@ def get_tour_departures(
     return enrich_schedules(db, schedules)
 
 
+
+
+# ADMIN lấy toàn bộ lịch khởi hành của một tour
+@router.get(
+    "/admin/{tour_id}/departures",
+    response_model=list[TourScheduleResponse]
+)
+def get_admin_tour_departures(
+    tour_id: int,
+    db: Session = Depends(get_db),
+    admin: User = Depends(require_admin)
+):
+    # 1. Kiểm tra tour có tồn tại không
+    tour = db.get(Tour, tour_id)
+
+    if not tour:
+        raise HTTPException(
+            status_code=404,
+            detail="Không tìm thấy tour"
+        )
+
+    # 2. Lấy toàn bộ lịch khởi hành của tour
+    schedules = (
+        db.query(TourSchedule)
+        .filter(
+            TourSchedule.tour_id == tour_id
+        )
+        .order_by(
+            TourSchedule.departure_date.asc(),
+            TourSchedule.id.asc()
+        )
+        .all()
+    )
+
+    # 3. Bổ sung thông tin số chỗ và khả năng đặt tour
+    return enrich_schedules(db, schedules)
+
+
