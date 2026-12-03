@@ -1,8 +1,8 @@
-
 from sqlalchemy.dialects.mysql import BIGINT
 
 from sqlalchemy import Column, Date, Enum, ForeignKey, Integer
 from app.database import Base
+from sqlalchemy.orm import relationship
 
 
 # Ánh xạ bảng lịch khởi hành trong MySQL
@@ -15,6 +15,7 @@ class TourSchedule(Base):
         ForeignKey("tours.id"),
         nullable=False
     )
+    tour = relationship("Tour")
     departure_date = Column(Date, nullable=False)
     return_date = Column(Date, nullable=False)
     capacity = Column(Integer, nullable=False)

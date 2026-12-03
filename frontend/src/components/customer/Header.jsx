@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import useAuth from "@/hooks/useAuth";
+import "./HomePremium.css";
 
 export default function Header() {
   const { user, loading, isAdmin, logout } = useAuth();
@@ -125,7 +126,7 @@ export default function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 border-0 border-b border-solid border-slate-200 bg-white shadow-sm">
+    <header className="vt-glass-header sticky top-0 z-40 border-0 border-b border-solid border-slate-200 shadow-sm">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 lg:px-8">
 
         {/* Logo */}

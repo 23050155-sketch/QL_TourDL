@@ -1,3 +1,4 @@
+import BookingTourPreview from "@/components/customer/BookingTourPreview";
 import { useCallback, useRef, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { toast } from "sonner";
@@ -88,6 +89,7 @@ export default function PaymentCreate() {
         onSubmit={submit}
         className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200"
       >
+        <BookingTourPreview tour={booking.tour} large />
         <p>Tổng số tiền của đơn</p>
 
         <div className="mb-6 text-3xl font-bold text-sky-600">

@@ -1,3 +1,4 @@
+import BookingTourPreview from "@/components/customer/BookingTourPreview";
 import { useState, useCallback } from "react";
 import { Link } from "react-router-dom";
 
@@ -76,6 +77,7 @@ export default function MyBookings() {
                 </span>
               </div>
 
+              <BookingTourPreview tour={booking.tour} />
               <p>Mã lịch khởi hành: #{booking.schedule_id}</p>
               <p>Ngày đặt: {formatDate(booking.created_at)}</p>
               <p>Số hành khách: {booking.number_of_people}</p>

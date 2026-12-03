@@ -1,0 +1,127 @@
+.vt-carousel {
+  --vt-gap: 18px;
+  --vt-card-width: 280px;
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
+
+.vt-carousel--tour {
+  --vt-gap: 24px;
+  --vt-card-width: 350px;
+}
+
+.vt-carousel-viewport {
+  width: 100%;
+  overflow: hidden;
+  padding: 8px 0 16px;
+}
+
+.vt-carousel-track {
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+}
+
+.vt-carousel-moving {
+  animation: vt-carousel-scroll
+    var(--vt-duration, 120s)
+    linear infinite;
+  will-change: transform;
+}
+
+.vt-carousel-reverse {
+  animation-direction: reverse;
+}
+
+.vt-carousel-group {
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+  gap: var(--vt-gap);
+  padding-right: var(--vt-gap);
+}
+
+.vt-carousel-item {
+  display: flex;
+  flex-shrink: 0;
+  width: var(--vt-card-width);
+  min-width: 0;
+}
+
+.vt-carousel-item > * {
+  width: 100%;
+  min-width: 0;
+}
+
+.vt-carousel-viewport:hover .vt-carousel-track,
+.vt-carousel-viewport:focus-within .vt-carousel-track {
+  animation-play-state: paused !important;
+}
+
+.vt-carousel-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 4px;
+}
+
+.vt-carousel-pause {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #0369a1;
+  cursor: pointer;
+}
+
+.vt-carousel-pause:hover {
+  background: #e0f2fe;
+}
+
+@keyframes vt-carousel-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (min-width: 1280px) {
+  .vt-carousel--tour {
+    --vt-card-width: 384px;
+  }
+}
+
+@media (max-width: 767px) {
+  .vt-carousel {
+    --vt-gap: 12px;
+    --vt-card-width: 210px;
+  }
+
+  .vt-carousel--tour {
+    --vt-card-width: 285px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vt-carousel-track {
+    animation: none !important;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .vt-carousel-copy,
+  .vt-carousel-toolbar {
+    display: none;
+  }
+
+  .vt-carousel-viewport {
+    overflow-x: auto;
+  }
+}

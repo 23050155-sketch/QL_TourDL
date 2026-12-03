@@ -1,0 +1,507 @@
+/* VietTour HOME V4 - scoped premium effects */
+
+.vt-home-v4 {
+  min-width: 0;
+}
+
+.hero.vt-premium-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: clamp(480px, 72vh, 680px);
+  background: linear-gradient(
+    145deg, #082f49, #0369a1, #0f766e
+  );
+}
+
+.vt-hero-scene {
+  position: absolute;
+  inset: -24px 0 -24px;
+  z-index: -2;
+  overflow: hidden;
+  transform: translate3d(
+    0, var(--vt-parallax, 0px), 0
+  );
+}
+
+.vt-hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: vt-hero-enter 4.8s ease-out both;
+  animation-play-state: paused;
+}
+
+.vt-premium-hero[data-running="true"] .vt-hero-photo {
+  animation-play-state: running;
+}
+
+.vt-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    110deg,
+    rgba(2, 24, 44, .48),
+    rgba(3, 39, 62, .30),
+    rgba(2, 24, 44, .42)
+  );
+}
+
+.vt-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.vt-hero-content > span,
+.vt-hero-content > h1,
+.vt-hero-content > p,
+.vt-hero-content > form {
+  animation: vt-rise .8s ease both;
+}
+
+.vt-hero-content > h1 {
+  animation-delay: .12s;
+  text-shadow: 0 4px 24px #0005;
+}
+
+.vt-hero-content > p {
+  animation-delay: .24s;
+}
+
+.vt-hero-content > form {
+  animation-delay: .36s;
+  box-shadow: 0 12px 45px #0003;
+}
+
+.vt-hero-cta {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: background .25s, box-shadow .25s;
+}
+
+.vt-hero-cta::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    #ffffff50 50%,
+    transparent 75%
+  );
+  transform: translateX(-130%);
+  animation: vt-shine 1.2s .9s ease 2;
+}
+
+.vt-hero-cta:hover {
+  background: #0369a1;
+  box-shadow: 0 4px 18px #0284c766;
+}
+
+.vt-hero-controls {
+  position: absolute;
+  right: 24px;
+  bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vt-hero-indicator {
+  font-size: 13px;
+  color: white;
+}
+
+.vt-hero-pause {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #ffffff66;
+  border-radius: 50%;
+  background: #082f4977;
+  color: white;
+}
+
+.vt-hero-progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 4px;
+  width: 100%;
+  background: #7dd3fc;
+  transform-origin: left;
+  animation: vt-hero-progress 4s linear both;
+}
+
+@keyframes vt-hero-enter {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+@keyframes vt-rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes vt-shine {
+  to { transform: translateX(130%); }
+}
+
+@keyframes vt-hero-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+/* Statistics */
+
+.vt-stats-wrapper {
+  position: relative;
+  z-index: 2;
+  max-width: 1180px;
+  margin: -24px auto 0;
+  padding: 0 20px;
+}
+
+.vt-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  box-shadow: 0 14px 45px #0f172a12;
+  padding: 25px;
+  gap: 20px;
+}
+
+.vt-stat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.vt-stat-icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.vt-stat-number {
+  display: block;
+  font-size: 34px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  color: #0369a1;
+}
+
+.vt-stat-label {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Scroll reveal */
+
+.vt-reveal {
+  opacity: 1;
+}
+
+.vt-reveal-shown {
+  animation: vt-rise .65s ease both;
+}
+
+/* Card hover */
+
+@media (hover: hover) and (pointer: fine) {
+  .vt-home-v4 .vt-carousel-item > * {
+    transition:
+      transform .28s ease,
+      box-shadow .28s ease;
+  }
+
+  .vt-home-v4 .vt-carousel-item:hover > * {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 26px #0f172a18;
+  }
+
+  .vt-home-v4 .vt-carousel-item img {
+    transition: transform .5s ease;
+  }
+
+  .vt-home-v4 .vt-carousel-item:hover img {
+    transform: scale(1.045);
+  }
+
+  .vt-home-v4 .vt-carousel-item article > a:first-child {
+    overflow: hidden;
+  }
+
+  .vt-home-v4 .vt-feature-card {
+    transition:
+      transform .25s ease,
+      box-shadow .25s ease;
+  }
+
+  .vt-home-v4 .vt-feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px #0284c719;
+  }
+}
+
+/* Skeleton loading */
+
+.vt-skeleton-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.vt-skeleton-destination {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.vt-skeleton-card {
+  border-radius: 16px;
+  background: white;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.vt-skeleton-image {
+  height: 208px;
+}
+
+.vt-skeleton-destination .vt-skeleton-image {
+  height: 144px;
+}
+
+.vt-skeleton-content {
+  padding: 20px;
+}
+
+.vt-skeleton-line {
+  height: 14px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.vt-skeleton-line.short {
+  width: 55%;
+}
+
+.vt-skeleton-button {
+  height: 44px;
+  border-radius: 8px;
+  margin-top: 24px;
+}
+
+.vt-shimmer {
+  background: linear-gradient(
+    100deg,
+    #e2e8f0 25%,
+    #f1f5f9 50%,
+    #e2e8f0 75%
+  );
+  background-size: 200% 100%;
+  animation: vt-shimmer 1.5s linear infinite;
+}
+
+@keyframes vt-shimmer {
+  to { background-position: -200% 0; }
+}
+
+/* Glass navbar */
+
+.vt-glass-header {
+  background: rgba(255,255,255,.94);
+  transition: box-shadow .25s ease;
+}
+
+@supports (backdrop-filter: blur(14px)) {
+  .vt-glass-header {
+    background: rgba(255,255,255,.85);
+    backdrop-filter: blur(14px) saturate(145%);
+  }
+}
+
+/* Scroll tools */
+
+.vt-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 60;
+  pointer-events: none;
+}
+
+.vt-scroll-progress > div {
+  width: 100%;
+  height: 100%;
+  transform: scaleX(0);
+  transform-origin: left;
+  background: linear-gradient(
+    90deg, #0284c7, #22d3ee, #14b8a6
+  );
+}
+
+.vt-back-top {
+  position: fixed;
+  right: 24px;
+  bottom: 100px;
+  z-index: 35;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  border-radius: 14px;
+  color: white;
+  background: #0284c7;
+  box-shadow: 0 8px 24px #0369a144;
+  animation: vt-rise .3s ease both;
+}
+
+.vt-back-top:hover {
+  background: #0369a1;
+}
+
+@media (max-width: 767px) {
+  .hero.vt-premium-hero {
+    min-height: 490px;
+    padding: 50px 16px 75px;
+  }
+
+  .vt-stats {
+    padding: 18px 8px;
+    gap: 8px;
+  }
+
+  .vt-stat {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .vt-stat-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+  }
+
+  .vt-stat-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .vt-stat-number {
+    font-size: 25px;
+  }
+
+  .vt-stat-label {
+    font-size: 11px;
+  }
+
+  .vt-skeleton-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .vt-skeleton-tour > :nth-child(n+3) {
+    display: none;
+  }
+
+  .vt-back-top {
+    right: 14px;
+    bottom: 90px;
+    width: 42px;
+    height: 42px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vt-premium-hero *,
+  .vt-reveal,
+  .vt-shimmer,
+  .vt-back-top,
+  .vt-home-v4 .vt-carousel-item *,
+  .vt-home-v4 .vt-feature-card {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .vt-hero-scene {
+    transform: none !important;
+  }
+
+  .vt-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* VT_CINEMATIC_V441 */
+
+.vt-hero-layer-stack {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.vt-hero-layer-stack .vt-hero-photo {
+  position: absolute;
+  inset: 0;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.vt-hero-layer-stack .vt-hero-previous {
+  animation: none;
+  opacity: 1;
+  z-index: 0;
+}
+
+.vt-hero-layer-stack .vt-hero-current {
+  z-index: 1;
+  animation:
+    vt-cinematic-fade .8s ease both,
+    vt-hero-enter 4.8s linear both;
+  animation-play-state: running, paused;
+}
+
+.vt-premium-hero[data-running="true"] .vt-hero-current {
+  animation-play-state: running, running;
+}
+
+@keyframes vt-cinematic-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.vt-hero-content > h1,
+.vt-hero-content > p {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, .65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vt-hero-layer-stack .vt-hero-current {
+    animation: none !important;
+    opacity: 1;
+  }
+}

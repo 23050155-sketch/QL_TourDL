@@ -1,8 +1,8 @@
-
 from datetime import datetime, timezone
 
 from fastapi import APIRouter, Depends, HTTPException
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session, selectinload
+from app.models.tour_schedule import TourSchedule
 
 from app.database import get_db
 from app.models.booking import Booking
@@ -142,6 +142,7 @@ def get_my_payments(
 ):
     return (
         db.query(Payment)
+        .options(selectinload(Payment.booking).selectinload(Booking.schedule).selectinload(TourSchedule.tour))
         .join(Booking, Payment.booking_id == Booking.id)
         .filter(Booking.user_id == current_user.id)
         .order_by(Payment.id.desc())
@@ -294,4 +295,3 @@ def admin_confirm_payment(
     except Exception:
         db.rollback()
         raise
-

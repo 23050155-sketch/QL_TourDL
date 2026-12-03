@@ -1,3 +1,4 @@
+from app.core.password_policy import validate_strong_password, validate_registration_phone
 
 from datetime import datetime
 
@@ -38,10 +39,7 @@ class RegisterRequest(BaseModel):
         max_length=128
     )
 
-    phone: str | None = Field(
-        default=None,
-        max_length=MAX_PHONE_LENGTH
-    )
+    phone: str = Field(min_length=10, max_length=10)
 
     model_config = ConfigDict(extra="forbid")
 
@@ -73,13 +71,19 @@ class RegisterRequest(BaseModel):
     @field_validator("phone", mode="before")
     @classmethod
     def normalize_phone_input(cls, value):
-        return normalize_phone(value)
+        return validate_registration_phone(value)
 
     # Kiểm tra định dạng số điện thoại
     @field_validator("phone")
     @classmethod
     def validate_phone(cls, value):
-        return validate_phone_format(value)
+        return validate_registration_phone(value)
+
+    @field_validator("password")
+    @classmethod
+    def enforce_password_policy(cls, value):
+        return validate_strong_password(value)
+
 
 
 # Schema đăng nhập

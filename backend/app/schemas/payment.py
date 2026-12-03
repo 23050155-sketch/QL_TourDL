@@ -1,5 +1,5 @@
-
 from datetime import datetime
+from app.schemas.booking import BookingTourSummary
 from decimal import Decimal
 from typing import Literal
 
@@ -46,6 +46,7 @@ class PaymentCreate(BaseModel):
 
 # Dữ liệu thanh toán trả về
 class PaymentResponse(BaseModel):
+    tour: BookingTourSummary | None = None
 
     id: int
     booking_id: int

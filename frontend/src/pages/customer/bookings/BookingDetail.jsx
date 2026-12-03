@@ -1,3 +1,4 @@
+import BookingTourPreview from "@/components/customer/BookingTourPreview";
 import { useCallback, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { toast } from "sonner";
@@ -102,6 +103,7 @@ export default function BookingDetail() {
       <div className="grid items-start gap-6 lg:grid-cols-3">
         <div className="grid gap-6 lg:col-span-2">
           <section className={panel}>
+            <BookingTourPreview tour={booking.tour} large />
             <h2>Thông tin đặt tour</h2>
             <p>Mã lịch khởi hành: #{booking.schedule_id}</p>
             <p>Ngày đặt: {formatDate(booking.created_at)}</p>

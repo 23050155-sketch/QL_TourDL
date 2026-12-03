@@ -1,4 +1,3 @@
-
 from sqlalchemy.dialects.mysql import BIGINT
 
 from sqlalchemy import (
@@ -52,6 +51,19 @@ class Booking(Base):
     )
 
     created_at = Column(TIMESTAMP, server_default=func.now())
+
+    schedule = relationship("TourSchedule")
+
+    @property
+    def tour(self):
+        schedule = self.schedule
+        tour = schedule.tour if schedule else None
+        if tour is None:
+            return None
+        return dict(id=tour.id, title=tour.title, image_url=tour.image_url,
+                    duration_days=tour.duration_days, duration_nights=tour.duration_nights,
+                    departure_date=schedule.departure_date, return_date=schedule.return_date,
+                    status=tour.status)
 
     passengers = relationship(
         "BookingPassenger",

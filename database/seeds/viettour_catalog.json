@@ -20,7 +20,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2490000.00",
-      "image_url": null,
+      "image_url": "/images/tours/1-a-lat-hanh-trinh-kham-pha-thanh-pho-ngan-hoa.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Đà Lạt, Lâm Đồng",
@@ -37,7 +37,7 @@
       "duration_days": 4,
       "duration_nights": 3,
       "base_price": "4590000.00",
-      "image_url": null,
+      "image_url": "/images/tours/2-phu-quoc-ao-ngoc.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Phú Quốc, An Giang",
@@ -54,7 +54,7 @@
       "duration_days": 4,
       "duration_nights": 3,
       "base_price": "3990000.00",
-      "image_url": null,
+      "image_url": "/images/tours/3-a-nang-hoi-an.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Đà Nẵng",
@@ -71,7 +71,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2990000.00",
-      "image_url": null,
+      "image_url": "/images/tours/4-nha-trang-bien-xanh.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Nha Trang, Khánh Hòa",
@@ -88,7 +88,7 @@
       "duration_days": 5,
       "duration_nights": 4,
       "base_price": "5490000.00",
-      "image_url": null,
+      "image_url": "/images/tours/5-ha-noi-ha-long.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Hà Nội",
@@ -105,7 +105,7 @@
       "duration_days": 4,
       "duration_nights": 3,
       "base_price": "4290000.00",
-      "image_url": null,
+      "image_url": "/images/tours/6-ha-noi-sa-pa.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Hà Nội",
@@ -122,7 +122,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2790000.00",
-      "image_url": null,
+      "image_url": "/images/tours/7-hue-a-nang.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Huế",
@@ -139,7 +139,7 @@
       "duration_days": 4,
       "duration_nights": 3,
       "base_price": "3590000.00",
-      "image_url": null,
+      "image_url": "/images/tours/8-quy-nhon-nha-trang.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Quy Nhơn, Gia Lai",
@@ -156,7 +156,7 @@
       "duration_days": 4,
       "duration_nights": 3,
       "base_price": "3690000.00",
-      "image_url": null,
+      "image_url": "/images/tours/9-mui-ne-a-lat.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Mũi Né, Lâm Đồng",
@@ -173,7 +173,7 @@
       "duration_days": 5,
       "duration_nights": 4,
       "base_price": "5590000.00",
-      "image_url": null,
+      "image_url": "/images/tours/10-can-tho-phu-quoc.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Cần Thơ",
@@ -190,7 +190,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1490000.00",
-      "image_url": null,
+      "image_url": "/images/tours/11-kham-pha-a-lat.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Đà Lạt, Lâm Đồng",
@@ -207,7 +207,7 @@
       "duration_days": 5,
       "duration_nights": 4,
       "base_price": "5290000.00",
-      "image_url": null,
+      "image_url": "/images/tours/12-ha-noi-sa-pa-ha-long.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Hà Nội",
@@ -224,7 +224,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2890000.00",
-      "image_url": null,
+      "image_url": "/images/tours/13-ninh-binh-ha-noi.webp",
       "status": "active",
       "created_at": "2026-11-29 18:49:20",
       "departure_location": "Ninh Bình",
@@ -241,7 +241,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/65-mu-cang-chai-tu-le.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Tú Lệ, Lào Cai",
@@ -258,7 +258,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/66-ien-bien-muong-phang.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Điện Biên Phủ, Điện Biên",
@@ -275,7 +275,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/67-son-la-moc-chau.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Mộc Châu, Sơn La",
@@ -292,7 +292,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/68-mai-chau-pu-luong.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Mai Châu, Phú Thọ",
@@ -309,7 +309,7 @@
       "duration_days": 4,
       "duration_nights": 3,
       "base_price": "3800000.00",
-      "image_url": null,
+      "image_url": "/images/tours/69-lai-chau-sin-ho.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Lai Châu",
@@ -326,7 +326,7 @@
       "duration_days": 4,
       "duration_nights": 3,
       "base_price": "3800000.00",
-      "image_url": null,
+      "image_url": "/images/tours/70-ha-giang-ong-van.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Hà Giang, Tuyên Quang",
@@ -343,7 +343,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/71-cao-bang-ban-gioc.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Cao Bằng",
@@ -360,7 +360,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/72-ho-ba-be.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Ba Bể, Thái Nguyên",
@@ -377,7 +377,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/73-lang-son-mau-son.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Lạng Sơn",
@@ -394,7 +394,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/74-tuyen-quang-tan-trao.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Tân Trào, Tuyên Quang",
@@ -411,7 +411,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/75-thai-nguyen-tan-cuong.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Thái Nguyên",
@@ -428,7 +428,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/76-binh-lieu-tien-yen.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Bình Liêu, Quảng Ninh",
@@ -445,7 +445,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/77-ha-noi-di-san-thang-long.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Hà Nội",
@@ -462,7 +462,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/78-ninh-binh-bai-inh.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Ninh Bình",
@@ -479,7 +479,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/79-ninh-binh-tam-coc.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Ninh Bình",
@@ -496,7 +496,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/80-hai-phong-cat-ba.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Hải Phòng",
@@ -513,7 +513,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/81-en-hung-thanh-thuy.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Việt Trì, Phú Thọ",
@@ -530,7 +530,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/82-bac-ninh-quan-ho.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Bắc Ninh",
@@ -547,7 +547,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/83-thanh-hoa-sam-son.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Sầm Sơn, Thanh Hóa",
@@ -564,7 +564,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/84-nghe-an-cua-lo.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Cửa Lò, Nghệ An",
@@ -581,7 +581,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/85-ha-tinh-thien-cam.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Thiên Cầm, Hà Tĩnh",
@@ -598,7 +598,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/86-phong-nha-ke-bang.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Phong Nha, Quảng Trị",
@@ -615,7 +615,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/87-quang-tri-di-tich-lich-su.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Đông Hà, Quảng Trị",
@@ -632,7 +632,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/88-hue-di-san-co-o.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Huế",
@@ -649,7 +649,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/89-a-nang-son-tra.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Đà Nẵng",
@@ -666,7 +666,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/90-hoi-an-my-son.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Hội An, Đà Nẵng",
@@ -683,7 +683,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/91-ly-son-ao-be.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Cảng Sa Kỳ, Quảng Ngãi",
@@ -700,7 +700,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/92-quy-nhon-eo-gio.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Quy Nhơn, Gia Lai",
@@ -717,7 +717,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/93-phu-yen-ganh-a-ia.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Tuy Hòa, Đắk Lắk",
@@ -734,7 +734,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/94-vinh-hy-hang-rai.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Vĩnh Hy, Khánh Hòa",
@@ -751,7 +751,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/95-phan-thiet-mui-ne.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Phan Thiết, Lâm Đồng",
@@ -768,7 +768,7 @@
       "duration_days": 4,
       "duration_nights": 3,
       "base_price": "3800000.00",
-      "image_url": null,
+      "image_url": "/images/tours/96-a-lat-nong-trai.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Đà Lạt, Lâm Đồng",
@@ -785,7 +785,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/97-buon-ma-thuot-ho-lak.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Buôn Ma Thuột, Đắk Lắk",
@@ -802,7 +802,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/98-pleiku-bien-ho.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Pleiku, Gia Lai",
@@ -819,7 +819,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/99-kon-tum-mang-en.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Kon Tum, Quảng Ngãi",
@@ -836,7 +836,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/100-tp-hcm-di-san-o-thi.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "TP.HCM",
@@ -853,7 +853,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/101-cu-chi-can-gio.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "TP.HCM",
@@ -870,7 +870,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/102-tay-ninh-nui-ba-en.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Tây Ninh",
@@ -887,7 +887,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/103-vung-tau-long-hai.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Vũng Tàu, TP.HCM",
@@ -904,7 +904,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/104-ong-nai-cat-tien.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Cát Tiên, Đồng Nai",
@@ -921,7 +921,7 @@
       "duration_days": 2,
       "duration_nights": 1,
       "base_price": "1900000.00",
-      "image_url": null,
+      "image_url": "/images/tours/105-my-tho-ben-tre.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Mỹ Tho, Đồng Tháp",
@@ -938,7 +938,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/106-can-tho-miet-vuon.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Cần Thơ",
@@ -955,7 +955,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/107-ong-thap-sa-ec.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Cao Lãnh, Đồng Tháp",
@@ -972,7 +972,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/108-chau-oc-tra-su.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Châu Đốc, An Giang",
@@ -989,7 +989,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/109-ha-tien.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Hà Tiên, An Giang",
@@ -1006,7 +1006,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/110-ca-mau-at-mui.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Cà Mau",
@@ -1023,7 +1023,7 @@
       "duration_days": 3,
       "duration_nights": 2,
       "base_price": "2850000.00",
-      "image_url": null,
+      "image_url": "/images/tours/111-bac-lieu-soc-trang.webp",
       "status": "active",
       "created_at": "2026-12-02 15:31:18",
       "departure_location": "Bạc Liêu, Cà Mau",
@@ -1040,7 +1040,7 @@
       "name": "Hồ Xuân Hương",
       "province": "Lâm Đồng",
       "description": "Hồ nước nằm giữa trung tâm Đà Lạt, được bao quanh bởi những con đường ven hồ và hàng cây xanh. Du khách có thể tản bộ, ngắm cảnh và cảm nhận nhịp sống thư thái của thành phố.",
-      "image_url": null,
+      "image_url": "/images/destinations/1-7be731b6a7ef.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1048,7 +1048,7 @@
       "name": "Thung lũng Tình Yêu",
       "province": "Lâm Đồng",
       "description": "Khu tham quan với cảnh quan đồi thông, hồ nước, vườn hoa và các lối đi được bố trí hài hòa giữa thiên nhiên cao nguyên.",
-      "image_url": null,
+      "image_url": "/images/destinations/2-843d8f7a8cce.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1056,7 +1056,7 @@
       "name": "Quảng trường Lâm Viên",
       "province": "Lâm Đồng",
       "description": "Không gian công cộng nổi bật bên Hồ Xuân Hương với các công trình kiến trúc lấy cảm hứng từ hoa dã quỳ và nụ atisô, là điểm tham quan và chụp ảnh quen thuộc của du khách.",
-      "image_url": null,
+      "image_url": "/images/destinations/3-0cb6d8458e32.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1064,7 +1064,7 @@
       "name": "Bãi Sao",
       "province": "An Giang",
       "description": "Khám phá Bãi Sao và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/4-68bd55c3c275.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1072,7 +1072,7 @@
       "name": "Dinh Cậu",
       "province": "An Giang",
       "description": "Khám phá Dinh Cậu và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/5-b62c37cc655b.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1080,7 +1080,7 @@
       "name": "Grand World Phú Quốc",
       "province": "An Giang",
       "description": "Khám phá Grand World Phú Quốc và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/6-c1c9cfe4d5ca.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1088,7 +1088,7 @@
       "name": "Bà Nà Hills",
       "province": "Đà Nẵng",
       "description": "Khám phá Bà Nà Hills và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/7-01b528d3addc.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1096,7 +1096,7 @@
       "name": "Phố cổ Hội An",
       "province": "Đà Nẵng",
       "description": "Khám phá Phố cổ Hội An và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/8-9655026de459.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1104,7 +1104,7 @@
       "name": "Biển Mỹ Khê",
       "province": "Đà Nẵng",
       "description": "Khám phá Biển Mỹ Khê và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/9-ee364a1b6516.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1112,7 +1112,7 @@
       "name": "Tháp Bà Ponagar",
       "province": "Khánh Hòa",
       "description": "Khám phá Tháp Bà Ponagar và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/10-e829d43b511e.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1120,7 +1120,7 @@
       "name": "Vịnh Nha Trang",
       "province": "Khánh Hòa",
       "description": "Khám phá Vịnh Nha Trang và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/11-47b26366d691.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1128,7 +1128,7 @@
       "name": "Hồ Hoàn Kiếm",
       "province": "Hà Nội",
       "description": "Khám phá Hồ Hoàn Kiếm và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/12-a8c6ebe01298.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1136,7 +1136,7 @@
       "name": "Vịnh Hạ Long",
       "province": "Quảng Ninh",
       "description": "Khám phá Vịnh Hạ Long và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/13-6007a410416f.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1144,7 +1144,7 @@
       "name": "Fansipan",
       "province": "Lào Cai",
       "description": "Khám phá Fansipan và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/14-8c220084e892.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1152,7 +1152,7 @@
       "name": "Đại Nội Huế",
       "province": "Huế",
       "description": "Khám phá Đại Nội Huế và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/15-435ea2154744.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1160,7 +1160,7 @@
       "name": "Kỳ Co",
       "province": "Gia Lai",
       "description": "Khám phá Kỳ Co và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/16-a011dd4b7984.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1168,7 +1168,7 @@
       "name": "Đồi cát Mũi Né",
       "province": "Lâm Đồng",
       "description": "Khám phá Đồi cát Mũi Né và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/17-61de5ee0e705.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1176,7 +1176,7 @@
       "name": "Chợ nổi Cái Răng",
       "province": "Cần Thơ",
       "description": "Khám phá Chợ nổi Cái Răng và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/18-b7d175d0b8b0.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1184,7 +1184,7 @@
       "name": "Tràng An",
       "province": "Ninh Bình",
       "description": "Khám phá Tràng An và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/19-7931a55925cd.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1192,7 +1192,7 @@
       "name": "Động Phong Nha",
       "province": "Quảng Trị",
       "description": "Khám phá Động Phong Nha và trải nghiệm văn hóa, cảnh quan địa phương.",
-      "image_url": null,
+      "image_url": "/images/destinations/20-394a3d65bbcd.webp",
       "created_at": "2026-11-29 18:49:20"
     },
     {
@@ -1200,7 +1200,7 @@
       "name": "Hòn Chồng",
       "province": "Khánh Hòa",
       "description": "Hòn Chồng là điểm tham quan trong hành trình Nha Trang – Biển xanh. Cảnh quan vịnh biển kết hợp di sản kiến trúc Chăm và những khối đá ven bờ. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/158-ea62b1d0039e.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1208,7 +1208,7 @@
       "name": "Bảo tàng Quảng Ninh",
       "province": "Quảng Ninh",
       "description": "Bảo tàng Quảng Ninh là điểm tham quan trong hành trình Hà Nội – Hạ Long. Khám phá không gian phố cổ thủ đô trước khi đến vùng vịnh núi đá vôi ven biển. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/159-38eaf4784fb6.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1216,7 +1216,7 @@
       "name": "Bản Cát Cát",
       "province": "Lào Cai",
       "description": "Bản Cát Cát là điểm tham quan trong hành trình Hà Nội – Sa Pa. Hành trình nối không gian đô thị với cảnh quan núi cao Hoàng Liên Sơn và bản làng. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/160-b70a7df989a0.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1224,7 +1224,7 @@
       "name": "Ngũ Hành Sơn",
       "province": "Đà Nẵng",
       "description": "Ngũ Hành Sơn là điểm tham quan trong hành trình Huế – Đà Nẵng. Tìm hiểu dấu ấn kinh đô Nguyễn và cảnh quan biển miền Trung. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/161-0e97d4ba5992.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1232,7 +1232,7 @@
       "name": "Vườn hoa thành phố",
       "province": "Lâm Đồng",
       "description": "Không gian trưng bày nhiều loài hoa và cây cảnh, thể hiện nét đặc trưng của nghề trồng hoa tại Đà Lạt.",
-      "image_url": null,
+      "image_url": "/images/destinations/162-b93f9826a0d2.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1240,7 +1240,7 @@
       "name": "Cố đô Hoa Lư",
       "province": "Ninh Bình",
       "description": "Cố đô Hoa Lư là điểm tham quan trong hành trình Ninh Bình – Hà Nội. Di sản cố đô và cảnh quan karst kết hợp với không gian lịch sử thủ đô. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/163-045336dc8221.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1248,7 +1248,7 @@
       "name": "Đèo Khau Phạ",
       "province": "Lào Cai",
       "description": "Đèo Khau Phạ là điểm tham quan trong hành trình Mù Cang Chải – Tú Lệ. Ruộng bậc thang uốn theo sườn núi và thung lũng canh tác của cộng đồng địa phương. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/164-1e0b31e48634.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1256,7 +1256,7 @@
       "name": "Tú Lệ",
       "province": "Lào Cai",
       "description": "Tú Lệ là điểm tham quan trong hành trình Mù Cang Chải – Tú Lệ. Ruộng bậc thang uốn theo sườn núi và thung lũng canh tác của cộng đồng địa phương. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/165-2b1de420e0d9.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1264,7 +1264,7 @@
       "name": "Ruộng bậc thang La Pán Tẩn",
       "province": "Lào Cai",
       "description": "Ruộng bậc thang La Pán Tẩn là điểm tham quan trong hành trình Mù Cang Chải – Tú Lệ. Ruộng bậc thang uốn theo sườn núi và thung lũng canh tác của cộng đồng địa phương. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/166-fb64cb249e08.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1272,7 +1272,7 @@
       "name": "Bảo tàng Chiến thắng Điện Biên Phủ",
       "province": "Điện Biên",
       "description": "Bảo tàng Chiến thắng Điện Biên Phủ là điểm tham quan trong hành trình Điện Biên – Mường Phăng. Tìm hiểu lịch sử Điện Biên Phủ và cảnh quan thung lũng Tây Bắc. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/167-8966a20576ca.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1280,7 +1280,7 @@
       "name": "Đồi A1",
       "province": "Điện Biên",
       "description": "Đồi A1 là điểm tham quan trong hành trình Điện Biên – Mường Phăng. Tìm hiểu lịch sử Điện Biên Phủ và cảnh quan thung lũng Tây Bắc. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/168-c8404d92ddb7.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1288,7 +1288,7 @@
       "name": "Mường Phăng",
       "province": "Điện Biên",
       "description": "Mường Phăng là điểm tham quan trong hành trình Điện Biên – Mường Phăng. Tìm hiểu lịch sử Điện Biên Phủ và cảnh quan thung lũng Tây Bắc. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/169-ce495cd68c49.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1296,7 +1296,7 @@
       "name": "Đồi chè Mộc Châu",
       "province": "Sơn La",
       "description": "Đồi chè Mộc Châu là điểm tham quan trong hành trình Sơn La – Mộc Châu. Cao nguyên nông nghiệp với đồi chè, thác nước và rừng thông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/170-bd834386dc6d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1304,7 +1304,7 @@
       "name": "Thác Dải Yếm",
       "province": "Sơn La",
       "description": "Thác Dải Yếm là điểm tham quan trong hành trình Sơn La – Mộc Châu. Cao nguyên nông nghiệp với đồi chè, thác nước và rừng thông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/171-5dfc4fe0145d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1312,7 +1312,7 @@
       "name": "Rừng thông Bản Áng",
       "province": "Sơn La",
       "description": "Rừng thông Bản Áng là điểm tham quan trong hành trình Sơn La – Mộc Châu. Cao nguyên nông nghiệp với đồi chè, thác nước và rừng thông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/172-29d3fe241178.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1320,7 +1320,7 @@
       "name": "Bản Lác",
       "province": "Phú Thọ",
       "description": "Bản Lác là điểm tham quan trong hành trình Mai Châu – Pù Luông. Bản nhà sàn và ruộng bậc thang thể hiện sinh hoạt miền núi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/173-0fff02dcc090.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1328,7 +1328,7 @@
       "name": "Thung lũng Mai Châu",
       "province": "Phú Thọ",
       "description": "Thung lũng Mai Châu là điểm tham quan trong hành trình Mai Châu – Pù Luông. Bản nhà sàn và ruộng bậc thang thể hiện sinh hoạt miền núi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/174-796f44b3dd64.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1336,7 +1336,7 @@
       "name": "Pù Luông",
       "province": "Thanh Hóa",
       "description": "Pù Luông là điểm tham quan trong hành trình Mai Châu – Pù Luông. Bản nhà sàn và ruộng bậc thang thể hiện sinh hoạt miền núi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/175-0230ff3e2c43.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1344,7 +1344,7 @@
       "name": "Cao nguyên Sìn Hồ",
       "province": "Lai Châu",
       "description": "Cao nguyên Sìn Hồ là điểm tham quan trong hành trình Lai Châu – Sìn Hồ. Cao nguyên, hang động và bản làng với cảnh quan miền núi đa dạng. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/176-14a0fbd36398.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1352,7 +1352,7 @@
       "name": "Động Pu Sam Cáp",
       "province": "Lai Châu",
       "description": "Động Pu Sam Cáp là điểm tham quan trong hành trình Lai Châu – Sìn Hồ. Cao nguyên, hang động và bản làng với cảnh quan miền núi đa dạng. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/177-aab0269836cb.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1360,7 +1360,7 @@
       "name": "Bản Sin Suối Hồ",
       "province": "Lai Châu",
       "description": "Bản Sin Suối Hồ là điểm tham quan trong hành trình Lai Châu – Sìn Hồ. Cao nguyên, hang động và bản làng với cảnh quan miền núi đa dạng. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/178-71d43aa4ce29.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1368,7 +1368,7 @@
       "name": "Phố cổ Đồng Văn",
       "province": "Tuyên Quang",
       "description": "Phố cổ Đồng Văn là điểm tham quan trong hành trình Hà Giang – Đồng Văn. Cao nguyên đá với địa hình karst, phố cổ và văn hóa vùng cao. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/179-dd2be07759dc.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1376,7 +1376,7 @@
       "name": "Cột cờ Lũng Cú",
       "province": "Tuyên Quang",
       "description": "Cột cờ Lũng Cú là điểm tham quan trong hành trình Hà Giang – Đồng Văn. Cao nguyên đá với địa hình karst, phố cổ và văn hóa vùng cao. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/180-20dbdfc81723.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1384,7 +1384,7 @@
       "name": "Đèo Mã Pí Lèng",
       "province": "Tuyên Quang",
       "description": "Đèo Mã Pí Lèng là điểm tham quan trong hành trình Hà Giang – Đồng Văn. Cao nguyên đá với địa hình karst, phố cổ và văn hóa vùng cao. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/181-4bd49a2ad9ed.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1392,7 +1392,7 @@
       "name": "Thác Bản Giốc",
       "province": "Cao Bằng",
       "description": "Thác Bản Giốc là điểm tham quan trong hành trình Cao Bằng – Bản Giốc. Thác nước, hang đá vôi và làng nhà đá vùng biên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/182-b06ab9090a46.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1400,7 +1400,7 @@
       "name": "Động Ngườm Ngao",
       "province": "Cao Bằng",
       "description": "Động Ngườm Ngao là điểm tham quan trong hành trình Cao Bằng – Bản Giốc. Thác nước, hang đá vôi và làng nhà đá vùng biên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/183-a0dec71ab177.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1408,7 +1408,7 @@
       "name": "Làng đá Khuổi Ky",
       "province": "Cao Bằng",
       "description": "Làng đá Khuổi Ky là điểm tham quan trong hành trình Cao Bằng – Bản Giốc. Thác nước, hang đá vôi và làng nhà đá vùng biên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/184-c650badd3987.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1416,7 +1416,7 @@
       "name": "Hồ Ba Bể",
       "province": "Thái Nguyên",
       "description": "Hồ Ba Bể là điểm tham quan trong hành trình Hồ Ba Bể. Hồ nước ngọt giữa núi đá vôi và bản làng ven hồ. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/185-d5fc7aaf000f.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1424,7 +1424,7 @@
       "name": "Động Puông",
       "province": "Thái Nguyên",
       "description": "Động Puông là điểm tham quan trong hành trình Hồ Ba Bể. Hồ nước ngọt giữa núi đá vôi và bản làng ven hồ. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/186-a1094a60be70.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1432,7 +1432,7 @@
       "name": "Bản Pác Ngòi",
       "province": "Thái Nguyên",
       "description": "Bản Pác Ngòi là điểm tham quan trong hành trình Hồ Ba Bể. Hồ nước ngọt giữa núi đá vôi và bản làng ven hồ. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/187-bddbb4647bc0.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1440,7 +1440,7 @@
       "name": "Mẫu Sơn",
       "province": "Lạng Sơn",
       "description": "Mẫu Sơn là điểm tham quan trong hành trình Lạng Sơn – Mẫu Sơn. Núi cao, hang động và văn hóa chợ vùng biên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/188-ea70dfdf151d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1448,7 +1448,7 @@
       "name": "Động Tam Thanh",
       "province": "Lạng Sơn",
       "description": "Động Tam Thanh là điểm tham quan trong hành trình Lạng Sơn – Mẫu Sơn. Núi cao, hang động và văn hóa chợ vùng biên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/189-6ea47e42f451.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1456,7 +1456,7 @@
       "name": "Chợ Đông Kinh",
       "province": "Lạng Sơn",
       "description": "Chợ Đông Kinh là điểm tham quan trong hành trình Lạng Sơn – Mẫu Sơn. Núi cao, hang động và văn hóa chợ vùng biên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/190-3d26e4207ae8.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1464,7 +1464,7 @@
       "name": "Đình Tân Trào",
       "province": "Tuyên Quang",
       "description": "Đình Tân Trào là điểm tham quan trong hành trình Tuyên Quang – Tân Trào. Không gian di tích cách mạng gắn với làng quê và rừng núi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/191-24c06627ac0a.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1472,7 +1472,7 @@
       "name": "Cây đa Tân Trào",
       "province": "Tuyên Quang",
       "description": "Cây đa Tân Trào là điểm tham quan trong hành trình Tuyên Quang – Tân Trào. Không gian di tích cách mạng gắn với làng quê và rừng núi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/192-e17852586fdb.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1480,7 +1480,7 @@
       "name": "Lán Nà Nưa",
       "province": "Tuyên Quang",
       "description": "Lán Nà Nưa là điểm tham quan trong hành trình Tuyên Quang – Tân Trào. Không gian di tích cách mạng gắn với làng quê và rừng núi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/193-4bb606603557.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1488,7 +1488,7 @@
       "name": "Đồi chè Tân Cương",
       "province": "Thái Nguyên",
       "description": "Đồi chè Tân Cương là điểm tham quan trong hành trình Thái Nguyên – Tân Cương. Tìm hiểu nghề chè và văn hóa các cộng đồng dân tộc. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/194-64c27dc946ab.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1496,7 +1496,7 @@
       "name": "Hồ Núi Cốc",
       "province": "Thái Nguyên",
       "description": "Hồ Núi Cốc là điểm tham quan trong hành trình Thái Nguyên – Tân Cương. Tìm hiểu nghề chè và văn hóa các cộng đồng dân tộc. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/195-bb8304f06eba.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1504,7 +1504,7 @@
       "name": "Bảo tàng Văn hóa các dân tộc Việt Nam",
       "province": "Thái Nguyên",
       "description": "Bảo tàng Văn hóa các dân tộc Việt Nam là điểm tham quan trong hành trình Thái Nguyên – Tân Cương. Tìm hiểu nghề chè và văn hóa các cộng đồng dân tộc. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/196-aae0e09ea76f.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1512,7 +1512,7 @@
       "name": "Bình Liêu",
       "province": "Quảng Ninh",
       "description": "Bình Liêu là điểm tham quan trong hành trình Bình Liêu – Tiên Yên. Cảnh quan đồi núi Đông Bắc và phố thị ven sông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/197-6caf5a9c647e.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1520,7 +1520,7 @@
       "name": "Thác Khe Vằn",
       "province": "Quảng Ninh",
       "description": "Thác Khe Vằn là điểm tham quan trong hành trình Bình Liêu – Tiên Yên. Cảnh quan đồi núi Đông Bắc và phố thị ven sông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/198-2a1d8213162b.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1528,7 +1528,7 @@
       "name": "Phố cổ Tiên Yên",
       "province": "Quảng Ninh",
       "description": "Phố cổ Tiên Yên là điểm tham quan trong hành trình Bình Liêu – Tiên Yên. Cảnh quan đồi núi Đông Bắc và phố thị ven sông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/199-4b2bb045052d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1536,7 +1536,7 @@
       "name": "Hoàng thành Thăng Long",
       "province": "Hà Nội",
       "description": "Hoàng thành Thăng Long là điểm tham quan trong hành trình Hà Nội – Di sản Thăng Long. Các lớp lịch sử kinh đô qua di tích, kiến trúc và phố thị. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/200-b22e7d109600.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1544,7 +1544,7 @@
       "name": "Văn Miếu",
       "province": "Hà Nội",
       "description": "Văn Miếu là điểm tham quan trong hành trình Hà Nội – Di sản Thăng Long. Các lớp lịch sử kinh đô qua di tích, kiến trúc và phố thị. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/201-5c72f9bcadea.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1552,7 +1552,7 @@
       "name": "Chùa Bái Đính",
       "province": "Ninh Bình",
       "description": "Chùa Bái Đính là điểm tham quan trong hành trình Ninh Bình – Bái Đính. Cảnh quan núi đá vôi, di tích cố đô và kiến trúc tôn giáo. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/202-c0f697cac60a.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1560,7 +1560,7 @@
       "name": "Tam Cốc",
       "province": "Ninh Bình",
       "description": "Tam Cốc là điểm tham quan trong hành trình Ninh Bình – Tam Cốc. Dòng sông qua đồng lúa, hang động và núi đá vôi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/203-1dabf43c7cb0.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1568,7 +1568,7 @@
       "name": "Hang Múa",
       "province": "Ninh Bình",
       "description": "Hang Múa là điểm tham quan trong hành trình Ninh Bình – Tam Cốc. Dòng sông qua đồng lúa, hang động và núi đá vôi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/204-3f78f840fb26.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1576,7 +1576,7 @@
       "name": "Bích Động",
       "province": "Ninh Bình",
       "description": "Bích Động là điểm tham quan trong hành trình Ninh Bình – Tam Cốc. Dòng sông qua đồng lúa, hang động và núi đá vôi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/205-e3c45cfc25cb.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1584,7 +1584,7 @@
       "name": "Vườn quốc gia Cát Bà",
       "province": "Hải Phòng",
       "description": "Vườn quốc gia Cát Bà là điểm tham quan trong hành trình Hải Phòng – Cát Bà. Hệ sinh thái rừng đảo kết hợp bãi biển và vịnh. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/206-de67dc125215.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1592,7 +1592,7 @@
       "name": "Vịnh Lan Hạ",
       "province": "Hải Phòng",
       "description": "Vịnh Lan Hạ là điểm tham quan trong hành trình Hải Phòng – Cát Bà. Hệ sinh thái rừng đảo kết hợp bãi biển và vịnh. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/207-1eeb993e6a8e.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1600,7 +1600,7 @@
       "name": "Bãi biển Cát Cò",
       "province": "Hải Phòng",
       "description": "Bãi biển Cát Cò là điểm tham quan trong hành trình Hải Phòng – Cát Bà. Hệ sinh thái rừng đảo kết hợp bãi biển và vịnh. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/208-309a98b95175.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1608,7 +1608,7 @@
       "name": "Đền Hùng",
       "province": "Phú Thọ",
       "description": "Đền Hùng là điểm tham quan trong hành trình Đền Hùng – Thanh Thủy. Không gian văn hóa thời Hùng Vương và nghỉ dưỡng vùng trung du. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/209-0e5331f61e76.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1616,7 +1616,7 @@
       "name": "Bảo tàng Hùng Vương",
       "province": "Phú Thọ",
       "description": "Bảo tàng Hùng Vương là điểm tham quan trong hành trình Đền Hùng – Thanh Thủy. Không gian văn hóa thời Hùng Vương và nghỉ dưỡng vùng trung du. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/210-d9cdbbbe1c5d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1624,7 +1624,7 @@
       "name": "Thanh Thủy",
       "province": "Phú Thọ",
       "description": "Thanh Thủy là điểm tham quan trong hành trình Đền Hùng – Thanh Thủy. Không gian văn hóa thời Hùng Vương và nghỉ dưỡng vùng trung du. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/211-9c9731955427.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1632,7 +1632,7 @@
       "name": "Làng Diềm",
       "province": "Bắc Ninh",
       "description": "Làng Diềm là điểm tham quan trong hành trình Bắc Ninh – Quan họ. Di sản quan họ và kiến trúc làng quê Kinh Bắc. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/212-82f963d34cc3.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1640,7 +1640,7 @@
       "name": "Chùa Dâu",
       "province": "Bắc Ninh",
       "description": "Chùa Dâu là điểm tham quan trong hành trình Bắc Ninh – Quan họ. Di sản quan họ và kiến trúc làng quê Kinh Bắc. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/213-84dd77323453.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1648,7 +1648,7 @@
       "name": "Chùa Bút Tháp",
       "province": "Bắc Ninh",
       "description": "Chùa Bút Tháp là điểm tham quan trong hành trình Bắc Ninh – Quan họ. Di sản quan họ và kiến trúc làng quê Kinh Bắc. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/214-18a15744cbd5.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1656,7 +1656,7 @@
       "name": "Biển Sầm Sơn",
       "province": "Thanh Hóa",
       "description": "Biển Sầm Sơn là điểm tham quan trong hành trình Thanh Hóa – Sầm Sơn. Bãi biển và di tích gắn với núi Trường Lệ. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/215-40b42abc7a22.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1664,7 +1664,7 @@
       "name": "Hòn Trống Mái",
       "province": "Thanh Hóa",
       "description": "Hòn Trống Mái là điểm tham quan trong hành trình Thanh Hóa – Sầm Sơn. Bãi biển và di tích gắn với núi Trường Lệ. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/216-9799508b5d1f.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1672,7 +1672,7 @@
       "name": "Đền Độc Cước",
       "province": "Thanh Hóa",
       "description": "Đền Độc Cước là điểm tham quan trong hành trình Thanh Hóa – Sầm Sơn. Bãi biển và di tích gắn với núi Trường Lệ. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/217-411069eba56d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1680,7 +1680,7 @@
       "name": "Biển Cửa Lò",
       "province": "Nghệ An",
       "description": "Biển Cửa Lò là điểm tham quan trong hành trình Nghệ An – Cửa Lò. Kết hợp nghỉ dưỡng biển và tìm hiểu quê hương Chủ tịch Hồ Chí Minh. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/218-7e6cfc309f18.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1688,7 +1688,7 @@
       "name": "Làng Sen",
       "province": "Nghệ An",
       "description": "Làng Sen là điểm tham quan trong hành trình Nghệ An – Cửa Lò. Kết hợp nghỉ dưỡng biển và tìm hiểu quê hương Chủ tịch Hồ Chí Minh. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/219-ef8d392531bd.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1696,7 +1696,7 @@
       "name": "Làng Hoàng Trù",
       "province": "Nghệ An",
       "description": "Làng Hoàng Trù là điểm tham quan trong hành trình Nghệ An – Cửa Lò. Kết hợp nghỉ dưỡng biển và tìm hiểu quê hương Chủ tịch Hồ Chí Minh. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/220-ca7ca083c281.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1704,7 +1704,7 @@
       "name": "Biển Thiên Cầm",
       "province": "Hà Tĩnh",
       "description": "Biển Thiên Cầm là điểm tham quan trong hành trình Hà Tĩnh – Thiên Cầm. Bờ biển, cảnh quan núi và di sản văn học. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/221-94ae97cf5c9e.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1712,7 +1712,7 @@
       "name": "Chùa Hương Tích",
       "province": "Hà Tĩnh",
       "description": "Chùa Hương Tích là điểm tham quan trong hành trình Hà Tĩnh – Thiên Cầm. Bờ biển, cảnh quan núi và di sản văn học. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/222-bb11555de2ee.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1720,7 +1720,7 @@
       "name": "Khu lưu niệm Nguyễn Du",
       "province": "Hà Tĩnh",
       "description": "Khu lưu niệm Nguyễn Du là điểm tham quan trong hành trình Hà Tĩnh – Thiên Cầm. Bờ biển, cảnh quan núi và di sản văn học. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/223-50a3d2777db5.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1728,7 +1728,7 @@
       "name": "Động Thiên Đường",
       "province": "Quảng Trị",
       "description": "Động Thiên Đường là điểm tham quan trong hành trình Phong Nha – Kẻ Bàng. Hệ thống hang động đá vôi và dòng sông dưới chân núi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/224-1ee7b9e07755.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1736,7 +1736,7 @@
       "name": "Sông Son",
       "province": "Quảng Trị",
       "description": "Sông Son là điểm tham quan trong hành trình Phong Nha – Kẻ Bàng. Hệ thống hang động đá vôi và dòng sông dưới chân núi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/225-4900d0791970.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1744,7 +1744,7 @@
       "name": "Thành cổ Quảng Trị",
       "province": "Quảng Trị",
       "description": "Thành cổ Quảng Trị là điểm tham quan trong hành trình Quảng Trị – Di tích lịch sử. Tìm hiểu lịch sử qua các di tích và không gian tưởng niệm. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/226-44faadc08cb5.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1752,7 +1752,7 @@
       "name": "Địa đạo Vĩnh Mốc",
       "province": "Quảng Trị",
       "description": "Địa đạo Vĩnh Mốc là điểm tham quan trong hành trình Quảng Trị – Di tích lịch sử. Tìm hiểu lịch sử qua các di tích và không gian tưởng niệm. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/227-e22d1d51eab0.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1760,7 +1760,7 @@
       "name": "Cầu Hiền Lương",
       "province": "Quảng Trị",
       "description": "Cầu Hiền Lương là điểm tham quan trong hành trình Quảng Trị – Di tích lịch sử. Tìm hiểu lịch sử qua các di tích và không gian tưởng niệm. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/228-19884ff425ea.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1768,7 +1768,7 @@
       "name": "Lăng Minh Mạng",
       "province": "Huế",
       "description": "Lăng Minh Mạng là điểm tham quan trong hành trình Huế – Di sản cố đô. Kiến trúc cung đình, lăng tẩm và cảnh quan sông Hương. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/229-0385ee89deb4.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1776,7 +1776,7 @@
       "name": "Chùa Thiên Mụ",
       "province": "Huế",
       "description": "Chùa Thiên Mụ là điểm tham quan trong hành trình Huế – Di sản cố đô. Kiến trúc cung đình, lăng tẩm và cảnh quan sông Hương. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/230-772b2e6bec9a.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1784,7 +1784,7 @@
       "name": "Bán đảo Sơn Trà",
       "province": "Đà Nẵng",
       "description": "Bán đảo Sơn Trà là điểm tham quan trong hành trình Đà Nẵng – Sơn Trà. Cảnh quan bán đảo, núi đá và không gian đô thị biển. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/231-b0cdb3d738e0.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1792,7 +1792,7 @@
       "name": "Chùa Linh Ứng",
       "province": "Đà Nẵng",
       "description": "Chùa Linh Ứng là điểm tham quan trong hành trình Đà Nẵng – Sơn Trà. Cảnh quan bán đảo, núi đá và không gian đô thị biển. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/232-921c460f28d7.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1800,7 +1800,7 @@
       "name": "Thánh địa Mỹ Sơn",
       "province": "Đà Nẵng",
       "description": "Thánh địa Mỹ Sơn là điểm tham quan trong hành trình Hội An – Mỹ Sơn. Di sản thương cảng và kiến trúc đền tháp Chăm. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/233-617de68e984c.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1808,7 +1808,7 @@
       "name": "Làng gốm Thanh Hà",
       "province": "Đà Nẵng",
       "description": "Làng gốm Thanh Hà là điểm tham quan trong hành trình Hội An – Mỹ Sơn. Di sản thương cảng và kiến trúc đền tháp Chăm. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/234-99e2b35f3b20.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1816,7 +1816,7 @@
       "name": "Hang Câu",
       "province": "Quảng Ngãi",
       "description": "Hang Câu là điểm tham quan trong hành trình Lý Sơn – Đảo Bé. Địa hình núi lửa cổ, vách đá ven biển và ruộng tỏi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/235-19d8b9a1391f.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1824,7 +1824,7 @@
       "name": "Cổng Tò Vò",
       "province": "Quảng Ngãi",
       "description": "Cổng Tò Vò là điểm tham quan trong hành trình Lý Sơn – Đảo Bé. Địa hình núi lửa cổ, vách đá ven biển và ruộng tỏi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/236-7c012040d9f2.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1832,7 +1832,7 @@
       "name": "Đảo Bé",
       "province": "Quảng Ngãi",
       "description": "Đảo Bé là điểm tham quan trong hành trình Lý Sơn – Đảo Bé. Địa hình núi lửa cổ, vách đá ven biển và ruộng tỏi. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/237-a1f58e0612d5.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1840,7 +1840,7 @@
       "name": "Eo Gió",
       "province": "Gia Lai",
       "description": "Eo Gió là điểm tham quan trong hành trình Quy Nhơn – Eo Gió. Bờ biển, vách đá và dấu ấn kiến trúc Chăm. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/238-b7f8ab873094.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1848,7 +1848,7 @@
       "name": "Tháp Đôi",
       "province": "Gia Lai",
       "description": "Tháp Đôi là điểm tham quan trong hành trình Quy Nhơn – Eo Gió. Bờ biển, vách đá và dấu ấn kiến trúc Chăm. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/239-6306ccf4c06c.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1856,7 +1856,7 @@
       "name": "Gành Đá Đĩa",
       "province": "Đắk Lắk",
       "description": "Gành Đá Đĩa là điểm tham quan trong hành trình Phú Yên – Gành Đá Đĩa. Các cột đá bazan ven biển và cảnh quan đồng cỏ duyên hải. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/240-0e379c60cd2b.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1864,7 +1864,7 @@
       "name": "Bãi Xép",
       "province": "Đắk Lắk",
       "description": "Bãi Xép là điểm tham quan trong hành trình Phú Yên – Gành Đá Đĩa. Các cột đá bazan ven biển và cảnh quan đồng cỏ duyên hải. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/241-02d529236c69.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1872,7 +1872,7 @@
       "name": "Tháp Nhạn",
       "province": "Đắk Lắk",
       "description": "Tháp Nhạn là điểm tham quan trong hành trình Phú Yên – Gành Đá Đĩa. Các cột đá bazan ven biển và cảnh quan đồng cỏ duyên hải. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/242-b6e88c8a5440.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1880,7 +1880,7 @@
       "name": "Vịnh Vĩnh Hy",
       "province": "Khánh Hòa",
       "description": "Vịnh Vĩnh Hy là điểm tham quan trong hành trình Vĩnh Hy – Hang Rái. Vùng bán khô hạn, vịnh biển và hệ sinh thái Núi Chúa. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/243-15c96087772d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1888,7 +1888,7 @@
       "name": "Hang Rái",
       "province": "Khánh Hòa",
       "description": "Hang Rái là điểm tham quan trong hành trình Vĩnh Hy – Hang Rái. Vùng bán khô hạn, vịnh biển và hệ sinh thái Núi Chúa. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/244-073f2bc1d16e.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1896,7 +1896,7 @@
       "name": "Vườn quốc gia Núi Chúa",
       "province": "Khánh Hòa",
       "description": "Vườn quốc gia Núi Chúa là điểm tham quan trong hành trình Vĩnh Hy – Hang Rái. Vùng bán khô hạn, vịnh biển và hệ sinh thái Núi Chúa. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/245-62980557704d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1904,7 +1904,7 @@
       "name": "Suối Tiên",
       "province": "Lâm Đồng",
       "description": "Suối Tiên là điểm tham quan trong hành trình Phan Thiết – Mũi Né. Đồi cát, dòng suối nhỏ và sinh hoạt làng chài. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/246-771688ad13a1.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1912,7 +1912,7 @@
       "name": "Làng chài Mũi Né",
       "province": "Lâm Đồng",
       "description": "Làng chài Mũi Né là điểm tham quan trong hành trình Phan Thiết – Mũi Né. Đồi cát, dòng suối nhỏ và sinh hoạt làng chài. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/247-c54cba7c6b7f.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1920,7 +1920,7 @@
       "name": "Đồi chè Cầu Đất",
       "province": "Lâm Đồng",
       "description": "Đồi chè Cầu Đất là điểm tham quan trong hành trình Đà Lạt – Nông trại. Khám phá nông nghiệp cao nguyên qua chè, hoa và sản phẩm địa phương. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/248-72592ff5888b.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1928,7 +1928,7 @@
       "name": "Làng hoa Vạn Thành",
       "province": "Lâm Đồng",
       "description": "Làng hoa Vạn Thành là điểm tham quan trong hành trình Đà Lạt – Nông trại. Khám phá nông nghiệp cao nguyên qua chè, hoa và sản phẩm địa phương. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/249-16901183aa24.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1936,7 +1936,7 @@
       "name": "Bảo tàng Thế giới Cà phê",
       "province": "Đắk Lắk",
       "description": "Bảo tàng Thế giới Cà phê là điểm tham quan trong hành trình Buôn Ma Thuột – Hồ Lắk. Văn hóa cà phê và cảnh quan hồ nước Tây Nguyên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/250-361ed8e38fc1.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1944,7 +1944,7 @@
       "name": "Hồ Lắk",
       "province": "Đắk Lắk",
       "description": "Hồ Lắk là điểm tham quan trong hành trình Buôn Ma Thuột – Hồ Lắk. Văn hóa cà phê và cảnh quan hồ nước Tây Nguyên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/251-ee8aafc0f716.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1952,7 +1952,7 @@
       "name": "Bảo tàng Đắk Lắk",
       "province": "Đắk Lắk",
       "description": "Bảo tàng Đắk Lắk là điểm tham quan trong hành trình Buôn Ma Thuột – Hồ Lắk. Văn hóa cà phê và cảnh quan hồ nước Tây Nguyên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/252-c787f38c866a.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1960,7 +1960,7 @@
       "name": "Biển Hồ",
       "province": "Gia Lai",
       "description": "Biển Hồ là điểm tham quan trong hành trình Pleiku – Biển Hồ. Hồ núi lửa, đồi chè và kiến trúc đô thị cao nguyên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/253-9e1d75634b5d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1968,7 +1968,7 @@
       "name": "Chùa Minh Thành",
       "province": "Gia Lai",
       "description": "Chùa Minh Thành là điểm tham quan trong hành trình Pleiku – Biển Hồ. Hồ núi lửa, đồi chè và kiến trúc đô thị cao nguyên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/254-e03d90144e2f.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1976,7 +1976,7 @@
       "name": "Biển Hồ chè",
       "province": "Gia Lai",
       "description": "Biển Hồ chè là điểm tham quan trong hành trình Pleiku – Biển Hồ. Hồ núi lửa, đồi chè và kiến trúc đô thị cao nguyên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/255-0732620a7e39.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1984,7 +1984,7 @@
       "name": "Nhà thờ gỗ Kon Tum",
       "province": "Quảng Ngãi",
       "description": "Nhà thờ gỗ Kon Tum là điểm tham quan trong hành trình Kon Tum – Măng Đen. Kiến trúc gỗ và cảnh quan rừng thông, hồ thác cao nguyên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/256-90039a067e4e.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -1992,7 +1992,7 @@
       "name": "Hồ Đăk Ke",
       "province": "Quảng Ngãi",
       "description": "Hồ Đăk Ke là điểm tham quan trong hành trình Kon Tum – Măng Đen. Kiến trúc gỗ và cảnh quan rừng thông, hồ thác cao nguyên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/257-a3789deb4657.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2000,7 +2000,7 @@
       "name": "Thác Pa Sỹ",
       "province": "Quảng Ngãi",
       "description": "Thác Pa Sỹ là điểm tham quan trong hành trình Kon Tum – Măng Đen. Kiến trúc gỗ và cảnh quan rừng thông, hồ thác cao nguyên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/258-dce37cda3e43.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2008,7 +2008,7 @@
       "name": "Dinh Độc Lập",
       "province": "TP.HCM",
       "description": "Dinh Độc Lập là điểm tham quan trong hành trình TP.HCM – Di sản đô thị. Các công trình lịch sử và nhịp sống đô thị Nam Bộ. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/259-2fe3feb75258.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2016,7 +2016,7 @@
       "name": "Bưu điện Thành phố",
       "province": "TP.HCM",
       "description": "Bưu điện Thành phố là điểm tham quan trong hành trình TP.HCM – Di sản đô thị. Các công trình lịch sử và nhịp sống đô thị Nam Bộ. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/260-5e7fdea829a1.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2024,7 +2024,7 @@
       "name": "Bảo tàng Thành phố Hồ Chí Minh",
       "province": "TP.HCM",
       "description": "Bảo tàng Thành phố Hồ Chí Minh là điểm tham quan trong hành trình TP.HCM – Di sản đô thị. Các công trình lịch sử và nhịp sống đô thị Nam Bộ. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/261-661d8dc1282f.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2032,7 +2032,7 @@
       "name": "Địa đạo Củ Chi",
       "province": "TP.HCM",
       "description": "Địa đạo Củ Chi là điểm tham quan trong hành trình Củ Chi – Cần Giờ. Di tích lịch sử và hệ sinh thái rừng ngập mặn. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/262-27168318ed1d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2040,7 +2040,7 @@
       "name": "Khu du lịch Vàm Sát",
       "province": "TP.HCM",
       "description": "Khu du lịch Vàm Sát là điểm tham quan trong hành trình Củ Chi – Cần Giờ. Di tích lịch sử và hệ sinh thái rừng ngập mặn. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/263-ac1112ae9a54.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2048,7 +2048,7 @@
       "name": "Biển Cần Giờ",
       "province": "TP.HCM",
       "description": "Biển Cần Giờ là điểm tham quan trong hành trình Củ Chi – Cần Giờ. Di tích lịch sử và hệ sinh thái rừng ngập mặn. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/264-27a62f403360.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2056,7 +2056,7 @@
       "name": "Núi Bà Đen",
       "province": "Tây Ninh",
       "description": "Núi Bà Đen là điểm tham quan trong hành trình Tây Ninh – Núi Bà Đen. Cảnh quan núi, hồ và kiến trúc tôn giáo đặc trưng. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/265-fe792ec9ff05.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2064,7 +2064,7 @@
       "name": "Tòa Thánh Tây Ninh",
       "province": "Tây Ninh",
       "description": "Tòa Thánh Tây Ninh là điểm tham quan trong hành trình Tây Ninh – Núi Bà Đen. Cảnh quan núi, hồ và kiến trúc tôn giáo đặc trưng. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/266-3730e2b1b6ff.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2072,7 +2072,7 @@
       "name": "Hồ Dầu Tiếng",
       "province": "Tây Ninh",
       "description": "Hồ Dầu Tiếng là điểm tham quan trong hành trình Tây Ninh – Núi Bà Đen. Cảnh quan núi, hồ và kiến trúc tôn giáo đặc trưng. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/267-0e0d8a6391ba.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2080,7 +2080,7 @@
       "name": "Bãi Sau",
       "province": "TP.HCM",
       "description": "Bãi Sau là điểm tham quan trong hành trình Vũng Tàu – Long Hải. Bờ biển và kiến trúc nghỉ dưỡng lịch sử. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/268-d3be7aacc922.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2088,7 +2088,7 @@
       "name": "Bạch Dinh",
       "province": "TP.HCM",
       "description": "Bạch Dinh là điểm tham quan trong hành trình Vũng Tàu – Long Hải. Bờ biển và kiến trúc nghỉ dưỡng lịch sử. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/269-6594ff4d5f85.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2096,7 +2096,7 @@
       "name": "Biển Long Hải",
       "province": "TP.HCM",
       "description": "Biển Long Hải là điểm tham quan trong hành trình Vũng Tàu – Long Hải. Bờ biển và kiến trúc nghỉ dưỡng lịch sử. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/270-9061ff98de3b.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2104,7 +2104,7 @@
       "name": "Vườn quốc gia Cát Tiên",
       "province": "Đồng Nai",
       "description": "Vườn quốc gia Cát Tiên là điểm tham quan trong hành trình Đồng Nai – Cát Tiên. Tìm hiểu đa dạng sinh học rừng nhiệt đới theo tuyến tham quan được phép. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/271-db8d2580ad6c.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2112,7 +2112,7 @@
       "name": "Bàu Sấu",
       "province": "Đồng Nai",
       "description": "Bàu Sấu là điểm tham quan trong hành trình Đồng Nai – Cát Tiên. Tìm hiểu đa dạng sinh học rừng nhiệt đới theo tuyến tham quan được phép. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/272-dc2507ba313a.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2120,7 +2120,7 @@
       "name": "Trung tâm du khách Cát Tiên",
       "province": "Đồng Nai",
       "description": "Trung tâm du khách Cát Tiên là điểm tham quan trong hành trình Đồng Nai – Cát Tiên. Tìm hiểu đa dạng sinh học rừng nhiệt đới theo tuyến tham quan được phép. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/273-87ed027b0d65.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2128,7 +2128,7 @@
       "name": "Chùa Vĩnh Tràng",
       "province": "Đồng Tháp",
       "description": "Chùa Vĩnh Tràng là điểm tham quan trong hành trình Mỹ Tho – Bến Tre. Sông Tiền, vườn cây và nghề chế biến dừa. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/274-131fd18d2457.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2136,7 +2136,7 @@
       "name": "Cồn Thới Sơn",
       "province": "Đồng Tháp",
       "description": "Cồn Thới Sơn là điểm tham quan trong hành trình Mỹ Tho – Bến Tre. Sông Tiền, vườn cây và nghề chế biến dừa. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/275-069cf77f57b8.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2144,7 +2144,7 @@
       "name": "Làng nghề dừa Bến Tre",
       "province": "Vĩnh Long",
       "description": "Làng nghề dừa Bến Tre là điểm tham quan trong hành trình Mỹ Tho – Bến Tre. Sông Tiền, vườn cây và nghề chế biến dừa. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/276-adce25b38d71.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2152,7 +2152,7 @@
       "name": "Nhà cổ Bình Thủy",
       "province": "Cần Thơ",
       "description": "Nhà cổ Bình Thủy là điểm tham quan trong hành trình Cần Thơ – Miệt vườn. Sinh hoạt thương hồ, kiến trúc nhà cổ và bến sông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/277-fef4fcb9c065.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2160,7 +2160,7 @@
       "name": "Bến Ninh Kiều",
       "province": "Cần Thơ",
       "description": "Bến Ninh Kiều là điểm tham quan trong hành trình Cần Thơ – Miệt vườn. Sinh hoạt thương hồ, kiến trúc nhà cổ và bến sông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/278-b21093518544.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2168,7 +2168,7 @@
       "name": "Vườn quốc gia Tràm Chim",
       "province": "Đồng Tháp",
       "description": "Vườn quốc gia Tràm Chim là điểm tham quan trong hành trình Đồng Tháp – Sa Đéc. Đất ngập nước, nghề trồng hoa và kiến trúc phố thị ven sông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/279-69af501d73e1.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2176,7 +2176,7 @@
       "name": "Làng hoa Sa Đéc",
       "province": "Đồng Tháp",
       "description": "Làng hoa Sa Đéc là điểm tham quan trong hành trình Đồng Tháp – Sa Đéc. Đất ngập nước, nghề trồng hoa và kiến trúc phố thị ven sông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/280-2e393daa2e85.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2184,7 +2184,7 @@
       "name": "Nhà cổ Huỳnh Thủy Lê",
       "province": "Đồng Tháp",
       "description": "Nhà cổ Huỳnh Thủy Lê là điểm tham quan trong hành trình Đồng Tháp – Sa Đéc. Đất ngập nước, nghề trồng hoa và kiến trúc phố thị ven sông. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/281-9fa8805aab0d.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2192,7 +2192,7 @@
       "name": "Rừng tràm Trà Sư",
       "province": "An Giang",
       "description": "Rừng tràm Trà Sư là điểm tham quan trong hành trình Châu Đốc – Trà Sư. Rừng ngập nước và không gian văn hóa vùng núi Sam. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/282-40e45f62d99b.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2200,7 +2200,7 @@
       "name": "Miếu Bà Chúa Xứ",
       "province": "An Giang",
       "description": "Miếu Bà Chúa Xứ là điểm tham quan trong hành trình Châu Đốc – Trà Sư. Rừng ngập nước và không gian văn hóa vùng núi Sam. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/283-3732d09cb374.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2208,7 +2208,7 @@
       "name": "Núi Sam",
       "province": "An Giang",
       "description": "Núi Sam là điểm tham quan trong hành trình Châu Đốc – Trà Sư. Rừng ngập nước và không gian văn hóa vùng núi Sam. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/284-d6036d15e6c1.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2216,7 +2216,7 @@
       "name": "Thạch Động",
       "province": "An Giang",
       "description": "Thạch Động là điểm tham quan trong hành trình Hà Tiên. Cảnh quan núi đá vôi, bờ biển và đô thị vùng biên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/285-be75232bbf16.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2224,7 +2224,7 @@
       "name": "Mũi Nai",
       "province": "An Giang",
       "description": "Mũi Nai là điểm tham quan trong hành trình Hà Tiên. Cảnh quan núi đá vôi, bờ biển và đô thị vùng biên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/286-da6e5926e2e5.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2232,7 +2232,7 @@
       "name": "Núi Đá Dựng",
       "province": "An Giang",
       "description": "Núi Đá Dựng là điểm tham quan trong hành trình Hà Tiên. Cảnh quan núi đá vôi, bờ biển và đô thị vùng biên. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/287-bc8485a1a066.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2240,7 +2240,7 @@
       "name": "Mũi Cà Mau",
       "province": "Cà Mau",
       "description": "Mũi Cà Mau là điểm tham quan trong hành trình Cà Mau – Đất Mũi. Cảnh quan bồi tụ ven biển và hệ sinh thái rừng ngập mặn. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/288-0b13875f32a7.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2248,7 +2248,7 @@
       "name": "Rừng ngập mặn Đất Mũi",
       "province": "Cà Mau",
       "description": "Rừng ngập mặn Đất Mũi là điểm tham quan trong hành trình Cà Mau – Đất Mũi. Cảnh quan bồi tụ ven biển và hệ sinh thái rừng ngập mặn. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/289-c605d6b773ac.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2256,7 +2256,7 @@
       "name": "Công viên Văn hóa Du lịch Mũi Cà Mau",
       "province": "Cà Mau",
       "description": "Công viên Văn hóa Du lịch Mũi Cà Mau là điểm tham quan trong hành trình Cà Mau – Đất Mũi. Cảnh quan bồi tụ ven biển và hệ sinh thái rừng ngập mặn. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/290-8da926941870.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2264,7 +2264,7 @@
       "name": "Nhà Công tử Bạc Liêu",
       "province": "Cà Mau",
       "description": "Nhà Công tử Bạc Liêu là điểm tham quan trong hành trình Bạc Liêu – Sóc Trăng. Kiến trúc Nam Bộ và văn hóa Khmer qua các công trình tiêu biểu. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/291-e9550c46c699.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2272,7 +2272,7 @@
       "name": "Chùa Dơi",
       "province": "Cần Thơ",
       "description": "Chùa Dơi là điểm tham quan trong hành trình Bạc Liêu – Sóc Trăng. Kiến trúc Nam Bộ và văn hóa Khmer qua các công trình tiêu biểu. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/292-b12d609d4747.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2280,7 +2280,7 @@
       "name": "Chùa Som Rong",
       "province": "Cần Thơ",
       "description": "Chùa Som Rong là điểm tham quan trong hành trình Bạc Liêu – Sóc Trăng. Kiến trúc Nam Bộ và văn hóa Khmer qua các công trình tiêu biểu. Khách nên tìm hiểu quy định và điều kiện mở cửa trước khi ghé thăm.",
-      "image_url": null,
+      "image_url": "/images/destinations/293-c98b52292e13.webp",
       "created_at": "2026-12-02 15:31:18"
     },
     {
@@ -2288,7 +2288,7 @@
       "name": "Ga Đà Lạt",
       "province": "Lâm Đồng",
       "description": "Công trình kiến trúc đường sắt cổ với mái nhà đặc trưng, mang dấu ấn lịch sử của quá trình hình thành và phát triển thành phố Đà Lạt.",
-      "image_url": null,
+      "image_url": "/images/destinations/296-b95632149ebd.webp",
       "created_at": "2026-12-02 15:45:58"
     },
     {
@@ -2296,7 +2296,7 @@
       "name": "Chợ Đà Lạt",
       "province": "Lâm Đồng",
       "description": "Khu chợ trung tâm tập trung nhiều sản phẩm nông nghiệp, đồ len, đặc sản và các món ăn đường phố. Buổi tối, khu vực quanh chợ trở thành điểm đến ẩm thực nhộn nhịp.",
-      "image_url": null,
+      "image_url": "/images/destinations/297-0b26a6ccc7d6.webp",
       "created_at": "2026-12-02 15:45:58"
     }
   ],
@@ -20879,7 +20879,7 @@
       "name": "Bánh căn",
       "province": "Lâm Đồng",
       "description": "Bánh nhỏ làm từ bột gạo, nướng trong khuôn đất, thường có nhân trứng và dùng cùng nước chấm, hành hoặc xíu mại.",
-      "image_url": null,
+      "image_url": "/images/specialties/275.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:45:58"
@@ -20890,7 +20890,7 @@
       "name": "Lẩu gà lá é",
       "province": "Lâm Đồng",
       "description": "Món lẩu với thịt gà, nấm, măng và lá é thơm, thích hợp thưởng thức trong tiết trời mát lạnh của Đà Lạt.",
-      "image_url": null,
+      "image_url": "/images/specialties/490-9456410ae8b0.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:45:58"
@@ -20901,7 +20901,7 @@
       "name": "Bánh tráng nướng",
       "province": "Lâm Đồng",
       "description": "Bánh tráng được nướng giòn với trứng, hành lá và các loại nhân tùy khẩu vị, là món ăn đường phố phổ biến.",
-      "image_url": null,
+      "image_url": "/images/specialties/491-784283edfad1.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:45:58"
@@ -20912,7 +20912,7 @@
       "name": "Dâu tây Đà Lạt",
       "province": "Lâm Đồng",
       "description": "Trái cây đặc trưng của vùng cao nguyên, có thể thưởng thức tươi hoặc chế biến thành mứt và các sản phẩm làm quà.",
-      "image_url": null,
+      "image_url": "/images/specialties/492-591fb1ebe91a.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:45:58"
@@ -20923,7 +20923,7 @@
       "name": "Cà phê cao nguyên",
       "province": "Lâm Đồng",
       "description": "Thức uống mang hương vị đặc trưng của vùng trồng cà phê Lâm Đồng, phù hợp để thưởng thức trong không gian yên bình của thành phố.",
-      "image_url": null,
+      "image_url": "/images/specialties/493-24dbc1af90c4.webp",
       "category": "drink",
       "sort_order": 5,
       "created_at": "2026-12-02 15:45:58"
@@ -20934,7 +20934,7 @@
       "name": "Sữa đậu nành nóng",
       "province": "Lâm Đồng",
       "description": "Thức uống quen thuộc tại các hàng quán Đà Lạt, thường được dùng nóng cùng bánh ngọt vào buổi tối.",
-      "image_url": null,
+      "image_url": "/images/specialties/494-fa24a22a719f.webp",
       "category": "drink",
       "sort_order": 6,
       "created_at": "2026-12-02 15:45:58"
@@ -20945,7 +20945,7 @@
       "name": "Gỏi cá trích",
       "province": "An Giang",
       "description": "Món ăn đặc trưng của Phú Quốc với cá trích, dừa nạo, rau thơm và nước chấm. Hương vị kết hợp vị béo của dừa, vị chua nhẹ và vị đặc trưng của cá biển. Khách cần lưu ý đây thường là món cá sống và có thể lựa chọn món nấu chín thay thế.",
-      "image_url": null,
+      "image_url": "/images/specialties/247.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -20956,7 +20956,7 @@
       "name": "Bún quậy",
       "province": "An Giang",
       "description": "Bún quậy nổi bật với sợi bún tươi, chả cá, chả tôm và nước dùng nóng. Một nét thú vị là thực khách có thể pha nước chấm theo khẩu vị riêng, tạo sự cân bằng giữa vị mặn, chua và cay.",
-      "image_url": null,
+      "image_url": "/images/specialties/248.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -20967,7 +20967,7 @@
       "name": "Hồ tiêu Phú Quốc",
       "province": "An Giang",
       "description": "Hồ tiêu là sản phẩm nông nghiệp nổi tiếng của Phú Quốc, được sử dụng làm gia vị và quà đặc sản. Khách có thể lựa chọn tiêu nguyên hạt hoặc sản phẩm đóng gói, đồng thời kiểm tra nguồn gốc và nhãn hàng.",
-      "image_url": null,
+      "image_url": "/images/specialties/249-da80656b12f4.webp",
       "category": "souvenir",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -20978,7 +20978,7 @@
       "name": "Nước mắm Phú Quốc",
       "province": "An Giang",
       "description": "Nước mắm Phú Quốc gắn với nghề chế biến cá biển truyền thống. Sản phẩm thường được làm từ cá cơm và muối qua quá trình ủ chượp. Khi mua làm quà, khách nên kiểm tra nguồn gốc, hạn sử dụng và quy định vận chuyển chất lỏng.",
-      "image_url": null,
+      "image_url": "/images/specialties/250-de49012b8252.webp",
       "category": "souvenir",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -20989,7 +20989,7 @@
       "name": "Mì Quảng",
       "province": "Đà Nẵng",
       "description": "Mì Quảng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Nẵng – Hội An. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/251.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21000,7 +21000,7 @@
       "name": "Cao lầu",
       "province": "Đà Nẵng",
       "description": "Cao lầu là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Nẵng – Hội An. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/252.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21011,7 +21011,7 @@
       "name": "Cơm gà Hội An",
       "province": "Đà Nẵng",
       "description": "Cơm gà Hội An là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Nẵng – Hội An. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/253.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21022,7 +21022,7 @@
       "name": "Bánh tráng cuốn thịt heo",
       "province": "Đà Nẵng",
       "description": "Bánh tráng cuốn thịt heo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Nẵng – Hội An. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/254.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21033,7 +21033,7 @@
       "name": "Bún cá",
       "province": "Khánh Hòa",
       "description": "Bún cá là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Nha Trang – Biển xanh. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/255.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21044,7 +21044,7 @@
       "name": "Nem nướng",
       "province": "Khánh Hòa",
       "description": "Nem nướng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Nha Trang – Biển xanh. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/256.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21055,7 +21055,7 @@
       "name": "Bánh căn",
       "province": "Khánh Hòa",
       "description": "Bánh căn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Nha Trang – Biển xanh. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/257.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21066,7 +21066,7 @@
       "name": "Yến sào",
       "province": "Khánh Hòa",
       "description": "Yến sào là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Nha Trang – Biển xanh. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/258.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21077,7 +21077,7 @@
       "name": "Phở Hà Nội",
       "province": "Hà Nội;Quảng Ninh",
       "description": "Phở Hà Nội là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Hạ Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/259.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21088,7 +21088,7 @@
       "name": "Bún chả",
       "province": "Hà Nội;Quảng Ninh",
       "description": "Bún chả là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Hạ Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/260.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21099,7 +21099,7 @@
       "name": "Chả mực Hạ Long",
       "province": "Hà Nội;Quảng Ninh",
       "description": "Chả mực Hạ Long là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Hạ Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/261.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21110,7 +21110,7 @@
       "name": "Bánh cuốn",
       "province": "Hà Nội;Quảng Ninh",
       "description": "Bánh cuốn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Hạ Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/262.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21121,7 +21121,7 @@
       "name": "Phở Hà Nội",
       "province": "Hà Nội;Lào Cai",
       "description": "Phở Hà Nội là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Sa Pa. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/263.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21132,7 +21132,7 @@
       "name": "Cá hồi Sa Pa",
       "province": "Hà Nội;Lào Cai",
       "description": "Cá hồi Sa Pa là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Sa Pa. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/264.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21143,7 +21143,7 @@
       "name": "Cơm lam",
       "province": "Hà Nội;Lào Cai",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Sa Pa. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/265.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21154,7 +21154,7 @@
       "name": "Chè Shan tuyết",
       "province": "Hà Nội;Lào Cai",
       "description": "Chè Shan tuyết là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Sa Pa. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/266.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21165,7 +21165,7 @@
       "name": "Bún bò Huế",
       "province": "Huế;Đà Nẵng",
       "description": "Bún bò Huế là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Huế – Đà Nẵng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/267.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21176,7 +21176,7 @@
       "name": "Bánh bèo",
       "province": "Huế;Đà Nẵng",
       "description": "Bánh bèo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Huế – Đà Nẵng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/268.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21187,7 +21187,7 @@
       "name": "Mì Quảng",
       "province": "Huế;Đà Nẵng",
       "description": "Mì Quảng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Huế – Đà Nẵng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/269.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21198,7 +21198,7 @@
       "name": "Chè Huế",
       "province": "Huế;Đà Nẵng",
       "description": "Chè Huế là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Huế – Đà Nẵng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/270.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21209,7 +21209,7 @@
       "name": "Bánh xèo tôm nhảy",
       "province": "Gia Lai;Khánh Hòa",
       "description": "Bánh xèo tôm nhảy là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quy Nhơn – Nha Trang. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/271.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21220,7 +21220,7 @@
       "name": "Bún chả cá",
       "province": "Gia Lai;Khánh Hòa",
       "description": "Bún chả cá là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quy Nhơn – Nha Trang. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/272.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21231,7 +21231,7 @@
       "name": "Nem nướng",
       "province": "Gia Lai;Khánh Hòa",
       "description": "Nem nướng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quy Nhơn – Nha Trang. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/273.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21242,7 +21242,7 @@
       "name": "Bánh ít lá gai",
       "province": "Gia Lai;Khánh Hòa",
       "description": "Bánh ít lá gai là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quy Nhơn – Nha Trang. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/274.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21253,7 +21253,7 @@
       "name": "Bánh căn",
       "province": "Lâm Đồng",
       "description": "Bánh căn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mũi Né – Đà Lạt. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/275.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21264,7 +21264,7 @@
       "name": "Bánh quai vạc",
       "province": "Lâm Đồng",
       "description": "Bánh quai vạc là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mũi Né – Đà Lạt. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/276.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21275,7 +21275,7 @@
       "name": "Dâu tây",
       "province": "Lâm Đồng",
       "description": "Dâu tây là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mũi Né – Đà Lạt. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/277.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21286,7 +21286,7 @@
       "name": "Cà phê",
       "province": "Lâm Đồng",
       "description": "Cà phê là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mũi Né – Đà Lạt. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/278-dc25f45c64a8.webp",
       "category": "drink",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21297,7 +21297,7 @@
       "name": "Hủ tiếu",
       "province": "Cần Thơ;An Giang",
       "description": "Hủ tiếu là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cần Thơ – Phú Quốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/279.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21308,7 +21308,7 @@
       "name": "Bánh xèo",
       "province": "Cần Thơ;An Giang",
       "description": "Bánh xèo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cần Thơ – Phú Quốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/280.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21319,7 +21319,7 @@
       "name": "Bún quậy",
       "province": "Cần Thơ;An Giang",
       "description": "Bún quậy là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cần Thơ – Phú Quốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/281.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21330,7 +21330,7 @@
       "name": "Hồ tiêu",
       "province": "Cần Thơ;An Giang",
       "description": "Hồ tiêu là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cần Thơ – Phú Quốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/282-aa91b6a29a58.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21341,7 +21341,7 @@
       "name": "Bánh mì xíu mại",
       "province": "Lâm Đồng",
       "description": "Bánh mì xíu mại là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Khám phá Đà Lạt. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/283.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21352,7 +21352,7 @@
       "name": "Bánh căn",
       "province": "Lâm Đồng",
       "description": "Bánh căn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Khám phá Đà Lạt. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/275.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21363,7 +21363,7 @@
       "name": "Atisô",
       "province": "Lâm Đồng",
       "description": "Atisô là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Khám phá Đà Lạt. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/284.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21374,7 +21374,7 @@
       "name": "Dâu tây",
       "province": "Lâm Đồng",
       "description": "Dâu tây là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Khám phá Đà Lạt. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/277.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21385,7 +21385,7 @@
       "name": "Phở",
       "province": "Hà Nội;Lào Cai;Quảng Ninh",
       "description": "Phở là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Sa Pa – Hạ Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/259.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21396,7 +21396,7 @@
       "name": "Cơm lam",
       "province": "Hà Nội;Lào Cai;Quảng Ninh",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Sa Pa – Hạ Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/265.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21407,7 +21407,7 @@
       "name": "Chả mực",
       "province": "Hà Nội;Lào Cai;Quảng Ninh",
       "description": "Chả mực là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Sa Pa – Hạ Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/261.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21418,7 +21418,7 @@
       "name": "Bún chả",
       "province": "Hà Nội;Lào Cai;Quảng Ninh",
       "description": "Bún chả là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Sa Pa – Hạ Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/260.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21429,7 +21429,7 @@
       "name": "Cơm cháy",
       "province": "Ninh Bình;Hà Nội",
       "description": "Cơm cháy là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Hà Nội. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/291-8a435142a9f0.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21440,7 +21440,7 @@
       "name": "Dê núi",
       "province": "Ninh Bình;Hà Nội",
       "description": "Dê núi là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Hà Nội. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/292-a84ced032009.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21451,7 +21451,7 @@
       "name": "Phở",
       "province": "Ninh Bình;Hà Nội",
       "description": "Phở là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Hà Nội. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/293-499f20722cc4.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21462,7 +21462,7 @@
       "name": "Bún chả",
       "province": "Ninh Bình;Hà Nội",
       "description": "Bún chả là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Hà Nội. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/294-300abe8cd138.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21473,7 +21473,7 @@
       "name": "Xôi nếp Tú Lệ",
       "province": "Lào Cai",
       "description": "Xôi nếp Tú Lệ là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mù Cang Chải – Tú Lệ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/295-07e773992f49.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21484,7 +21484,7 @@
       "name": "Cốm",
       "province": "Lào Cai",
       "description": "Cốm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mù Cang Chải – Tú Lệ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/296-b9cf1c4becdc.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21495,7 +21495,7 @@
       "name": "Cơm lam",
       "province": "Lào Cai",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mù Cang Chải – Tú Lệ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/297-197a9df410e9.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21506,7 +21506,7 @@
       "name": "Chè Shan tuyết",
       "province": "Lào Cai",
       "description": "Chè Shan tuyết là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mù Cang Chải – Tú Lệ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/298-93273e6345fa.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21517,7 +21517,7 @@
       "name": "Xôi nếp nương",
       "province": "Điện Biên",
       "description": "Xôi nếp nương là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Điện Biên – Mường Phăng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/299-6bc4c4118284.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21528,7 +21528,7 @@
       "name": "Pa pỉnh tộp",
       "province": "Điện Biên",
       "description": "Pa pỉnh tộp là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Điện Biên – Mường Phăng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/300-72d304892140.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21539,7 +21539,7 @@
       "name": "Chẩm chéo",
       "province": "Điện Biên",
       "description": "Chẩm chéo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Điện Biên – Mường Phăng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/301-51e81d7bbb3d.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21550,7 +21550,7 @@
       "name": "Mắc khén",
       "province": "Điện Biên",
       "description": "Mắc khén là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Điện Biên – Mường Phăng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/302-8ceb17ad900b.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21561,7 +21561,7 @@
       "name": "Bê chao",
       "province": "Sơn La",
       "description": "Bê chao là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Sơn La – Mộc Châu. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/303-fd47316325c9.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21572,7 +21572,7 @@
       "name": "Sữa Mộc Châu",
       "province": "Sơn La",
       "description": "Sữa Mộc Châu là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Sơn La – Mộc Châu. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/304-c5d77d2b67eb.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21583,7 +21583,7 @@
       "name": "Cá suối",
       "province": "Sơn La",
       "description": "Cá suối là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Sơn La – Mộc Châu. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/305-946ad30406a8.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21594,7 +21594,7 @@
       "name": "Chè",
       "province": "Sơn La",
       "description": "Chè là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Sơn La – Mộc Châu. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/306-acddabfe8de4.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21605,7 +21605,7 @@
       "name": "Cơm lam",
       "province": "Phú Thọ;Thanh Hóa",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mai Châu – Pù Luông. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/307-f2505960205c.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21616,7 +21616,7 @@
       "name": "Xôi nếp",
       "province": "Phú Thọ;Thanh Hóa",
       "description": "Xôi nếp là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mai Châu – Pù Luông. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/308-84bdf921646f.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21627,7 +21627,7 @@
       "name": "Gà đồi",
       "province": "Phú Thọ;Thanh Hóa",
       "description": "Gà đồi là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mai Châu – Pù Luông. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/309-2cec5f12b6a4.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21638,7 +21638,7 @@
       "name": "Măng rừng",
       "province": "Phú Thọ;Thanh Hóa",
       "description": "Măng rừng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mai Châu – Pù Luông. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/310-a97da6fc2a09.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21649,7 +21649,7 @@
       "name": "Xôi tím",
       "province": "Lai Châu",
       "description": "Xôi tím là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lai Châu – Sìn Hồ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/311-6d99ec5ff685.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21660,7 +21660,7 @@
       "name": "Cơm lam",
       "province": "Lai Châu",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lai Châu – Sìn Hồ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/312-ee03783a8c37.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21671,7 +21671,7 @@
       "name": "Cá suối",
       "province": "Lai Châu",
       "description": "Cá suối là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lai Châu – Sìn Hồ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/313-946ad30406a8.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21682,7 +21682,7 @@
       "name": "Chè",
       "province": "Lai Châu",
       "description": "Chè là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lai Châu – Sìn Hồ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/314-150a4764a68a.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21693,7 +21693,7 @@
       "name": "Bánh tam giác mạch",
       "province": "Tuyên Quang",
       "description": "Bánh tam giác mạch là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Giang – Đồng Văn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/315-cca355a825c2.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21704,7 +21704,7 @@
       "name": "Thắng dền",
       "province": "Tuyên Quang",
       "description": "Thắng dền là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Giang – Đồng Văn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/316-cfb59e5e73c6.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21715,7 +21715,7 @@
       "name": "Mèn mén",
       "province": "Tuyên Quang",
       "description": "Mèn mén là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Giang – Đồng Văn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/317-78fdd57b3d63.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21726,7 +21726,7 @@
       "name": "Mật ong bạc hà",
       "province": "Tuyên Quang",
       "description": "Mật ong bạc hà là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Giang – Đồng Văn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/318-7159f8e4abbf.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21737,7 +21737,7 @@
       "name": "Bánh cuốn Cao Bằng",
       "province": "Cao Bằng",
       "description": "Bánh cuốn Cao Bằng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cao Bằng – Bản Giốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/319-76d5bc9bbfc5.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21748,7 +21748,7 @@
       "name": "Phở chua",
       "province": "Cao Bằng",
       "description": "Phở chua là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cao Bằng – Bản Giốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/320-f1dd30719f91.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21759,7 +21759,7 @@
       "name": "Hạt dẻ",
       "province": "Cao Bằng",
       "description": "Hạt dẻ là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cao Bằng – Bản Giốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/321-390eb74ea425.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21770,7 +21770,7 @@
       "name": "Bánh khảo",
       "province": "Cao Bằng",
       "description": "Bánh khảo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cao Bằng – Bản Giốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/322-a05261dfbcc9.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21781,7 +21781,7 @@
       "name": "Cá hồ",
       "province": "Thái Nguyên",
       "description": "Cá hồ là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hồ Ba Bể. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/323-573ad7807583.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21792,7 +21792,7 @@
       "name": "Xôi nếp",
       "province": "Thái Nguyên",
       "description": "Xôi nếp là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hồ Ba Bể. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/324-8cec2e385c67.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21803,7 +21803,7 @@
       "name": "Bánh ngải",
       "province": "Thái Nguyên",
       "description": "Bánh ngải là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hồ Ba Bể. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/325-7bc36f4732c2.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21814,7 +21814,7 @@
       "name": "Miến dong",
       "province": "Thái Nguyên",
       "description": "Miến dong là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hồ Ba Bể. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/326-5ec3145500c7.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21825,7 +21825,7 @@
       "name": "Vịt quay",
       "province": "Lạng Sơn",
       "description": "Vịt quay là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lạng Sơn – Mẫu Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/327-de811e8581cb.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21836,7 +21836,7 @@
       "name": "Khâu nhục",
       "province": "Lạng Sơn",
       "description": "Khâu nhục là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lạng Sơn – Mẫu Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/328-db4c46e6b894.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21847,7 +21847,7 @@
       "name": "Bánh áp chao",
       "province": "Lạng Sơn",
       "description": "Bánh áp chao là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lạng Sơn – Mẫu Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/329-e0412421c492.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21858,7 +21858,7 @@
       "name": "Na",
       "province": "Lạng Sơn",
       "description": "Na là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lạng Sơn – Mẫu Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/330-e14b2ff86166.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21869,7 +21869,7 @@
       "name": "Bánh gai",
       "province": "Tuyên Quang",
       "description": "Bánh gai là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Tuyên Quang – Tân Trào. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/331-74a07181fced.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21880,7 +21880,7 @@
       "name": "Cơm lam",
       "province": "Tuyên Quang",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Tuyên Quang – Tân Trào. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/332-df3001720d20.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21891,7 +21891,7 @@
       "name": "Chè",
       "province": "Tuyên Quang",
       "description": "Chè là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Tuyên Quang – Tân Trào. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/333-a64deaee58cf.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21902,7 +21902,7 @@
       "name": "Cam sành",
       "province": "Tuyên Quang",
       "description": "Cam sành là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Tuyên Quang – Tân Trào. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/334-d37b55e8e662.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21913,7 +21913,7 @@
       "name": "Chè Tân Cương",
       "province": "Thái Nguyên",
       "description": "Chè Tân Cương là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Thái Nguyên – Tân Cương. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/335-3a80a63a127d.webp",
       "category": "drink",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21924,7 +21924,7 @@
       "name": "Bánh chưng Bờ Đậu",
       "province": "Thái Nguyên",
       "description": "Bánh chưng Bờ Đậu là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Thái Nguyên – Tân Cương. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/336-69e98cab3070.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21935,7 +21935,7 @@
       "name": "Cơm lam",
       "province": "Thái Nguyên",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Thái Nguyên – Tân Cương. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/337-62b2741c9a31.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21946,7 +21946,7 @@
       "name": "Miến dong",
       "province": "Thái Nguyên",
       "description": "Miến dong là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Thái Nguyên – Tân Cương. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/326-5ec3145500c7.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -21957,7 +21957,7 @@
       "name": "Gà Tiên Yên",
       "province": "Quảng Ninh",
       "description": "Gà Tiên Yên là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bình Liêu – Tiên Yên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/339-0f647083bf2b.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -21968,7 +21968,7 @@
       "name": "Bánh gật gù",
       "province": "Quảng Ninh",
       "description": "Bánh gật gù là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bình Liêu – Tiên Yên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/340-06500fb1b436.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -21979,7 +21979,7 @@
       "name": "Miến dong",
       "province": "Quảng Ninh",
       "description": "Miến dong là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bình Liêu – Tiên Yên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/341-6e4119247f96.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -21990,7 +21990,7 @@
       "name": "Mật ong",
       "province": "Quảng Ninh",
       "description": "Mật ong là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bình Liêu – Tiên Yên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/342-8e9f0a856b5c.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22001,7 +22001,7 @@
       "name": "Phở",
       "province": "Hà Nội",
       "description": "Phở là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Di sản Thăng Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/343-3e212b7dbfa6.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22012,7 +22012,7 @@
       "name": "Bún chả",
       "province": "Hà Nội",
       "description": "Bún chả là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Di sản Thăng Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/344-03bcd9968a07.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22023,7 +22023,7 @@
       "name": "Bánh cuốn",
       "province": "Hà Nội",
       "description": "Bánh cuốn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Di sản Thăng Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/345-7688a36edefe.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22034,7 +22034,7 @@
       "name": "Cốm",
       "province": "Hà Nội",
       "description": "Cốm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Nội – Di sản Thăng Long. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/346-4436e33a39f8.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22045,7 +22045,7 @@
       "name": "Cơm cháy",
       "province": "Ninh Bình",
       "description": "Cơm cháy là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Bái Đính. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/347-2d37ce0ca402.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22056,7 +22056,7 @@
       "name": "Dê núi",
       "province": "Ninh Bình",
       "description": "Dê núi là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Bái Đính. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/348-035654fb6b97.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22067,7 +22067,7 @@
       "name": "Nem Yên Mạc",
       "province": "Ninh Bình",
       "description": "Nem Yên Mạc là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Bái Đính. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/349-dd689a86c549.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22078,7 +22078,7 @@
       "name": "Miến lươn",
       "province": "Ninh Bình",
       "description": "Miến lươn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Bái Đính. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/350-c46f1fdc21ac.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22089,7 +22089,7 @@
       "name": "Cơm cháy",
       "province": "Ninh Bình",
       "description": "Cơm cháy là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Tam Cốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/347-2d37ce0ca402.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22100,7 +22100,7 @@
       "name": "Dê núi",
       "province": "Ninh Bình",
       "description": "Dê núi là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Tam Cốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/348-035654fb6b97.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22111,7 +22111,7 @@
       "name": "Bún mọc",
       "province": "Ninh Bình",
       "description": "Bún mọc là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Tam Cốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/353-55cd906f23e8.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22122,7 +22122,7 @@
       "name": "Dứa Đồng Giao",
       "province": "Ninh Bình",
       "description": "Dứa Đồng Giao là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Ninh Bình – Tam Cốc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/354-792c71258c9c.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22133,7 +22133,7 @@
       "name": "Bánh đa cua",
       "province": "Hải Phòng",
       "description": "Bánh đa cua là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hải Phòng – Cát Bà. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/355-e48e8b74a462.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22144,7 +22144,7 @@
       "name": "Nem cua bể",
       "province": "Hải Phòng",
       "description": "Nem cua bể là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hải Phòng – Cát Bà. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/356-22b93eba0fee.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22155,7 +22155,7 @@
       "name": "Bánh mì cay",
       "province": "Hải Phòng",
       "description": "Bánh mì cay là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hải Phòng – Cát Bà. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/357-0d2e0d3af922.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22166,7 +22166,7 @@
       "name": "Hải sản",
       "province": "Hải Phòng",
       "description": "Hải sản là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hải Phòng – Cát Bà. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/358-8de228049f9e.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22177,7 +22177,7 @@
       "name": "Bánh tai",
       "province": "Phú Thọ",
       "description": "Bánh tai là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đền Hùng – Thanh Thủy. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/359-113d4bfb9690.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22188,7 +22188,7 @@
       "name": "Cọ ỏm",
       "province": "Phú Thọ",
       "description": "Cọ ỏm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đền Hùng – Thanh Thủy. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/360-bdd54086342c.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22199,7 +22199,7 @@
       "name": "Thịt chua",
       "province": "Phú Thọ",
       "description": "Thịt chua là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đền Hùng – Thanh Thủy. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/361-f98c24025450.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22210,7 +22210,7 @@
       "name": "Chè",
       "province": "Phú Thọ",
       "description": "Chè là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đền Hùng – Thanh Thủy. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/362-61f092f53ea7.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22221,7 +22221,7 @@
       "name": "Bánh phu thê",
       "province": "Bắc Ninh",
       "description": "Bánh phu thê là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bắc Ninh – Quan họ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/363-602f5c6fde03.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22232,7 +22232,7 @@
       "name": "Bánh tẻ",
       "province": "Bắc Ninh",
       "description": "Bánh tẻ là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bắc Ninh – Quan họ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/364-31a5ee8870f1.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22243,7 +22243,7 @@
       "name": "Nem Bùi",
       "province": "Bắc Ninh",
       "description": "Nem Bùi là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bắc Ninh – Quan họ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/365-994b831bb326.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22254,7 +22254,7 @@
       "name": "Bánh khúc",
       "province": "Bắc Ninh",
       "description": "Bánh khúc là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bắc Ninh – Quan họ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/366-16dfaf4069be.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22265,7 +22265,7 @@
       "name": "Nem chua",
       "province": "Thanh Hóa",
       "description": "Nem chua là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Thanh Hóa – Sầm Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/367-d415515a631c.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22276,7 +22276,7 @@
       "name": "Chả tôm",
       "province": "Thanh Hóa",
       "description": "Chả tôm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Thanh Hóa – Sầm Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/368-298259b80476.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22287,7 +22287,7 @@
       "name": "Bánh răng bừa",
       "province": "Thanh Hóa",
       "description": "Bánh răng bừa là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Thanh Hóa – Sầm Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/369-d33d355c67ec.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22298,7 +22298,7 @@
       "name": "Hải sản",
       "province": "Thanh Hóa",
       "description": "Hải sản là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Thanh Hóa – Sầm Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/370-9326666089cd.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22309,7 +22309,7 @@
       "name": "Cháo lươn",
       "province": "Nghệ An",
       "description": "Cháo lươn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Nghệ An – Cửa Lò. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/371-45702b305ada.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22320,7 +22320,7 @@
       "name": "Bánh mướt",
       "province": "Nghệ An",
       "description": "Bánh mướt là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Nghệ An – Cửa Lò. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/372-380349ba92a1.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22331,7 +22331,7 @@
       "name": "Nhút Thanh Chương",
       "province": "Nghệ An",
       "description": "Nhút Thanh Chương là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Nghệ An – Cửa Lò. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/373-cf2e9e550a15.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22342,7 +22342,7 @@
       "name": "Tương Nam Đàn",
       "province": "Nghệ An",
       "description": "Tương Nam Đàn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Nghệ An – Cửa Lò. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/374-2c58f1fdd384.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22353,7 +22353,7 @@
       "name": "Kẹo cu đơ",
       "province": "Hà Tĩnh",
       "description": "Kẹo cu đơ là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Tĩnh – Thiên Cầm. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/375-624ba2aaa66a.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22364,7 +22364,7 @@
       "name": "Bánh ram",
       "province": "Hà Tĩnh",
       "description": "Bánh ram là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Tĩnh – Thiên Cầm. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/376-8aeb5614bf94.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22375,7 +22375,7 @@
       "name": "Bưởi Phúc Trạch",
       "province": "Hà Tĩnh",
       "description": "Bưởi Phúc Trạch là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Tĩnh – Thiên Cầm. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/377-10f3ca3c48d9.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22386,7 +22386,7 @@
       "name": "Hải sản",
       "province": "Hà Tĩnh",
       "description": "Hải sản là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Tĩnh – Thiên Cầm. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/378-6cf57bbac137.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22397,7 +22397,7 @@
       "name": "Cháo canh",
       "province": "Quảng Trị",
       "description": "Cháo canh là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phong Nha – Kẻ Bàng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/379-de40bad10390.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22408,7 +22408,7 @@
       "name": "Bánh lọc",
       "province": "Quảng Trị",
       "description": "Bánh lọc là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phong Nha – Kẻ Bàng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/380-c9cfd722f34c.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22419,7 +22419,7 @@
       "name": "Bánh khoái",
       "province": "Quảng Trị",
       "description": "Bánh khoái là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phong Nha – Kẻ Bàng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/381-a40660227d42.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22430,7 +22430,7 @@
       "name": "Khoai deo",
       "province": "Quảng Trị",
       "description": "Khoai deo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phong Nha – Kẻ Bàng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/382-84056968d662.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22441,7 +22441,7 @@
       "name": "Bún hến",
       "province": "Quảng Trị",
       "description": "Bún hến là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quảng Trị – Di tích lịch sử. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/383-b11c0eb51016.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22452,7 +22452,7 @@
       "name": "Cháo bột",
       "province": "Quảng Trị",
       "description": "Cháo bột là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quảng Trị – Di tích lịch sử. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/384-8173179d6b23.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22463,7 +22463,7 @@
       "name": "Bánh ướt",
       "province": "Quảng Trị",
       "description": "Bánh ướt là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quảng Trị – Di tích lịch sử. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/385-208974028968.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22474,7 +22474,7 @@
       "name": "Tiêu Cùa",
       "province": "Quảng Trị",
       "description": "Tiêu Cùa là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quảng Trị – Di tích lịch sử. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/386-0416cad0c5b2.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22485,7 +22485,7 @@
       "name": "Bún bò Huế",
       "province": "Huế",
       "description": "Bún bò Huế là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Huế – Di sản cố đô. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/387-67e72f264dd4.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22496,7 +22496,7 @@
       "name": "Bánh bèo",
       "province": "Huế",
       "description": "Bánh bèo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Huế – Di sản cố đô. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/388-f99cb6315602.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22507,7 +22507,7 @@
       "name": "Bánh nậm",
       "province": "Huế",
       "description": "Bánh nậm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Huế – Di sản cố đô. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/389-2470570f9023.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22518,7 +22518,7 @@
       "name": "Chè Huế",
       "province": "Huế",
       "description": "Chè Huế là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Huế – Di sản cố đô. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/390-2dd79b9289e9.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22529,7 +22529,7 @@
       "name": "Mì Quảng",
       "province": "Đà Nẵng",
       "description": "Mì Quảng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Nẵng – Sơn Trà. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/251.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22540,7 +22540,7 @@
       "name": "Bún chả cá",
       "province": "Đà Nẵng",
       "description": "Bún chả cá là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Nẵng – Sơn Trà. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/392-cd4bd868c4f1.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22551,7 +22551,7 @@
       "name": "Bánh xèo",
       "province": "Đà Nẵng",
       "description": "Bánh xèo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Nẵng – Sơn Trà. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/393-e18ccdfed098.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22562,7 +22562,7 @@
       "name": "Bánh tráng cuốn thịt heo",
       "province": "Đà Nẵng",
       "description": "Bánh tráng cuốn thịt heo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Nẵng – Sơn Trà. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/254.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22573,7 +22573,7 @@
       "name": "Cao lầu",
       "province": "Đà Nẵng",
       "description": "Cao lầu là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hội An – Mỹ Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/252.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22584,7 +22584,7 @@
       "name": "Cơm gà",
       "province": "Đà Nẵng",
       "description": "Cơm gà là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hội An – Mỹ Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/396-5193becd562c.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22595,7 +22595,7 @@
       "name": "Bánh bao bánh vạc",
       "province": "Đà Nẵng",
       "description": "Bánh bao bánh vạc là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hội An – Mỹ Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/397-d1312d94684d.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22606,7 +22606,7 @@
       "name": "Mì Quảng",
       "province": "Đà Nẵng",
       "description": "Mì Quảng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hội An – Mỹ Sơn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/251.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22617,7 +22617,7 @@
       "name": "Gỏi tỏi",
       "province": "Quảng Ngãi",
       "description": "Gỏi tỏi là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lý Sơn – Đảo Bé. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/399-4037b0e9d136.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22628,7 +22628,7 @@
       "name": "Tỏi Lý Sơn",
       "province": "Quảng Ngãi",
       "description": "Tỏi Lý Sơn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lý Sơn – Đảo Bé. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/400-98a1bf9ee940.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22639,7 +22639,7 @@
       "name": "Bánh ít",
       "province": "Quảng Ngãi",
       "description": "Bánh ít là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lý Sơn – Đảo Bé. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/401-cbd07e6c5d6d.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22650,7 +22650,7 @@
       "name": "Hải sản",
       "province": "Quảng Ngãi",
       "description": "Hải sản là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Lý Sơn – Đảo Bé. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/402-78da3868669b.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22661,7 +22661,7 @@
       "name": "Bánh xèo tôm nhảy",
       "province": "Gia Lai",
       "description": "Bánh xèo tôm nhảy là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quy Nhơn – Eo Gió. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/403-b36488064935.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22672,7 +22672,7 @@
       "name": "Bún chả cá",
       "province": "Gia Lai",
       "description": "Bún chả cá là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quy Nhơn – Eo Gió. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/404-144d47790abf.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22683,7 +22683,7 @@
       "name": "Bánh ít lá gai",
       "province": "Gia Lai",
       "description": "Bánh ít lá gai là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quy Nhơn – Eo Gió. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/405-7c529b4770fb.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22694,7 +22694,7 @@
       "name": "Tré",
       "province": "Gia Lai",
       "description": "Tré là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Quy Nhơn – Eo Gió. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/406-21243c5dab07.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22705,7 +22705,7 @@
       "name": "Bánh hỏi",
       "province": "Đắk Lắk",
       "description": "Bánh hỏi là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phú Yên – Gành Đá Đĩa. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/407-dc6d878103ba.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22716,7 +22716,7 @@
       "name": "Bún cá",
       "province": "Đắk Lắk",
       "description": "Bún cá là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phú Yên – Gành Đá Đĩa. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/408-fb257a51b997.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22727,7 +22727,7 @@
       "name": "Bánh canh hẹ",
       "province": "Đắk Lắk",
       "description": "Bánh canh hẹ là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phú Yên – Gành Đá Đĩa. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/409-9d97c6489ee4.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22738,7 +22738,7 @@
       "name": "Cá ngừ",
       "province": "Đắk Lắk",
       "description": "Cá ngừ là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phú Yên – Gành Đá Đĩa. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/410-a47f89349dff.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22749,7 +22749,7 @@
       "name": "Bánh căn",
       "province": "Khánh Hòa",
       "description": "Bánh căn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Vĩnh Hy – Hang Rái. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/257.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22760,7 +22760,7 @@
       "name": "Nho",
       "province": "Khánh Hòa",
       "description": "Nho là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Vĩnh Hy – Hang Rái. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/412-d39938a9be6d.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22771,7 +22771,7 @@
       "name": "Táo",
       "province": "Khánh Hòa",
       "description": "Táo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Vĩnh Hy – Hang Rái. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/413-32140775ffb7.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22782,7 +22782,7 @@
       "name": "Hải sản",
       "province": "Khánh Hòa",
       "description": "Hải sản là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Vĩnh Hy – Hang Rái. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/414-71fbb6d6a12d.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22793,7 +22793,7 @@
       "name": "Bánh quai vạc",
       "province": "Lâm Đồng",
       "description": "Bánh quai vạc là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phan Thiết – Mũi Né. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/276.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22804,7 +22804,7 @@
       "name": "Bánh căn",
       "province": "Lâm Đồng",
       "description": "Bánh căn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phan Thiết – Mũi Né. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/275.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22815,7 +22815,7 @@
       "name": "Thanh long",
       "province": "Lâm Đồng",
       "description": "Thanh long là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phan Thiết – Mũi Né. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/417-45d8ec21cf89.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22826,7 +22826,7 @@
       "name": "Nước mắm",
       "province": "Lâm Đồng",
       "description": "Nước mắm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Phan Thiết – Mũi Né. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/418-2d0df857578f.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22837,7 +22837,7 @@
       "name": "Cà phê",
       "province": "Lâm Đồng",
       "description": "Cà phê là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Lạt – Nông trại. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/278-dc25f45c64a8.webp",
       "category": "drink",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22848,7 +22848,7 @@
       "name": "Trà",
       "province": "Lâm Đồng",
       "description": "Trà là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Lạt – Nông trại. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/420-2d0e75683689.webp",
       "category": "drink",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22859,7 +22859,7 @@
       "name": "Dâu tây",
       "province": "Lâm Đồng",
       "description": "Dâu tây là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Lạt – Nông trại. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/277.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22870,7 +22870,7 @@
       "name": "Atisô",
       "province": "Lâm Đồng",
       "description": "Atisô là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đà Lạt – Nông trại. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/284.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22881,7 +22881,7 @@
       "name": "Cà phê",
       "province": "Đắk Lắk",
       "description": "Cà phê là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Buôn Ma Thuột – Hồ Lắk. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/423-914935c77c84.webp",
       "category": "drink",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22892,7 +22892,7 @@
       "name": "Cơm lam",
       "province": "Đắk Lắk",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Buôn Ma Thuột – Hồ Lắk. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/424-4e207e9b6d1c.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22903,7 +22903,7 @@
       "name": "Gà nướng",
       "province": "Đắk Lắk",
       "description": "Gà nướng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Buôn Ma Thuột – Hồ Lắk. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/425-ee34ca047e80.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22914,7 +22914,7 @@
       "name": "Bún đỏ",
       "province": "Đắk Lắk",
       "description": "Bún đỏ là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Buôn Ma Thuột – Hồ Lắk. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/426-ac3c9335481a.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22925,7 +22925,7 @@
       "name": "Phở khô",
       "province": "Gia Lai",
       "description": "Phở khô là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Pleiku – Biển Hồ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/427-8d43230b51ca.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22936,7 +22936,7 @@
       "name": "Cà phê",
       "province": "Gia Lai",
       "description": "Cà phê là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Pleiku – Biển Hồ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/428-1e0b6561fd73.webp",
       "category": "drink",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22947,7 +22947,7 @@
       "name": "Cơm lam",
       "province": "Gia Lai",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Pleiku – Biển Hồ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/429-919673953d44.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -22958,7 +22958,7 @@
       "name": "Bò một nắng",
       "province": "Gia Lai",
       "description": "Bò một nắng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Pleiku – Biển Hồ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/430-61fb18d7a70d.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -22969,7 +22969,7 @@
       "name": "Cơm lam",
       "province": "Quảng Ngãi",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Kon Tum – Măng Đen. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/431-c3b3dcfb4374.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -22980,7 +22980,7 @@
       "name": "Gà nướng",
       "province": "Quảng Ngãi",
       "description": "Gà nướng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Kon Tum – Măng Đen. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/432-35920b84c1fa.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -22991,7 +22991,7 @@
       "name": "Cà phê",
       "province": "Quảng Ngãi",
       "description": "Cà phê là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Kon Tum – Măng Đen. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/433-2d508e470b86.webp",
       "category": "drink",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23002,7 +23002,7 @@
       "name": "Măng",
       "province": "Quảng Ngãi",
       "description": "Măng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Kon Tum – Măng Đen. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/434-858b45fd70c2.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23013,7 +23013,7 @@
       "name": "Cơm tấm",
       "province": "TP.HCM",
       "description": "Cơm tấm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi TP.HCM – Di sản đô thị. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/435-d7b1c5ab71cd.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23024,7 +23024,7 @@
       "name": "Hủ tiếu",
       "province": "TP.HCM",
       "description": "Hủ tiếu là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi TP.HCM – Di sản đô thị. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/279.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23035,7 +23035,7 @@
       "name": "Bánh mì",
       "province": "TP.HCM",
       "description": "Bánh mì là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi TP.HCM – Di sản đô thị. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/437-98d5f0b3ce13.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23046,7 +23046,7 @@
       "name": "Cà phê",
       "province": "TP.HCM",
       "description": "Cà phê là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi TP.HCM – Di sản đô thị. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/438-4c3ad2c367a1.webp",
       "category": "drink",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23057,7 +23057,7 @@
       "name": "Khoai mì",
       "province": "TP.HCM",
       "description": "Khoai mì là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Củ Chi – Cần Giờ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/439-ec8c8dd4bba4.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23068,7 +23068,7 @@
       "name": "Hải sản",
       "province": "TP.HCM",
       "description": "Hải sản là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Củ Chi – Cần Giờ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/440-5989bf594377.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23079,7 +23079,7 @@
       "name": "Bánh xèo",
       "province": "TP.HCM",
       "description": "Bánh xèo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Củ Chi – Cần Giờ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/441-5b843d9d7e3f.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23090,7 +23090,7 @@
       "name": "Xoài",
       "province": "TP.HCM",
       "description": "Xoài là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Củ Chi – Cần Giờ. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/442-94cf71491830.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23101,7 +23101,7 @@
       "name": "Bánh tráng",
       "province": "Tây Ninh",
       "description": "Bánh tráng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Tây Ninh – Núi Bà Đen. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/443-5682c119054c.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23112,7 +23112,7 @@
       "name": "Muối tôm",
       "province": "Tây Ninh",
       "description": "Muối tôm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Tây Ninh – Núi Bà Đen. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/444-0888225070b4.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23123,7 +23123,7 @@
       "name": "Bánh canh Trảng Bàng",
       "province": "Tây Ninh",
       "description": "Bánh canh Trảng Bàng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Tây Ninh – Núi Bà Đen. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/445-6e9d139ab95a.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23134,7 +23134,7 @@
       "name": "Mãng cầu",
       "province": "Tây Ninh",
       "description": "Mãng cầu là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Tây Ninh – Núi Bà Đen. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/446-a9d829544f94.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23145,7 +23145,7 @@
       "name": "Bánh khọt",
       "province": "TP.HCM",
       "description": "Bánh khọt là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Vũng Tàu – Long Hải. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/447-f818ae57be85.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23156,7 +23156,7 @@
       "name": "Lẩu cá đuối",
       "province": "TP.HCM",
       "description": "Lẩu cá đuối là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Vũng Tàu – Long Hải. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/448-cb5613bd7030.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23167,7 +23167,7 @@
       "name": "Bánh bông lan trứng muối",
       "province": "TP.HCM",
       "description": "Bánh bông lan trứng muối là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Vũng Tàu – Long Hải. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/449-4c384c920a85.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23178,7 +23178,7 @@
       "name": "Hải sản",
       "province": "TP.HCM",
       "description": "Hải sản là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Vũng Tàu – Long Hải. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/440-5989bf594377.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23189,7 +23189,7 @@
       "name": "Trái cây",
       "province": "Đồng Nai",
       "description": "Trái cây là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đồng Nai – Cát Tiên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/451-b12256af3a4d.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23200,7 +23200,7 @@
       "name": "Cơm lam",
       "province": "Đồng Nai",
       "description": "Cơm lam là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đồng Nai – Cát Tiên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/452-f3751f571203.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23211,7 +23211,7 @@
       "name": "Gà nướng",
       "province": "Đồng Nai",
       "description": "Gà nướng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đồng Nai – Cát Tiên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/453-9ac6f03f2dc5.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23222,7 +23222,7 @@
       "name": "Hạt điều",
       "province": "Đồng Nai",
       "description": "Hạt điều là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đồng Nai – Cát Tiên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/454-57c8b5c6fe5b.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23233,7 +23233,7 @@
       "name": "Hủ tiếu Mỹ Tho",
       "province": "Đồng Tháp;Vĩnh Long",
       "description": "Hủ tiếu Mỹ Tho là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mỹ Tho – Bến Tre. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/455-a8e1f802d494.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23244,7 +23244,7 @@
       "name": "Kẹo dừa",
       "province": "Đồng Tháp;Vĩnh Long",
       "description": "Kẹo dừa là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mỹ Tho – Bến Tre. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/456-f16c84f9ac17.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23255,7 +23255,7 @@
       "name": "Bánh xèo",
       "province": "Đồng Tháp;Vĩnh Long",
       "description": "Bánh xèo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mỹ Tho – Bến Tre. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/457-b03f3768ceec.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23266,7 +23266,7 @@
       "name": "Nước dừa",
       "province": "Đồng Tháp;Vĩnh Long",
       "description": "Nước dừa là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Mỹ Tho – Bến Tre. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/458-0bd9c7296de7.webp",
       "category": "drink",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23277,7 +23277,7 @@
       "name": "Bánh cống",
       "province": "Cần Thơ",
       "description": "Bánh cống là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cần Thơ – Miệt vườn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/459-604d73529c34.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23288,7 +23288,7 @@
       "name": "Hủ tiếu",
       "province": "Cần Thơ",
       "description": "Hủ tiếu là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cần Thơ – Miệt vườn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/460-bb358563d4fb.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23299,7 +23299,7 @@
       "name": "Bánh xèo",
       "province": "Cần Thơ",
       "description": "Bánh xèo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cần Thơ – Miệt vườn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/461-520717ecb99e.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23310,7 +23310,7 @@
       "name": "Trái cây",
       "province": "Cần Thơ",
       "description": "Trái cây là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cần Thơ – Miệt vườn. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/462-2670cac1d823.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23321,7 +23321,7 @@
       "name": "Hủ tiếu Sa Đéc",
       "province": "Đồng Tháp",
       "description": "Hủ tiếu Sa Đéc là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đồng Tháp – Sa Đéc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/463-9b3c82440e7b.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23332,7 +23332,7 @@
       "name": "Nem Lai Vung",
       "province": "Đồng Tháp",
       "description": "Nem Lai Vung là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đồng Tháp – Sa Đéc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/464-a9c36a064dbd.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23343,7 +23343,7 @@
       "name": "Sen",
       "province": "Đồng Tháp",
       "description": "Sen là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đồng Tháp – Sa Đéc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/465-cbdba3e388a5.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23354,7 +23354,7 @@
       "name": "Bánh phồng tôm",
       "province": "Đồng Tháp",
       "description": "Bánh phồng tôm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Đồng Tháp – Sa Đéc. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/466-9e25be23d6b4.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23365,7 +23365,7 @@
       "name": "Bún cá",
       "province": "An Giang",
       "description": "Bún cá là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Châu Đốc – Trà Sư. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/467-4873d2607305.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23376,7 +23376,7 @@
       "name": "Bánh bò thốt nốt",
       "province": "An Giang",
       "description": "Bánh bò thốt nốt là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Châu Đốc – Trà Sư. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/468-c52041e73513.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23387,7 +23387,7 @@
       "name": "Đường thốt nốt",
       "province": "An Giang",
       "description": "Đường thốt nốt là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Châu Đốc – Trà Sư. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/469-1e70bfec835f.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23398,7 +23398,7 @@
       "name": "Mắm",
       "province": "An Giang",
       "description": "Mắm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Châu Đốc – Trà Sư. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/470-16dcd85923b6.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23409,7 +23409,7 @@
       "name": "Bún kèn",
       "province": "An Giang",
       "description": "Bún kèn là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Tiên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/471-482955703d63.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23420,7 +23420,7 @@
       "name": "Bánh canh",
       "province": "An Giang",
       "description": "Bánh canh là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Tiên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/472-776ae1058ace.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23431,7 +23431,7 @@
       "name": "Hải sản",
       "province": "An Giang",
       "description": "Hải sản là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Tiên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/473-7dee17124e34.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23442,7 +23442,7 @@
       "name": "Tiêu",
       "province": "An Giang",
       "description": "Tiêu là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Hà Tiên. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/474-753aaf43ba3f.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23453,7 +23453,7 @@
       "name": "Cua Cà Mau",
       "province": "Cà Mau",
       "description": "Cua Cà Mau là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cà Mau – Đất Mũi. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/475-438c2ef251c5.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23464,7 +23464,7 @@
       "name": "Bánh tằm",
       "province": "Cà Mau",
       "description": "Bánh tằm là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cà Mau – Đất Mũi. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/476-26da5e9fef97.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23475,7 +23475,7 @@
       "name": "Tôm khô",
       "province": "Cà Mau",
       "description": "Tôm khô là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cà Mau – Đất Mũi. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/477-87e2fa2d9753.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23486,7 +23486,7 @@
       "name": "Mật ong",
       "province": "Cà Mau",
       "description": "Mật ong là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Cà Mau – Đất Mũi. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/478-53124fed6f9e.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"
@@ -23497,7 +23497,7 @@
       "name": "Bún nước lèo",
       "province": "Cà Mau;Cần Thơ",
       "description": "Bún nước lèo là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bạc Liêu – Sóc Trăng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/479-806b510408fa.webp",
       "category": "food",
       "sort_order": 1,
       "created_at": "2026-12-02 15:31:18"
@@ -23508,7 +23508,7 @@
       "name": "Bánh pía",
       "province": "Cà Mau;Cần Thơ",
       "description": "Bánh pía là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bạc Liêu – Sóc Trăng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/480-545cfe743ffb.webp",
       "category": "food",
       "sort_order": 2,
       "created_at": "2026-12-02 15:31:18"
@@ -23519,7 +23519,7 @@
       "name": "Bánh củ cải",
       "province": "Cà Mau;Cần Thơ",
       "description": "Bánh củ cải là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bạc Liêu – Sóc Trăng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/481-5a1cf9b17cb2.webp",
       "category": "food",
       "sort_order": 3,
       "created_at": "2026-12-02 15:31:18"
@@ -23530,7 +23530,7 @@
       "name": "Bánh cóng",
       "province": "Cà Mau;Cần Thơ",
       "description": "Bánh cóng là gợi ý ẩm thực hoặc sản phẩm địa phương trong chuyến đi Bạc Liêu – Sóc Trăng. Thành phần và nguồn gốc cần được xác nhận tại cơ sở phục vụ.",
-      "image_url": null,
+      "image_url": "/images/specialties/482-b207ee1869c3.webp",
       "category": "food",
       "sort_order": 4,
       "created_at": "2026-12-02 15:31:18"

@@ -1,4 +1,3 @@
-
 from datetime import date, datetime
 from decimal import Decimal
 
@@ -129,7 +128,19 @@ class PassengerResponse(BaseModel):
 
 
 # Thông tin tổng quan đơn đặt Tour
+class BookingTourSummary(BaseModel):
+    id: int
+    title: str
+    image_url: str | None = None
+    duration_days: int
+    duration_nights: int
+    departure_date: date
+    return_date: date
+    status: str
+
+
 class BookingListResponse(BaseModel):
+    tour: BookingTourSummary | None = None
 
     id: int
     user_id: int

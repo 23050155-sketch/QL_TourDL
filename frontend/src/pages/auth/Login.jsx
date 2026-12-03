@@ -1,3 +1,4 @@
+import AuthLayout from "./AuthLayout";
 import { useState } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { toast } from "sonner";
@@ -67,7 +68,8 @@ function Login() {
   };
 
   return (
-    <main className="auth-page">
+    <AuthLayout mode="login">
+      <main className="auth-page">
       <h2>Đăng nhập</h2>
 
       <form onSubmit={handleSubmit}>
@@ -102,6 +104,7 @@ function Login() {
         Chưa có tài khoản? <Link to="/register">Đăng ký</Link>
       </p>
     </main>
+    </AuthLayout>
   );
 }
 

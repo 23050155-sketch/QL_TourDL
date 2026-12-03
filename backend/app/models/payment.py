@@ -1,4 +1,3 @@
-
 from sqlalchemy.dialects.mysql import BIGINT
 
 from sqlalchemy import (
@@ -13,6 +12,7 @@ from sqlalchemy import (
 )
 
 from app.database import Base
+from sqlalchemy.orm import relationship
 
 
 class Payment(Base):
@@ -29,6 +29,12 @@ class Payment(Base):
         ForeignKey("bookings.id"),
         nullable=False,
     )
+
+    booking = relationship("Booking")
+
+    @property
+    def tour(self):
+        return self.booking.tour if self.booking else None
 
     amount = Column(
         Numeric(12, 2),

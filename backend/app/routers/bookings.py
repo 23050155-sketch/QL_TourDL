@@ -1,4 +1,3 @@
-
 from datetime import date
 from decimal import Decimal
 
@@ -173,6 +172,7 @@ def get_my_bookings(
 ):
     return (
         db.query(Booking)
+        .options(selectinload(Booking.schedule).selectinload(TourSchedule.tour))
         .filter(Booking.user_id == current_user.id)
         .order_by(Booking.id.desc())
         .all()
@@ -557,4 +557,3 @@ def get_booking_guides(
 
     # 4. Trả về thông tin liên hệ
     return guides
-

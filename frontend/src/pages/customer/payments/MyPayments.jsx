@@ -1,3 +1,4 @@
+import BookingTourPreview from "@/components/customer/BookingTourPreview";
 import { useCallback } from "react";
 import { Link } from "react-router-dom";
 
@@ -66,6 +67,7 @@ export default function MyPayments() {
                 </span>
               </div>
 
+              <BookingTourPreview tour={payment.tour} />
               <p>Đơn đặt tour: #{payment.booking_id}</p>
               <p>Phương thức: {methods[payment.payment_method] || payment.payment_method}</p>
               <p>Ngày tạo: {formatDate(payment.created_at)}</p>
