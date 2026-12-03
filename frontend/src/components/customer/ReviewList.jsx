@@ -40,7 +40,9 @@ export default function ReviewList({ reviews = [], summary }) {
           {reviews.map((review) => (
             <article key={review.id} className="rounded-xl border border-solid border-slate-200 p-4">
               <div className="flex flex-wrap justify-between gap-2">
-                <strong>Khách du lịch</strong>
+                <strong>
+                  {review.reviewer_name || "Khách du lịch"}
+                </strong>
                 <span className="text-sm text-slate-500">{formatDate(review.created_at)}</span>
               </div>
 

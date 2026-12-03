@@ -3,6 +3,9 @@ import CrudPage from "@/components/admin/CrudPage";
 import StatusBadge from "@/components/admin/StatusBadge";
 import tourService from "@/services/tourService";
 import { formatCurrency } from "@/utils/formatters";
+import { Link } from "react-router-dom";
+import { ClipboardList } from "lucide-react";
+
 
 const fields = [
   {
@@ -84,6 +87,16 @@ export default function TourManagement() {
       searchKeys={["id", "title", "description"]}
       statuses={["active", "inactive"]}
       validate={validate}
+      extraActions={row => (
+        <Link
+          to={`/admin/tours/${row.id}/content`}
+          title="Quản lý nội dung tour"
+          aria-label={`Quản lý nội dung tour ${row.id}`}
+          className="inline-flex items-center justify-center rounded-lg bg-green-100 p-2 text-green-700 transition-colors hover:bg-green-200"
+        >
+          <ClipboardList size={16} />
+        </Link>
+      )}
     />
   );
 }

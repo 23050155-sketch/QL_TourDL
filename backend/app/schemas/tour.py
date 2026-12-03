@@ -138,6 +138,64 @@ class TourCreate(TourBase):
 class TourUpdate(TourBase):
 
     status: Literal["active", "inactive"]
+    
+
+# Dữ liệu đầu vào khi ADMIN cập nhật thông tin hành trình
+class TourRouteUpdate(BaseModel):
+
+    departure_location: str | None = Field(
+        default=None,
+        max_length=150
+    )
+
+    pickup_point: str | None = Field(
+        default=None,
+        max_length=255
+    )
+
+    return_location: str | None = Field(
+        default=None,
+        max_length=150
+    )
+
+    transportation: str | None = Field(
+        default=None,
+        max_length=150
+    )
+
+    route_summary: str | None = Field(
+        default=None,
+        max_length=500
+    )
+
+    accommodation: str | None = Field(
+        default=None,
+        max_length=500
+    )
+
+    model_config = ConfigDict(extra="forbid")
+
+    # Chuẩn hóa thông tin hành trình
+    @field_validator(
+        "departure_location",
+        "pickup_point",
+        "return_location",
+        "transportation",
+        "route_summary",
+        "accommodation",
+        mode="before"
+    )
+    @classmethod
+    def normalize_route_information(cls, value):
+        if value is None:
+            return None
+
+        if not isinstance(value, str):
+            raise ValueError(
+                "Route information must be a string"
+            )
+
+        return normalize_single_line(value) or None
 
 
 # Dữ liệu Tour trả về cho Frontend

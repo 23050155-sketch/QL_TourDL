@@ -14,6 +14,7 @@ from app.models.review import Review
 from app.schemas.tour import (
     TourCreate,
     TourUpdate,
+    TourRouteUpdate,
     TourResponse,
     TourSearchItem,
     TourSearchResponse
@@ -76,6 +77,30 @@ def get_all_tours(
     admin: User = Depends(require_admin)
 ):
     return db.query(Tour).order_by(Tour.id.desc()).all()
+
+
+
+
+# ADMIN lấy thông tin chi tiết của một tour
+@router.get(
+    "/admin/{tour_id}",
+    response_model=TourResponse
+)
+def get_admin_tour_detail(
+    tour_id: int,
+    db: Session = Depends(get_db),
+    admin: User = Depends(require_admin)
+):
+    tour = db.get(Tour, tour_id)
+
+    if not tour:
+        raise HTTPException(
+            status_code=404,
+            detail="Không tìm thấy tour"
+        )
+
+    return tour
+
 
 
 
@@ -395,6 +420,51 @@ def update_tour(
     db.commit()
     db.refresh(tour)
 
+    return tour
+
+
+# ADMIN cập nhật riêng thông tin hành trình của tour
+@router.patch(
+    "/{tour_id}/route",
+    response_model=TourResponse
+)
+def update_tour_route(
+    tour_id: int,
+    data: TourRouteUpdate,
+    db: Session = Depends(get_db),
+    admin: User = Depends(require_admin)
+):
+    # 1. Tìm kiếm và khóa bản ghi tour
+    tour = (
+        db.query(Tour)
+        .filter(Tour.id == tour_id)
+        .with_for_update()
+        .first()
+    )
+
+    # 2. Kiểm tra tour có tồn tại không
+    if not tour:
+        raise HTTPException(
+            status_code=404,
+            detail="Không tìm thấy tour"
+        )
+
+    # 3. Chỉ lấy các trường được gửi lên
+    update_data = data.model_dump(
+        exclude_unset=True
+    )
+
+    # 4. Cập nhật thông tin hành trình
+    for field, value in update_data.items():
+        setattr(tour, field, value)
+
+    # 5. Lưu thay đổi vào cơ sở dữ liệu
+    db.commit()
+
+    # 6. Làm mới dữ liệu
+    db.refresh(tour)
+
+    # 7. Trả về thông tin tour sau cập nhật
     return tour
 
 

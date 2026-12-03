@@ -97,6 +97,7 @@ class ReviewPublicResponse(BaseModel):
 
     id: int
     tour_id: int
+    reviewer_name: str
     rating: int
     comment: str | None = None
     created_at: datetime | None = None

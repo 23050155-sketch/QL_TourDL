@@ -37,6 +37,7 @@ export default function CrudPage({
   removeLabel = "Xóa",
   loadOptions,
   validate,
+  extraActions,
 }) {
   const [search, setSearch] = useState("");
   const [status, setStatus] = useState("");
@@ -170,6 +171,8 @@ export default function CrudPage({
       label: "Thao tác",
       render: row => (
         <div className="flex items-center gap-2">
+          {extraActions?.(row)}
+
           <button
             type="button"
             title="Chỉnh sửa"
